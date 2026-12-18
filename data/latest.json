@@ -1,17 +1,96 @@
 {
   "app": "智讯工作台",
   "version": 1,
-  "updatedAt": "2026-12-18T01:42:05.200+08:00",
+  "updatedAt": "2026-12-18T12:09:54.676+08:00",
   "sections": {
     "aiNews": [
       {
-        "id": "ithome-0-1797529319551",
-        "title": "PHP 8.6.1 等五大版本同步更新：修复多个高危漏洞",
-        "summary": "IT之家 12 月 18 日消息，PHP 团队于 12 月 17 日发布多项安全更新，包括 PHP 8.2.37、8.3.38、8.4.29、8.5.14 和 8.6.1，涉及目前受支持的多个 PHP 分支。 本次更新主要修复安全漏洞，官方建议所有相关版本用户尽快升级。 根据 P…",
-        "url": "https://www.ithome.com/1/043/786.htm",
+        "id": "ithome-0-1797566975098",
+        "title": "湖北重拳整治涉企网络黑嘴：一批 AI 造假抹黑、恶意拉踩账号依法遭罚",
+        "summary": "IT之家 12 月 18 日消息，“网信湖北”公众号今天（12 月 18 日）公布了“清朗荆楚 · 优化营商网络环境整治恶意炒作涉企信息”专项行动治理成果，有关部门处置了一批侵害企业合法权益的违法违规账号，具体部分案例通报如下： 案例一 ：抖音账号“旧 ** 口”借助 AI 技术…",
+        "url": "https://www.ithome.com/1/043/946.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 16:10:39 GMT",
+        "publishedAt": "Fri, 18 Dec 2026 03:55:17 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": []
+      },
+      {
+        "id": "ithome-1-1797566975098",
+        "title": "好莱坞影星本 · 阿弗莱克认为 AI 并无意识：说到底只是浮点运算、线性代数",
+        "summary": "IT之家 12 月 18 日消息，据《商业内幕》报道，当地时间 16 日，主业是演戏、业余爱好是钻研 AI 的好莱坞影星本 · 阿弗莱克在播客节目中谈到了 AI 模型究竟有没有感知能力的争议。 这个问题在 AI 圈内争论已久，也逐渐进入公众视野。今年 4 月，Anthropic …",
+        "url": "https://www.ithome.com/1/043/940.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 18 Dec 2026 03:53:31 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": []
+      },
+      {
+        "id": "ithome-2-1797566975098",
+        "title": "比 Siri 好用：iPhone 版 Skydive AI 智能体 Poki 登场，动嘴就能刷小红书",
+        "summary": "IT之家 12 月 18 日消息，开发者 @openmys 今天（12 月 18 日）在 X 平台发布推文， 宣布开源 Poki 智能体项目，是一款在 iPhone 上运行的开源智能体项目，可以完成当前 Siri 无法做到的任务。 推文称，Poki 支持实时语音控制（无需语音 A…",
+        "url": "https://www.ithome.com/1/043/939.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 18 Dec 2026 03:52:01 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "aiNews",
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-3-1797566975098",
+        "title": "时隔五年 HUAWEI 标回归：中国电信天翼终端麦芒 50 开售，麒麟 8020 加 8800mAh 电池，2599 元起",
+        "summary": "IT之家 12 月 18 日消息，中国电信天翼终端旗下麦芒 50 手机现已正式发售，机身背面除了麦芒品牌标识，重新出现了“HUAWEI”标识，定价 2599 元起，国补到手价 2209.15 元起。 256GB 版本 2599 元，国补到手价 2209.15 元 512GB 版本…",
+        "url": "https://www.ithome.com/1/043/937.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 18 Dec 2026 03:50:44 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "top500",
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-4-1797566975098",
+        "title": "AI 原生汽车“超级具身智能”登场：首款“纯血豆包车型”赛力斯赛豆科技 AIVA ME7 官宣“生命进化日”活动 12 月 21 日举办",
+        "summary": "IT之家 12 月 18 日消息，火山引擎和赛力斯投资的赛豆科技 AIVA 宣布，将于 12 月 21 日 14:00 举行“AIVA 生命进化日”活动，并预告将跟随影视飓风走近 AIVA ME7 背后的技术，展示其所称的“超级具身智能”如何改变汽车。 公开信息显示，AIVA 是…",
+        "url": "https://www.ithome.com/1/043/936.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 18 Dec 2026 03:45:33 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "aiNews",
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-5-1797566975098",
+        "title": "我国商业测运控能力取得创新性突破，中国卫通顺利完成船载卫星测控试验任务",
+        "summary": "IT之家 12 月 18 日消息，中国卫通公众号今天（18 日）上午发文宣布，近日，由中国卫通牵头，联合商业航天器测控产业领域合作伙伴，在我国南海海域顺利完成面向卫星长期在轨管理场景的船载测控试验任务。本次试验是中国卫通 首次使用海基平台执行在轨卫星测控管理工作 ，标志着我国商业…",
+        "url": "https://www.ithome.com/1/043/935.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 18 Dec 2026 03:39:44 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
@@ -21,45 +100,110 @@
         ]
       },
       {
-        "id": "ithome-1-1797529319551",
-        "title": "曝鸿海子公司近百颗英伟达 B200 芯片失窃，涉事员工已被羁押",
-        "summary": "IT之家 12 月 17 日消息，据《日经亚洲》今日报道，鸿海集团旗下 AI 服务器制造商工业富联子公司鸿佰科技解雇了数名涉嫌参与英伟达 B200 芯片盗窃事件的员工，涉案芯片数量达到近百颗。 鸿海表示，鸿佰科技在发现货运数据存在异常、并观察到包括生产线员工在内的多名员工行为可疑…",
-        "url": "https://www.ithome.com/1/043/784.htm",
+        "id": "ithome-6-1797566975098",
+        "title": "地平线余凯发布征程 7P 智驾芯片：迈向 L4 级自动驾驶的超级计算平台，2027 年推向市场",
+        "summary": "IT之家 12 月 18 日消息，2026 地平线技术生态大会于今日（12 月 18 日）举行，地平线创始人兼 CEO 余凯正式发布 征程 7P 智驾芯片 。 面效比提升 3 倍 感知信息量提升 16 倍 典型模型性能提升 5 倍 系统总线带宽提升 4 倍 BPU 可用带宽提升 …",
+        "url": "https://www.ithome.com/1/043/934.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 15:55:19 GMT",
+        "publishedAt": "Fri, 18 Dec 2026 03:36:27 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
         ],
         "tags": [
-          "aiNews"
+          "marketing"
         ]
       },
       {
-        "id": "ithome-2-1797529319551",
-        "title": "可以给“大肥鱼”打电话了，DeepSeek 语音聊天功能上线",
-        "summary": "IT之家 12 月 17 日消息，DeepSeek 近日迎来功能上新，带来了“语音助手”功能，支持陪聊、回答问题、查信息、帮写、帮分析等能力。 IT之家实测，DeepSeek“语音助手”功能支持音色更换，提供贝壳（百变活泼）、白浪（明朗坚定）、海星（俏皮甜美）和暗潮（低沉浑厚）四…",
-        "url": "https://www.ithome.com/1/043/783.htm",
+        "id": "ithome-7-1797566975098",
+        "title": "首发价 2899 元：小米米家冰箱巨能装 Pro 513L 法式开启预约，双系统设计、机身薄至 60cm",
+        "summary": "IT之家 12 月 18 日消息，小米旗下米家冰箱巨能装 Pro 513L 法式现已在有品（ 点此访问 ）正式开启预约，并公布了首发价，该产品定价 3499 元，首发价 2899 元。 据介绍，这款冰箱采用双系统设计，带有 2 个蒸发器、2 个风机，可减少食材串味现象，高效锁鲜。…",
+        "url": "https://www.ithome.com/1/043/933.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 15:53:39 GMT",
+        "publishedAt": "Fri, 18 Dec 2026 03:34:32 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
         ],
         "tags": [
-          "aiNews"
+          "top500",
+          "marketing"
         ]
       },
       {
-        "id": "ithome-3-1797529319551",
-        "title": "澎湃 OS 4.0.100.1 Beta 测试版推送，小米 18 Fold「传奇一瞬」、「调色盘」上线",
-        "summary": "IT之家 12 月 17 日消息， 小米澎湃 OS 4.0.100.1 Beta 测试版已推送 ，新增录屏上岛、信号堆叠、应用多音量改版、三方密码管理器、相册切换浏览顺序等，更新机型包括 Xiaomi 18 Fold 、 Xiaomi 18 Pro Max 、 REDMI K10…",
-        "url": "https://www.ithome.com/1/043/782.htm",
+        "id": "ithome-8-1797566975098",
+        "title": "1:1 复刻标准 A4 版式：汉王手写办公本 M10 Max 官宣 12 月 24 日发布，13.3 英寸 300PPI 墨水屏配高通跃龙 QCS8550",
+        "summary": "IT之家 12 月 18 日消息，汉王发文，预热旗下汉王手写办公本 M10 Max 将于 12 月 24 日晚 8 点发布。 该机轮廓方正，左侧提供实体翻页按键，正面配有一块 13.3 英寸 300PPI“Oxide 增压瞬浮屏”墨水屏面板，结合 T2000 快刷引擎，主打 1:…",
+        "url": "https://www.ithome.com/1/043/932.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 15:37:23 GMT",
+        "publishedAt": "Fri, 18 Dec 2026 03:30:17 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-9-1797566975098",
+        "title": "Mistral 预览 DeepSeek V4.1 Flash 1214 同档性能模型，仅需 55% 参数",
+        "summary": "IT之家 12 月 18 日消息，法国人工智能企业 Mistral AI 当地时间 17 日发布了其最新高效开源模型 Mistral 5 Nano / Flash 的预览版。 这两款模型也被称为 \"NemoChonks\"，是 NVIDIA（英伟达）Nemotron 联盟计划的产物…",
+        "url": "https://www.ithome.com/1/043/930.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 18 Dec 2026 03:26:05 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "aiNews",
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-10-1797566975098",
+        "title": "美国一男子听信 Grok 赌博建议输光积蓄后自杀，遗属把 xAI 告上法庭",
+        "summary": "IT之家 12 月 18 日消息，据彭博社报道，美国马里兰州 27 岁男子理查德 · 韦布五世的家人将马斯克旗下的 xAI 告上法庭，称其 听信聊天机器人 Grok 的赌博建议，输光毕生积蓄 ，后来又 按照 Grok 提供的方法自杀身亡 。 当地时间 17 日，韦布一家向得克萨斯…",
+        "url": "https://www.ithome.com/1/043/929.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 18 Dec 2026 03:25:59 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": []
+      },
+      {
+        "id": "ithome-11-1797566975098",
+        "title": "动嘴不动手：iPhone Duo 版 Skydive 上线，让 AI 听话自动加购星巴克",
+        "summary": "IT之家 12 月 18 日消息，开发者 Eliot Hertenstein 今天（12 月 18 日）在 X 平台发布推文， 宣布在苹果首款折叠 iPhone Duo 上，成功移植 OpenAI 的 AI 电脑操作工具 Skydive。 该开发者还附上了一段 69 秒的演示视频…",
+        "url": "https://www.ithome.com/1/043/927.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 18 Dec 2026 03:23:15 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "aiNews",
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-12-1797566975098",
+        "title": "把血压计戴在手上：荣耀 HONOR Life Watch H3 开售，国补后 1274.15 元",
+        "summary": "IT之家 12 月 18 日消息，荣耀 HONOR Life Watch H3 腕式电子血压计现已在京东发售，厂商指导价为 1499 元，国补后到手价 1274.15 元。 京东 HONOR Life Watch H3 腕式电子血压计 1499 元 直达链接 HONOR Life…",
+        "url": "https://www.ithome.com/1/043/926.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 18 Dec 2026 03:21:46 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
@@ -69,132 +213,13 @@
         ]
       },
       {
-        "id": "ithome-4-1797529319551",
-        "title": "V社 Steam Deck 掌机迎更新：允许断网后手动切换离线模式",
-        "summary": "IT之家 12 月 17 日消息，Valve 近日为 Steam 客户端推送更新。对 Steam Deck 掌机用户来说， 本次更新将允许断网后手动切换至离线模式 。 据了解，这项限制最早可以追溯至 2022 年 8 月。当时，V社在 Steam Deck 出货不到半年加入了这个…",
-        "url": "https://www.ithome.com/1/043/781.htm",
+        "id": "ithome-13-1797566975098",
+        "title": "马斯克自曝 17 年前委屈往事：芒格当面唱衰特斯拉，却未提及已重仓比亚迪",
+        "summary": "IT之家 12 月 18 日消息，全球首富埃隆 · 马斯克（Elon Musk）昨日（12 月 17 日）在 X 平台发布推文， 回忆 17 年前和已故投资人查理 · 芒格（Charlie Munger）的往事，称当时他唱衰特斯拉时已投资比亚迪。 IT之家查询公开资料，芒格（19…",
+        "url": "https://www.ithome.com/1/043/924.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 15:29:40 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": []
-      },
-      {
-        "id": "ithome-5-1797529319551",
-        "title": "Epic 游戏商城 2026 圣诞 15 连送第二弹：《沙石镇时光》24 小时内免费领，Steam 国区 98 元",
-        "summary": "IT之家 12 月 17 日消息，Epic 游戏商城 2026 年圣诞假日特惠免费游戏活动正式开启，第二款神秘游戏现已揭晓，为《 沙石镇时光 》，24 小时（IT之家注：12 月 18 日 0 时至 24 时）免费领取。 《沙石镇时光》由 Pathea Games 开发，是《波西…",
-        "url": "https://www.ithome.com/1/043/780.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 15:28:19 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": []
-      },
-      {
-        "id": "ithome-6-1797529319551",
-        "title": "摩根大通推出全新 AI 平台：近 1.1 万名财富顾问每人配 25 个智能体，能模仿顶级银行家工作方式",
-        "summary": "IT之家 12 月 17 日消息，据外媒 CNBC 今天报道，摩根大通正在推出全新 AI 平台。该机构近 1.1 万名财富管理顾问，每人都能分到 25 个专业智能体。 摩根大通私人银行 AI 与创新负责人穆 · 哈利法表示，这些智能体将与财管顾问合作完成大部分工作，包含贷款或授信…",
-        "url": "https://www.ithome.com/1/043/779.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 15:22:31 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": [
-          "aiNews",
-          "marketing"
-        ]
-      },
-      {
-        "id": "ithome-7-1797529319551",
-        "title": "珍稀文献有了赛博分身：国家图书馆联合多家机构发布古籍数字资源约 1.3 万部",
-        "summary": "IT之家 12 月 17 日消息，据央视新闻今日报道，今天（12 月 17 日），国家图书馆联合多家古籍存藏机构发布古籍数字资源 13896 部， 其中“中华古籍资源库”新增发布 7336 部 。 至此， 全国古籍及特藏文献影像资源总量达 17.6 万部（件） 。 IT之家查询获…",
-        "url": "https://www.ithome.com/1/043/778.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 15:17:03 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": [
-          "marketing"
-        ]
-      },
-      {
-        "id": "ithome-8-1797529319551",
-        "title": "豆瓣评分跌破 6.0 后，漫威《复仇者联盟 5》最新预测票房降至 12.29 亿",
-        "summary": "IT之家 12 月 17 日消息，漫威新片《复仇者联盟 5：毁灭之日》已于昨日在中国内地正式上映，比北美提前两天，票房已破 3 亿。 本片昨日豆瓣开分 6.3， 今日却直接下跌至了 6.0 ，与《牛来》处于同一分数线。IT之家注意到，据灯塔专业版， 影片《复仇者联盟 5》最新预测…",
-        "url": "https://www.ithome.com/1/043/777.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 15:10:56 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": []
-      },
-      {
-        "id": "ithome-9-1797529319551",
-        "title": "AI 伪造“张家界大峡谷玻璃桥坍塌”案宣判，被告获刑八个月",
-        "summary": "IT之家 12 月 17 日消息，据央视今日报道，湖南张家界市慈利县人民法院对利用 AI 造谣“张家界大峡谷玻璃桥坍塌”一案宣判。被告人马某某犯编造、故意传播虚假信息罪，被判处有期徒刑八个月。 2026 年 4 月 26 日，一则“湖南张家界大峡谷玻璃桥垮塌”短视频在某视频平台发…",
-        "url": "https://www.ithome.com/1/043/776.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 15:08:34 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": [
-          "marketing"
-        ]
-      },
-      {
-        "id": "ithome-10-1797529319551",
-        "title": "莲花全球首款超混 SUV 超跑车型 For Me Scura 开启交付，限量 66 台",
-        "summary": "IT之家 12 月 17 日消息，莲花中国今天宣布，全新 For Me Scura 陆续开始交付，首批已抵达全国门店。该车是莲花集团全球首款超混 SUV 车型，官方指导价 66.8 万元， 全球限量发售 66 台 。 IT之家了解到，该车型采用哑光灰车漆搭配碳纤维外观组件，内饰采…",
-        "url": "https://www.ithome.com/1/043/775.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 15:05:55 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": []
-      },
-      {
-        "id": "ithome-11-1797529319551",
-        "title": "小岛秀夫：《OD》游戏即将进入打磨和完善阶段",
-        "summary": "IT之家 12 月 17 日消息，小岛秀夫昨日接受日本杂志《anan》采访时透露：“ 《OD》即将进入打磨和完善阶段 …… 虽然我还不知道最终效果会如何，但我觉得这款游戏可能会让人们害怕敲门声。” 从目前的公开信息来看，《OD》似乎并不是一款传统意义的恐怖游戏，而是融合了电影叙事…",
-        "url": "https://www.ithome.com/1/043/773.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 14:55:41 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": []
-      },
-      {
-        "id": "ithome-12-1797529319551",
-        "title": "网易《逆水寒》手游全新 DIY【拼豆】玩法即将上线：伏羲 AI 加持，拼完还能戴身上",
-        "summary": "IT之家 12 月 17 日消息，网易《逆水寒》手游今日官宣，全新 DIY【 拼豆 】玩法即将上线。 12 月 25 日 新版本上线当天，即可免费获取佩饰「拼豆小笺」，开启拼豆玩法。 从一颗颗豆子的颜色，到整幅图案的设计，再到最后的熨烫定型，现实里拼豆的快乐，都在游戏中进行了还原…",
-        "url": "https://www.ithome.com/1/043/772.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 14:50:02 GMT",
+        "publishedAt": "Fri, 18 Dec 2026 03:07:28 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
@@ -205,13 +230,13 @@
         ]
       },
       {
-        "id": "ithome-13-1797529319551",
-        "title": "先进芯片没电也得歇菜：国家能源局预计 2030 年全国算力或将“吃”掉 8 个三峡大坝",
-        "summary": "IT之家 12 月 17 日消息，据澎湃新闻报道，人工智能快速扩张对电力系统提出了新挑战：以美国为典型，制约因素来自电力供应能力不足，电力基础设施建设滞后于算力扩张，是“算在等电”。近日在《财经》年会“人工智能时代的能源挑战”论坛上，多位行业人士集中讨论了算力扩张与电力系统的对接…",
-        "url": "https://www.ithome.com/1/043/771.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 14:48:52 GMT",
+        "id": "ifanr-0-1797566976048",
+        "title": "2026 年度单词：AI 时代，我们更需要「能动性」",
+        "summary": "Use agents. Have agency. #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1701933?utm_source=rss&utm_medium=rss&utm_campaign",
+        "source": "爱范儿",
+        "sourceId": "ifanr",
+        "publishedAt": "Fri, 18 Dec 2026 03:07:10 +0000",
         "prefer": [
           "aiNews",
           "hotTopics"
@@ -221,13 +246,30 @@
         ]
       },
       {
-        "id": "ithome-14-1797529319551",
-        "title": "全球最先进之一，美光投资 250 亿美元拟建设在美首个高带宽内存先进封装基地",
-        "summary": "IT之家 12 月 17 日消息，美光科技今日宣布计划投资 250 亿美元 （IT之家注：现汇率约合 1,677.97 亿元人民币） ，在纽约州马西（Marcy）建设其在美国本土的 首个 高带宽内存（HBM）先进封装基地，面向未来 HBM 产品。 据官方新闻稿，该基地将配备用于先…",
-        "url": "https://www.ithome.com/1/043/770.htm",
+        "id": "ithome-14-1797566975098",
+        "title": "号称军规品质，荣耀手表 Fit 6 官宣 12 月 25 日全渠道开售",
+        "summary": "IT之家 12 月 18 日消息，荣耀手机官微今天（18 日）上午宣布，荣耀手表 Fit 6 将于 12 月 25 日全渠道开售。这款手表主打“知冷知热、风雪无阻、夯级耐造、放肆玩乐”，号称军规品质。 目前该产品价格信息暂未公布，IT之家将持续关注并带来跟进报道。 荣耀手表 Fi…",
+        "url": "https://www.ithome.com/1/043/923.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 14:45:57 GMT",
+        "publishedAt": "Fri, 18 Dec 2026 03:00:12 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "top500",
+          "marketing"
+        ]
+      },
+      {
+        "id": "ifanr-1-1797566976048",
+        "title": "页问 Tabbit 深度体验：好看的皮囊，实用的全能 AI 工作台",
+        "summary": "一个既懂你审美，又懂你需求的 AI 工作台 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1702137?utm_source=rss&utm_medium=rss&utm_campaign",
+        "source": "爱范儿",
+        "sourceId": "ifanr",
+        "publishedAt": "Fri, 18 Dec 2026 03:00:11 +0000",
         "prefer": [
           "aiNews",
           "hotTopics"
@@ -235,108 +277,181 @@
         "tags": []
       },
       {
-        "id": "ithome-15-1797529319551",
-        "title": "Circana：《GTA6》创下美国游戏史上最高首发销售额",
-        "summary": "IT之家 12 月 17 日消息，据外媒 Kotaku 今天报道，市场数据分析机构 Circana 表示， 《GTA6》创下了美国电子游戏史上最高的首发销售额 。 尽管 Circana 未披露《GTA6》美国市场具体首发销售额，但根据 Take-Two 此前公布的数据，《GTA …",
-        "url": "https://www.ithome.com/1/043/769.htm",
+        "id": "ithome-15-1797566975098",
+        "title": "国内首个物理 AI 原生智能计算架构：地平线推出“BPU 黎曼”，征程 7P 首搭",
+        "summary": "IT之家 12 月 18 日消息，在今天（18 日）上午的 2026 地平线技术生态大会上，地平线推出国内首个物理 AI 原生智能计算架构 ——BPU 黎曼。 地平线创始人兼 CEO 余凯表示，BPU 黎曼是 国内首个物理 AI 原生智能计算架构 ，将首搭载于征程 7P 上。BP…",
+        "url": "https://www.ithome.com/1/043/914.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 14:42:36 GMT",
+        "publishedAt": "Fri, 18 Dec 2026 02:50:05 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": []
+      },
+      {
+        "id": "ithome-16-1797566975098",
+        "title": "英伟达与云提供商探索新收入分成模式，股价大涨 11.75%",
+        "summary": "IT之家 12 月 18 日消息，彭博社昨日（12 月 17 日）发布博文，报道称售英伟达与云提供商探索新收入分成模式等利好消息影响， 英伟达股价周四大涨 11.75%，并带动芯片板块整体走高。 在美国东部时间 12 月 17 日 16 点（北京时间 12 月 18 日凌晨 5 …",
+        "url": "https://www.ithome.com/1/043/912.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 18 Dec 2026 02:49:56 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
         ],
         "tags": [
+          "aiNews",
           "marketing"
         ]
       },
       {
-        "id": "ithome-16-1797529319551",
-        "title": "美光 6 亿美元牵手 Wolfspeed，联合开发 300mm 碳化硅方案",
-        "summary": "IT之家 12 月 17 日消息，美光与 Wolfspeed 今日宣布一项总额 6 亿美元 （IT之家注：现汇率约合 40.27 亿元人民币） 的多年期战略合作，其中包含 2 亿美元 （现汇率约合 13.42 亿元人民币） 股权投资 ，旨在推进下一代半导体技术、加速面向 AI 数…",
-        "url": "https://www.ithome.com/1/043/768.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 14:32:39 GMT",
+        "id": "sspai-0-1797566976450",
+        "title": "11月音乐精选：听这6张专辑，开启新的缘分",
+        "summary": "编者注：2026年我们将重启少数派音乐推荐栏目FM3.14，特邀资深音乐从业者及爱好者为大家推荐优质的华语独立、流行音乐，今年我们也很荣幸邀请到老朋友飞傲，为本栏目冠名。飞傲目前拥有品牌以音乐发烧友为 ... 查看全文",
+        "url": "https://sspai.com/post/120946",
+        "source": "少数派",
+        "sourceId": "sspai",
+        "publishedAt": "Fri, 18 Dec 2026 10:48:49 +0800",
         "prefer": [
           "aiNews",
           "hotTopics"
         ],
         "tags": [
-          "industryInvest",
-          "marketing"
-        ]
-      },
-      {
-        "id": "ithome-17-1797529319551",
-        "title": "打码快挡不住 AI 了！曝 GPT 6.3 Astra 可直接解析马赛克，并识别到文字信息",
-        "summary": "IT之家 12 月 17 日消息，OpenAI 最强 AI 模型 GPT-6.3 Astra 一经问世，就展现了超乎想象的能力。而随着使用人数的增多，越来越多的“玩法”也被挖掘了出来，例如 通过分析声音或动作轨迹判断用户写的字 、 20 分钟还原碎纸文件 等。 而据博主 @笪屹超…",
-        "url": "https://www.ithome.com/1/043/767.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 14:31:47 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": [
-          "aiNews"
-        ]
-      },
-      {
-        "id": "ithome-18-1797529319551",
-        "title": "微软已确定 Microsoft 365 服务功能已完全恢复，原因调查中",
-        "summary": "IT之家 12 月 17 日消息，微软于北京时间 12 月 17 日 21:27 发布通报称，经过一段时间的监测，已确认 Microsoft 365 受影响的服务功能完全恢复， 官方仍在调查此次故障的根本原因 。 据IT之家此前报道 ，从美东时间 17 日凌晨 5:49（北京时间…",
-        "url": "https://www.ithome.com/1/043/766.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 14:29:39 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": [
-          "marketing"
-        ]
-      },
-      {
-        "id": "ithome-19-1797529319551",
-        "title": "小米米家旅行箱 Pro 全渠道开售：静音轮组、航空级材质拉杆，首发价 799 元起",
-        "summary": "IT之家 12 月 17 日消息，小米智能生态今日宣布米家旅行箱 Pro 全渠道开售，新品首发价 799 元起。此前，这款产品在小米有品进行过众筹活动。 IT之家从商品页面获悉，米家旅行箱 Pro 采用硬质高透 PC 复合共挤镜面流光工艺，搭载米家旗舰静音双轴承轮组并获 SGS …",
-        "url": "https://www.ithome.com/1/043/754.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 14:21:18 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": [
-          "top500",
           "marketing"
         ]
       }
     ],
     "industryInvest": [
       {
-        "id": "ithome-16-1797529319551",
-        "title": "美光 6 亿美元牵手 Wolfspeed，联合开发 300mm 碳化硅方案",
-        "summary": "IT之家 12 月 17 日消息，美光与 Wolfspeed 今日宣布一项总额 6 亿美元 （IT之家注：现汇率约合 40.27 亿元人民币） 的多年期战略合作，其中包含 2 亿美元 （现汇率约合 13.42 亿元人民币） 股权投资 ，旨在推进下一代半导体技术、加速面向 AI 数…",
-        "url": "https://www.ithome.com/1/043/768.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 14:32:39 GMT",
+        "id": "tmtpost-0-1797566977931",
+        "title": "嘉轩智能：同期股权交易价差最高超四成，账面盈利难掩造血困境",
+        "summary": "嘉轩智能多次出现同一交易日股权转让与增资价格显著分化的情形，如2024年、2025年多笔交易中价差接近25%，江铜基金同期交易价差更是达到42.2%，交易定价公允性、股权变动过程有待充分说明。",
+        "url": "https://www.tmtpost.com/8242881.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Fri, 18 Dec 2026 10:34:41 +0800",
         "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": []
+      },
+      {
+        "id": "tmtpost-1-1797566977931",
+        "title": "广州游戏人的性价比还是太高了",
+        "summary": "省钱更省心。",
+        "url": "https://www.tmtpost.com/8244762.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Fri, 18 Dec 2026 10:25:37 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": []
+      },
+      {
+        "id": "tmtpost-2-1797566977931",
+        "title": "巴西总统一句抱怨，戳中美国软肋",
+        "summary": "迈阿密G20像一次提前到来的预演。它提醒所有人，这一轮技术浪潮，可能不会给后来者留下太多弯道超车的机会。",
+        "url": "https://www.tmtpost.com/8245192.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Fri, 18 Dec 2026 09:59:14 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": [
+          "startup"
+        ]
+      },
+      {
+        "id": "tmtpost-3-1797566977931",
+        "title": "泡泡玛特押注的“下一个Labubu”，是一只社恐",
+        "summary": "“我不解释，但我在。”",
+        "url": "https://www.tmtpost.com/8245041.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Fri, 18 Dec 2026 09:53:14 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": []
+      },
+      {
+        "id": "tmtpost-4-1797566977931",
+        "title": "AI巨头买空旧书：一道正在消失的护城河",
+        "summary": "买书、切脊、扫描。",
+        "url": "https://www.tmtpost.com/8245169.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Fri, 18 Dec 2026 08:59:53 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": []
+      },
+      {
+        "id": "tmtpost-5-1797566977931",
+        "title": "Edge AI Daily 早报（12月18日）",
+        "summary": "美国拟为受限英伟达GPU加装地理停用机制，出口管制由禁售延伸至禁用；英伟达拟130亿美元收购Hugging Face，并以自持设备、容量分成和定制芯片重塑AI基建。四州检察长起诉OpenAI、谷歌、Meta，要求10%算力安全配额。Anthropic洽谈170亿美元购芯融资，推C…",
+        "url": "https://www.tmtpost.com/8245130.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Fri, 18 Dec 2026 08:38:34 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": [
           "aiNews",
-          "hotTopics"
+          "industryInvest"
+        ]
+      },
+      {
+        "id": "tmtpost-6-1797566977931",
+        "title": "创新药这一年：千亿美元BD换轨，地缘“噪声”倒逼能力型出海",
+        "summary": "多家机构研判，审评制度优化带动创新药上市节奏提速，一批Biotech迈入盈利兑现周期，ADC、IO 2.0等赛道涌现具备全球竞争力的临床数据，BD合作也从单一分子授权，升级为平台层面的深度绑定。",
+        "url": "https://www.tmtpost.com/8244613.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Fri, 18 Dec 2026 08:15:00 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
         ],
         "tags": [
           "industryInvest",
+          "marketing",
+          "startup"
+        ]
+      },
+      {
+        "id": "tmtpost-7-1797566977931",
+        "title": "【钛晨报】十三部门印发指导意见，推动核技术多点赋能实体经济与民生领域；马斯克否认SpaceX与博通合作研发AI芯片；国家移民管理局：6项政策措施支持海南自贸港建设，新增20国公民免签入境海南",
+        "summary": "幸运咖中国大区CEO潘国飞被免职；腾讯混元发布新一代图像模型Hy Image3.5；大韩航空与韩亚航空完成整合，韩国诞生超大型航空公司；亚马逊云服务：加快后量子密码技术迁移，90%服务已提供支持；Anthropic据报因网络攻击暂停与AI数据公司Mercor合作；两部门：《通知》…",
+        "url": "https://www.tmtpost.com/8245032.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Fri, 18 Dec 2026 07:20:00 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": [
+          "aiNews",
+          "top500",
           "marketing"
         ]
       },
       {
-        "id": "tmtpost-0-1797529323258",
+        "id": "tmtpost-8-1797566977931",
         "title": "Physical Intelligence Fuels the Satellite Internet Boom, But Security Risks Remain",
         "summary": "Over the next 5–10 years, as the low-altitude economy’s market size grows from RMB 1.5 trillion to RMB 3.5 trillion, what will determine whe…",
         "url": "https://www.tmtpost.com/8245002.html",
@@ -350,7 +465,7 @@
         "tags": []
       },
       {
-        "id": "tmtpost-1-1797529323258",
+        "id": "tmtpost-9-1797566977931",
         "title": "China's Top Express Delivery Giant SF Express Testing Morphi Robot in Warehouse",
         "summary": "China's leading logistics and express delivery company SF Express has engaged with a few Chinese embodied intelligence companies, pursuing d…",
         "url": "https://www.tmtpost.com/8244961.html",
@@ -364,7 +479,7 @@
         "tags": []
       },
       {
-        "id": "tmtpost-2-1797529323258",
+        "id": "tmtpost-10-1797566977931",
         "title": "主业双降豪掷9094万参股英思嘉，佳发教育溢价“追光”大跌",
         "summary": "机构打折跑路，市场用脚投票，A股又见“追光”惨案。",
         "url": "https://www.tmtpost.com/8244595.html",
@@ -378,24 +493,7 @@
         "tags": []
       },
       {
-        "id": "tmtpost-3-1797529323258",
-        "title": "独家｜顺丰在具身智能圈当“捕手” 正让墨奇的机器人在华南仓测试",
-        "summary": "从星动纪元到自变量，再到墨奇智能，顺丰接触的是不同技术路线的具身智能公司。其角色正从机器人企业争取的物流场景客户，延伸为通过产业投资参与技术发展的产业资本。",
-        "url": "https://www.tmtpost.com/8244707.html",
-        "source": "钛媒体",
-        "sourceId": "tmtpost",
-        "publishedAt": "Thu, 17 Dec 2026 17:42:35 +0800",
-        "prefer": [
-          "industryInvest",
-          "aiNews"
-        ],
-        "tags": [
-          "industryInvest",
-          "top500"
-        ]
-      },
-      {
-        "id": "tmtpost-4-1797529323258",
+        "id": "tmtpost-11-1797566977931",
         "title": "月薪13.5万！AI科学家微信被抢疯了",
         "summary": "年薪天花板，每年多一个“0”。",
         "url": "https://www.tmtpost.com/8244507.html",
@@ -409,7 +507,7 @@
         "tags": []
       },
       {
-        "id": "tmtpost-5-1797529323258",
+        "id": "tmtpost-12-1797566977931",
         "title": "强生、美敦力、史赛克同时围猎达芬奇，但迟到了26年",
         "summary": "挑战者花多年时间撞开的门可能正在变窄。",
         "url": "https://www.tmtpost.com/8244531.html",
@@ -423,7 +521,7 @@
         "tags": []
       },
       {
-        "id": "tmtpost-6-1797529323258",
+        "id": "tmtpost-13-1797566977931",
         "title": "华谊兄弟走到退市边缘：8年亏掉85亿，股价跌破1元",
         "summary": "截至12月17日收盘，ST华谊报收0.88元/股。",
         "url": "https://www.tmtpost.com/8244626.html",
@@ -437,7 +535,7 @@
         "tags": []
       },
       {
-        "id": "leiphone-5-1797529323722",
+        "id": "leiphone-6-1797566983785",
         "title": "“芝麻找客”首批接入千问办公，为中小企业增加获客途径",
         "summary": "近日，千问办公首批入驻应用正式官宣，蚂蚁集团旗下芝麻企业信用的toB智能拓客产品“芝麻找客”位列其中。此前，“芝麻找客”完成新一轮产品升级——基于海量企业信用数据、由AI驱动，为中小企业提供从寻找潜在客户到赢得订单全链路助力，把AI拓客能力直接带入中小企业的日常，专注服务中小企业…",
         "url": "https://www.leiphone.com/category/industrynews/7ABgxe0PQ0dA9bRt.html",
@@ -453,7 +551,7 @@
         ]
       },
       {
-        "id": "tmtpost-7-1797529323258",
+        "id": "tmtpost-14-1797566977931",
         "title": "天然气重卡，只是中国卡车电动化的过渡品？",
         "summary": "天然气重卡最好的年代，恰好是柴油需要被替代、动力电池又还不够便宜的那段时间。",
         "url": "https://www.tmtpost.com/8243739.html",
@@ -467,21 +565,7 @@
         "tags": []
       },
       {
-        "id": "cyzone-0-1797529325191",
-        "title": "住宅小区公共收益管理规范提速，物业服务更透明",
-        "summary": "",
-        "url": "https://www.cyzone.cn/article/857603.html",
-        "source": "创业邦",
-        "sourceId": "cyzone",
-        "publishedAt": "Thu, 17 Dec 2026 07:52:53 GMT",
-        "prefer": [
-          "startup",
-          "industryInvest"
-        ],
-        "tags": []
-      },
-      {
-        "id": "tmtpost-8-1797529323258",
+        "id": "tmtpost-15-1797566977931",
         "title": "二手电商三国杀：闲鱼守江山、转转抢地盘、万物新生赚辛苦钱",
         "summary": "三者之间存在着激烈的竞争。",
         "url": "https://www.tmtpost.com/8244422.html",
@@ -495,7 +579,7 @@
         "tags": []
       },
       {
-        "id": "tmtpost-9-1797529323258",
+        "id": "tmtpost-16-1797566977931",
         "title": "从Token消耗到算力回报，全球金融业的平安样本",
         "summary": "对于全球金融业而言，平安样本的意义或许并不只是用约2倍的算力增长支撑20倍的Token输出，而是当智能成为新的生产要素，一家大型金融集团如何生产智能、配置智能，并最终经营智能。",
         "url": "https://www.tmtpost.com/8242567.html",
@@ -512,7 +596,7 @@
         ]
       },
       {
-        "id": "tmtpost-10-1797529323258",
+        "id": "tmtpost-17-1797566977931",
         "title": "金粒门平替的不是山姆，而是年轻人的“小确幸”",
         "summary": "资本没有回来，它只是换了一套算法。",
         "url": "https://www.tmtpost.com/8243549.html",
@@ -528,105 +612,67 @@
         ]
       },
       {
-        "id": "tmtpost-11-1797529323258",
-        "title": "AI黑客不怕防火墙，但是怕俄罗斯方块",
-        "summary": "研究团队给AI设了个陷阱，它真跑进去打了两个小时游戏",
-        "url": "https://www.tmtpost.com/8243660.html",
-        "source": "钛媒体",
-        "sourceId": "tmtpost",
-        "publishedAt": "Thu, 17 Dec 2026 14:54:22 +0800",
+        "id": "leiphone-14-1797566983785",
+        "title": "阿里速卖通Brand+入选联合国报告",
+        "summary": "阿里巴巴旗下跨境电商平台速卖通的“Brand+品牌出海计划”，日前入选联合国《2026中国上市公司全球化发展报告》。报告指出，速卖通Brand+的成功实践为中国企业高质量出海提供了重要启示：跨境出海进入品牌化、高质量发展的新阶段，速卖通已经从单纯的销售渠道向品牌成长基础设施跃迁。…",
+        "url": "https://www.leiphone.com/category/industrynews/fUodxHaFAR2xzieS.html",
+        "source": "雷锋网",
+        "sourceId": "leiphone",
+        "publishedAt": "Thu, 17 Dec 2026 11:39:00 +0800",
         "prefer": [
-          "industryInvest",
-          "aiNews"
-        ],
-        "tags": []
-      },
-      {
-        "id": "tmtpost-12-1797529323258",
-        "title": "从可选到必选，液冷正在改写数据中心建设逻辑丨ToB产业观察",
-        "summary": "液冷的下一阶段，不只是制冷能力的提升，更是整个产业规模化应用能力的提升。",
-        "url": "https://www.tmtpost.com/8244443.html",
-        "source": "钛媒体",
-        "sourceId": "tmtpost",
-        "publishedAt": "Thu, 17 Dec 2026 14:28:12 +0800",
-        "prefer": [
-          "industryInvest",
-          "aiNews"
-        ],
-        "tags": []
-      },
-      {
-        "id": "tmtpost-13-1797529323258",
-        "title": "“奶龙”要告“奶蛙”商业化侵权，律师称得先解决商标权",
-        "summary": "“奶龙”要告“奶蛙”商业化侵权，律师称得先解决商标权",
-        "url": "https://www.tmtpost.com/8244761.html",
-        "source": "钛媒体",
-        "sourceId": "tmtpost",
-        "publishedAt": "Thu, 17 Dec 2026 13:19:27 +0800",
-        "prefer": [
-          "industryInvest",
-          "aiNews"
-        ],
-        "tags": []
-      },
-      {
-        "id": "tmtpost-14-1797529323258",
-        "title": "谁说传统男装没有春天？比音勒芬都悄悄翻倍了",
-        "summary": "旧尺子失效了。",
-        "url": "https://www.tmtpost.com/8244070.html",
-        "source": "钛媒体",
-        "sourceId": "tmtpost",
-        "publishedAt": "Thu, 17 Dec 2026 13:05:06 +0800",
-        "prefer": [
-          "industryInvest",
-          "aiNews"
-        ],
-        "tags": []
-      },
-      {
-        "id": "tmtpost-15-1797529323258",
-        "title": "海康机器人五年IPO折戟，胡扬忠的“合伙人故事”如何圆场？",
-        "summary": "可当独立上市不再是默认终局。",
-        "url": "https://www.tmtpost.com/8243744.html",
-        "source": "钛媒体",
-        "sourceId": "tmtpost",
-        "publishedAt": "Thu, 17 Dec 2026 12:56:14 +0800",
-        "prefer": [
-          "industryInvest",
           "aiNews"
         ],
         "tags": [
           "industryInvest",
-          "marketing"
-        ]
-      },
-      {
-        "id": "tmtpost-16-1797529323258",
-        "title": "爱奇艺拟20合1反向拆股，争取满足纳斯达克1美元合规门槛",
-        "summary": "爱奇艺实施反向ADS拆股，技术性保上市，难改基本面",
-        "url": "https://www.tmtpost.com/8243751.html",
-        "source": "钛媒体",
-        "sourceId": "tmtpost",
-        "publishedAt": "Thu, 17 Dec 2026 12:53:58 +0800",
-        "prefer": [
-          "industryInvest",
-          "aiNews"
-        ],
-        "tags": [
-          "industryInvest",
-          "marketing"
+          "top500",
+          "marketing",
+          "startup"
         ]
       }
     ],
     "top500": [
       {
-        "id": "ithome-3-1797529319551",
-        "title": "澎湃 OS 4.0.100.1 Beta 测试版推送，小米 18 Fold「传奇一瞬」、「调色盘」上线",
-        "summary": "IT之家 12 月 17 日消息， 小米澎湃 OS 4.0.100.1 Beta 测试版已推送 ，新增录屏上岛、信号堆叠、应用多音量改版、三方密码管理器、相册切换浏览顺序等，更新机型包括 Xiaomi 18 Fold 、 Xiaomi 18 Pro Max 、 REDMI K10…",
-        "url": "https://www.ithome.com/1/043/782.htm",
+        "id": "ithome-3-1797566975098",
+        "title": "时隔五年 HUAWEI 标回归：中国电信天翼终端麦芒 50 开售，麒麟 8020 加 8800mAh 电池，2599 元起",
+        "summary": "IT之家 12 月 18 日消息，中国电信天翼终端旗下麦芒 50 手机现已正式发售，机身背面除了麦芒品牌标识，重新出现了“HUAWEI”标识，定价 2599 元起，国补到手价 2209.15 元起。 256GB 版本 2599 元，国补到手价 2209.15 元 512GB 版本…",
+        "url": "https://www.ithome.com/1/043/937.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 15:37:23 GMT",
+        "publishedAt": "Fri, 18 Dec 2026 03:50:44 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "top500",
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-7-1797566975098",
+        "title": "首发价 2899 元：小米米家冰箱巨能装 Pro 513L 法式开启预约，双系统设计、机身薄至 60cm",
+        "summary": "IT之家 12 月 18 日消息，小米旗下米家冰箱巨能装 Pro 513L 法式现已在有品（ 点此访问 ）正式开启预约，并公布了首发价，该产品定价 3499 元，首发价 2899 元。 据介绍，这款冰箱采用双系统设计，带有 2 个蒸发器、2 个风机，可减少食材串味现象，高效锁鲜。…",
+        "url": "https://www.ithome.com/1/043/933.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 18 Dec 2026 03:34:32 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "top500",
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-12-1797566975098",
+        "title": "把血压计戴在手上：荣耀 HONOR Life Watch H3 开售，国补后 1274.15 元",
+        "summary": "IT之家 12 月 18 日消息，荣耀 HONOR Life Watch H3 腕式电子血压计现已在京东发售，厂商指导价为 1499 元，国补后到手价 1274.15 元。 京东 HONOR Life Watch H3 腕式电子血压计 1499 元 直达链接 HONOR Life…",
+        "url": "https://www.ithome.com/1/043/926.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 18 Dec 2026 03:21:46 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
@@ -636,13 +682,13 @@
         ]
       },
       {
-        "id": "ithome-12-1797529319551",
-        "title": "网易《逆水寒》手游全新 DIY【拼豆】玩法即将上线：伏羲 AI 加持，拼完还能戴身上",
-        "summary": "IT之家 12 月 17 日消息，网易《逆水寒》手游今日官宣，全新 DIY【 拼豆 】玩法即将上线。 12 月 25 日 新版本上线当天，即可免费获取佩饰「拼豆小笺」，开启拼豆玩法。 从一颗颗豆子的颜色，到整幅图案的设计，再到最后的熨烫定型，现实里拼豆的快乐，都在游戏中进行了还原…",
-        "url": "https://www.ithome.com/1/043/772.htm",
+        "id": "ithome-13-1797566975098",
+        "title": "马斯克自曝 17 年前委屈往事：芒格当面唱衰特斯拉，却未提及已重仓比亚迪",
+        "summary": "IT之家 12 月 18 日消息，全球首富埃隆 · 马斯克（Elon Musk）昨日（12 月 17 日）在 X 平台发布推文， 回忆 17 年前和已故投资人查理 · 芒格（Charlie Munger）的往事，称当时他唱衰特斯拉时已投资比亚迪。 IT之家查询公开资料，芒格（19…",
+        "url": "https://www.ithome.com/1/043/924.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 14:50:02 GMT",
+        "publishedAt": "Fri, 18 Dec 2026 03:07:28 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
@@ -653,13 +699,13 @@
         ]
       },
       {
-        "id": "ithome-19-1797529319551",
-        "title": "小米米家旅行箱 Pro 全渠道开售：静音轮组、航空级材质拉杆，首发价 799 元起",
-        "summary": "IT之家 12 月 17 日消息，小米智能生态今日宣布米家旅行箱 Pro 全渠道开售，新品首发价 799 元起。此前，这款产品在小米有品进行过众筹活动。 IT之家从商品页面获悉，米家旅行箱 Pro 采用硬质高透 PC 复合共挤镜面流光工艺，搭载米家旗舰静音双轴承轮组并获 SGS …",
-        "url": "https://www.ithome.com/1/043/754.htm",
+        "id": "ithome-14-1797566975098",
+        "title": "号称军规品质，荣耀手表 Fit 6 官宣 12 月 25 日全渠道开售",
+        "summary": "IT之家 12 月 18 日消息，荣耀手机官微今天（18 日）上午宣布，荣耀手表 Fit 6 将于 12 月 25 日全渠道开售。这款手表主打“知冷知热、风雪无阻、夯级耐造、放肆玩乐”，号称军规品质。 目前该产品价格信息暂未公布，IT之家将持续关注并带来跟进报道。 荣耀手表 Fi…",
+        "url": "https://www.ithome.com/1/043/923.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 14:21:18 GMT",
+        "publishedAt": "Fri, 18 Dec 2026 03:00:12 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
@@ -670,13 +716,45 @@
         ]
       },
       {
-        "id": "ithome-22-1797529319551",
-        "title": "一加小魔盒发布：双路 140W MAX、三口盲插超级闪充，首发 329 元",
-        "summary": "IT之家 12 月 17 日消息，一加小魔盒今日正式开售。这款 140W 三口超级闪充氮化镓充电器主打“双路 140W MAX 快速补能、三口盲插超级闪充、智能动态功率调峰”， 定价 349 元、限时优惠价 329 元 。 京东 一加小魔盒 双路 140W MAX | 三口盲插超…",
-        "url": "https://www.ithome.com/1/043/746.htm",
+        "id": "ithome-19-1797566975098",
+        "title": "小米新款学习平板来了：REDMI Pad 3 正式发售，11 英寸 2.5K LCD 配 10000mAh 大电池，1799 元起",
+        "summary": "IT之家 12 月 18 日消息，小米旗下 REDMI Pad 3 平板电脑现已在京东发售，该产品主打 2.5K 高亮护眼屏、10000mAh 电池、海量题库精准辅学，定价为 1799 元起，国补后 1529 元起，IT之家整理价格如下： 6GB RAM + 128GB 存储空间…",
+        "url": "https://www.ithome.com/1/043/893.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 13:57:24 GMT",
+        "publishedAt": "Fri, 18 Dec 2026 02:39:36 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "top500"
+        ]
+      },
+      {
+        "id": "ithome-22-1797566975098",
+        "title": "小米蓝牙音箱 Pro 新增摩卡红配色：红色机身 + 香槟金镶边，到手 599 元",
+        "summary": "IT之家 12 月 18 日消息，@小米智能生态 官微宣布，小米蓝牙音箱新增“摩卡红”配色。其采用精致红色机身，香槟金镶边，强调复古高级质感。此外，其拥有 50W 功率、3D 幻彩灯光、哈曼调音加持，到手价 599 元。 京东 小米蓝牙音箱 Pro 摩卡红 599 元 直达链接 …",
+        "url": "https://www.ithome.com/1/043/878.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 18 Dec 2026 02:31:50 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "top500"
+        ]
+      },
+      {
+        "id": "sspai-1-1797566976450",
+        "title": "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等",
+        "summary": "Anthropic 与 Arm 合作推进 MHS 标准、一加发布 Turbo 7 系列等。 查看全文",
+        "url": "https://sspai.com/post/120954",
+        "source": "少数派",
+        "sourceId": "sspai",
+        "publishedAt": "Fri, 18 Dec 2026 08:47:22 +0800",
         "prefer": [
           "aiNews",
           "hotTopics"
@@ -687,24 +765,25 @@
         ]
       },
       {
-        "id": "ithome-24-1797529319551",
-        "title": "IDC 报告：2026 全球腕戴市场前三季度出货 1.5 亿台同比下滑 1.3%，华为小米苹果前三",
-        "summary": "IT之家 12 月 17 日消息，根据国际数据公司（IDC）12 月 16 日发布的《全球可穿戴设备市场季度跟踪报告》，2026 年前三季度全球腕戴设备市场出货量为 1.5 亿台 ，同比下滑 1.3%。腕戴设备市场包含智能手表和手环产品。其中，全球智能手表市场出货量 1.2 亿台…",
-        "url": "https://www.ithome.com/1/043/744.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 13:53:28 GMT",
+        "id": "tmtpost-7-1797566977931",
+        "title": "【钛晨报】十三部门印发指导意见，推动核技术多点赋能实体经济与民生领域；马斯克否认SpaceX与博通合作研发AI芯片；国家移民管理局：6项政策措施支持海南自贸港建设，新增20国公民免签入境海南",
+        "summary": "幸运咖中国大区CEO潘国飞被免职；腾讯混元发布新一代图像模型Hy Image3.5；大韩航空与韩亚航空完成整合，韩国诞生超大型航空公司；亚马逊云服务：加快后量子密码技术迁移，90%服务已提供支持；Anthropic据报因网络攻击暂停与AI数据公司Mercor合作；两部门：《通知》…",
+        "url": "https://www.tmtpost.com/8245032.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Fri, 18 Dec 2026 07:20:00 +0800",
         "prefer": [
-          "aiNews",
-          "hotTopics"
+          "industryInvest",
+          "aiNews"
         ],
         "tags": [
+          "aiNews",
           "top500",
           "marketing"
         ]
       },
       {
-        "id": "leiphone-1-1797529323722",
+        "id": "leiphone-2-1797566983785",
         "title": "美团2026酒吧指南发布：中国酒吧融入本土特色，长出自己的性格",
         "summary": "贵州的糟辣椒、潮州的凤凰单丛、北京胡同里的炸酱面酱，都被写进了中国酒吧的酒单。12月17日，美团2026酒吧指南在深圳正式揭晓，本届指南以美团、大众点评的用户真实数据为主要依据，结合行业专家评审意见，考察出品、服务、创意风格、到店友好度等维度，从平台12万家酒吧中甄选出206家。…",
         "url": "https://www.leiphone.com/category/industrynews/CX9X4fQRC0qj2s3u.html",
@@ -720,24 +799,7 @@
         ]
       },
       {
-        "id": "tmtpost-3-1797529323258",
-        "title": "独家｜顺丰在具身智能圈当“捕手” 正让墨奇的机器人在华南仓测试",
-        "summary": "从星动纪元到自变量，再到墨奇智能，顺丰接触的是不同技术路线的具身智能公司。其角色正从机器人企业争取的物流场景客户，延伸为通过产业投资参与技术发展的产业资本。",
-        "url": "https://www.tmtpost.com/8244707.html",
-        "source": "钛媒体",
-        "sourceId": "tmtpost",
-        "publishedAt": "Thu, 17 Dec 2026 17:42:35 +0800",
-        "prefer": [
-          "industryInvest",
-          "aiNews"
-        ],
-        "tags": [
-          "industryInvest",
-          "top500"
-        ]
-      },
-      {
-        "id": "leiphone-10-1797529323722",
+        "id": "leiphone-11-1797566983785",
         "title": "京东方的下一块“好屏”：从面板供应走向场景共创",
         "summary": "一台电视的“高端”，正在变得越来越难以用一张参数表来定义。 更高的亮度、更多的背光分区、更广的色域和更快的刷新率，仍然是显示技术进步的重要指标，但消费者最终面对的不是实验室里的单项数据，而是客厅里的复杂环境：白天有窗外自然光，晚上有顶灯和环境灯；有人正对屏幕观影，也有人从侧面观看…",
         "url": "https://www.leiphone.com/category/weiwu/059h1fTLIadVB1GO.html",
@@ -752,7 +814,7 @@
         ]
       },
       {
-        "id": "leiphone-12-1797529323722",
+        "id": "leiphone-13-1797566983785",
         "title": "HappyWan上线一周，阿里MaaS ARR突破300亿元",
         "summary": "12月17日消息，记者获悉，在新模型HappyWan的推动下，阿里巴巴MaaS ARR（AI模型与应用服务年化经常性收入）已突破300亿元，提前3个月完成本财年目标（至2027年3月底）。HappyWan上线后迅速爆火，阿里视频模型单日收入一周时间暴增250%。 HappyWan…",
         "url": "https://www.leiphone.com/category/industrynews/gKIBgb1VhqqeBW8c.html",
@@ -767,7 +829,7 @@
         ]
       },
       {
-        "id": "leiphone-13-1797529323722",
+        "id": "leiphone-14-1797566983785",
         "title": "阿里速卖通Brand+入选联合国报告",
         "summary": "阿里巴巴旗下跨境电商平台速卖通的“Brand+品牌出海计划”，日前入选联合国《2026中国上市公司全球化发展报告》。报告指出，速卖通Brand+的成功实践为中国企业高质量出海提供了重要启示：跨境出海进入品牌化、高质量发展的新阶段，速卖通已经从单纯的销售渠道向品牌成长基础设施跃迁。…",
         "url": "https://www.leiphone.com/category/industrynews/fUodxHaFAR2xzieS.html",
@@ -785,22 +847,24 @@
         ]
       },
       {
-        "id": "leiphone-19-1797529323722",
-        "title": "比亚迪就钛7外观争议在英国起诉捷豹路虎",
-        "summary": "近日，比亚迪在英国对捷豹路虎提起诉讼，以法律行动捍卫自身权益。比亚迪英国方面表示，方程豹钛7是比亚迪自主独立设计的成果，坚决否认任何有关其侵犯捷豹路虎知识产权的说法。比亚迪同时强调，将坚定支持自己的设计师，保护他们的创造力及尊重作品的原创性，并采取一切可用的法律途径捍卫自身立场，…",
-        "url": "https://www.leiphone.com/category/industrynews/bFWzVPf9lmTztVFQ.html",
-        "source": "雷锋网",
-        "sourceId": "leiphone",
-        "publishedAt": "Thu, 17 Dec 2026 10:21:00 +0800",
+        "id": "qbitai-9-1797566976254",
+        "title": "腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流",
+        "summary": "内部盲测显示，Hy Image3.5较上一代Hy Image3.5 preview综合能力提升超过30%",
+        "url": "https://www.qbitai.com/2026/12/517675.html",
+        "source": "量子位",
+        "sourceId": "qbitai",
+        "publishedAt": "Thu, 17 Dec 2026 03:24:00 +0000",
         "prefer": [
           "aiNews"
         ],
         "tags": [
-          "top500"
+          "aiNews",
+          "top500",
+          "marketing"
         ]
       },
       {
-        "id": "sspai-4-1797529321462",
+        "id": "sspai-6-1797566976450",
         "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
         "summary": "字节跳动发布新款模型、微软推出多款小型 AI 模型等。 查看全文",
         "url": "https://sspai.com/post/120876",
@@ -816,69 +880,51 @@
           "top500",
           "marketing"
         ]
-      },
-      {
-        "id": "ifanr-6-1797529320915",
-        "title": "早报｜国行iPhone可接收地震预警/民航局回应充电宝新规/汽车新国标要求保留实体按键",
-        "summary": "· 新国标充电宝卖到四五百元、民航局回应将预留过渡期 · 蔡浩宇创业后的首款 AI 游戏《群星低语》将停服，玩家可申请全额退款 · 百度回应文心智能体平台停运：相关能力已并入「百度一镜」 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-        "url": "https://www.ifanr.com/1702057?utm_source=rss&utm_medium=rss&utm_campaign",
-        "source": "爱范儿",
-        "sourceId": "ifanr",
-        "publishedAt": "Thu, 17 Dec 2026 00:00:36 +0000",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": [
-          "aiNews",
-          "top500",
-          "startup"
-        ]
-      },
-      {
-        "id": "ifanr-9-1797529320915",
-        "title": "9.99 万元起！第三代秦 PLUS EV 上市，比亚迪想撕掉「网约车」标签",
-        "summary": "除了便宜，秦 PLUS 还拿出了别的东西。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-        "url": "https://www.ifanr.com/1702212?utm_source=rss&utm_medium=rss&utm_campaign",
-        "source": "爱范儿",
-        "sourceId": "ifanr",
-        "publishedAt": "Wed, 16 Dec 2026 10:22:27 +0000",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": [
-          "industryInvest",
-          "top500",
-          "marketing"
-        ]
-      },
-      {
-        "id": "qbitai-4-1797529321231",
-        "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
-        "summary": "多场景交互AI硬件解决方案发布",
-        "url": "https://www.qbitai.com/2026/12/517527.html",
-        "source": "量子位",
-        "sourceId": "qbitai",
-        "publishedAt": "Wed, 16 Dec 2026 07:17:20 +0000",
-        "prefer": [
-          "aiNews"
-        ],
-        "tags": [
-          "top500",
-          "marketing"
-        ]
       }
     ],
     "newProducts": [
       {
-        "id": "ithome-0-1797529319551",
-        "title": "PHP 8.6.1 等五大版本同步更新：修复多个高危漏洞",
-        "summary": "IT之家 12 月 18 日消息，PHP 团队于 12 月 17 日发布多项安全更新，包括 PHP 8.2.37、8.3.38、8.4.29、8.5.14 和 8.6.1，涉及目前受支持的多个 PHP 分支。 本次更新主要修复安全漏洞，官方建议所有相关版本用户尽快升级。 根据 P…",
-        "url": "https://www.ithome.com/1/043/786.htm",
+        "id": "ithome-2-1797566975098",
+        "title": "比 Siri 好用：iPhone 版 Skydive AI 智能体 Poki 登场，动嘴就能刷小红书",
+        "summary": "IT之家 12 月 18 日消息，开发者 @openmys 今天（12 月 18 日）在 X 平台发布推文， 宣布开源 Poki 智能体项目，是一款在 iPhone 上运行的开源智能体项目，可以完成当前 Siri 无法做到的任务。 推文称，Poki 支持实时语音控制（无需语音 A…",
+        "url": "https://www.ithome.com/1/043/939.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 16:10:39 GMT",
+        "publishedAt": "Fri, 18 Dec 2026 03:52:01 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "aiNews",
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-4-1797566975098",
+        "title": "AI 原生汽车“超级具身智能”登场：首款“纯血豆包车型”赛力斯赛豆科技 AIVA ME7 官宣“生命进化日”活动 12 月 21 日举办",
+        "summary": "IT之家 12 月 18 日消息，火山引擎和赛力斯投资的赛豆科技 AIVA 宣布，将于 12 月 21 日 14:00 举行“AIVA 生命进化日”活动，并预告将跟随影视飓风走近 AIVA ME7 背后的技术，展示其所称的“超级具身智能”如何改变汽车。 公开信息显示，AIVA 是…",
+        "url": "https://www.ithome.com/1/043/936.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 18 Dec 2026 03:45:33 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "aiNews",
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-6-1797566975098",
+        "title": "地平线余凯发布征程 7P 智驾芯片：迈向 L4 级自动驾驶的超级计算平台，2027 年推向市场",
+        "summary": "IT之家 12 月 18 日消息，2026 地平线技术生态大会于今日（12 月 18 日）举行，地平线创始人兼 CEO 余凯正式发布 征程 7P 智驾芯片 。 面效比提升 3 倍 感知信息量提升 16 倍 典型模型性能提升 5 倍 系统总线带宽提升 4 倍 BPU 可用带宽提升 …",
+        "url": "https://www.ithome.com/1/043/934.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 18 Dec 2026 03:36:27 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
@@ -888,78 +934,13 @@
         ]
       },
       {
-        "id": "ithome-7-1797529319551",
-        "title": "珍稀文献有了赛博分身：国家图书馆联合多家机构发布古籍数字资源约 1.3 万部",
-        "summary": "IT之家 12 月 17 日消息，据央视新闻今日报道，今天（12 月 17 日），国家图书馆联合多家古籍存藏机构发布古籍数字资源 13896 部， 其中“中华古籍资源库”新增发布 7336 部 。 至此， 全国古籍及特藏文献影像资源总量达 17.6 万部（件） 。 IT之家查询获…",
-        "url": "https://www.ithome.com/1/043/778.htm",
+        "id": "ithome-7-1797566975098",
+        "title": "首发价 2899 元：小米米家冰箱巨能装 Pro 513L 法式开启预约，双系统设计、机身薄至 60cm",
+        "summary": "IT之家 12 月 18 日消息，小米旗下米家冰箱巨能装 Pro 513L 法式现已在有品（ 点此访问 ）正式开启预约，并公布了首发价，该产品定价 3499 元，首发价 2899 元。 据介绍，这款冰箱采用双系统设计，带有 2 个蒸发器、2 个风机，可减少食材串味现象，高效锁鲜。…",
+        "url": "https://www.ithome.com/1/043/933.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 15:17:03 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": [
-          "marketing"
-        ]
-      },
-      {
-        "id": "ithome-12-1797529319551",
-        "title": "网易《逆水寒》手游全新 DIY【拼豆】玩法即将上线：伏羲 AI 加持，拼完还能戴身上",
-        "summary": "IT之家 12 月 17 日消息，网易《逆水寒》手游今日官宣，全新 DIY【 拼豆 】玩法即将上线。 12 月 25 日 新版本上线当天，即可免费获取佩饰「拼豆小笺」，开启拼豆玩法。 从一颗颗豆子的颜色，到整幅图案的设计，再到最后的熨烫定型，现实里拼豆的快乐，都在游戏中进行了还原…",
-        "url": "https://www.ithome.com/1/043/772.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 14:50:02 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": [
-          "top500",
-          "marketing"
-        ]
-      },
-      {
-        "id": "ithome-15-1797529319551",
-        "title": "Circana：《GTA6》创下美国游戏史上最高首发销售额",
-        "summary": "IT之家 12 月 17 日消息，据外媒 Kotaku 今天报道，市场数据分析机构 Circana 表示， 《GTA6》创下了美国电子游戏史上最高的首发销售额 。 尽管 Circana 未披露《GTA6》美国市场具体首发销售额，但根据 Take-Two 此前公布的数据，《GTA …",
-        "url": "https://www.ithome.com/1/043/769.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 14:42:36 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": [
-          "marketing"
-        ]
-      },
-      {
-        "id": "ithome-18-1797529319551",
-        "title": "微软已确定 Microsoft 365 服务功能已完全恢复，原因调查中",
-        "summary": "IT之家 12 月 17 日消息，微软于北京时间 12 月 17 日 21:27 发布通报称，经过一段时间的监测，已确认 Microsoft 365 受影响的服务功能完全恢复， 官方仍在调查此次故障的根本原因 。 据IT之家此前报道 ，从美东时间 17 日凌晨 5:49（北京时间…",
-        "url": "https://www.ithome.com/1/043/766.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 14:29:39 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": [
-          "marketing"
-        ]
-      },
-      {
-        "id": "ithome-19-1797529319551",
-        "title": "小米米家旅行箱 Pro 全渠道开售：静音轮组、航空级材质拉杆，首发价 799 元起",
-        "summary": "IT之家 12 月 17 日消息，小米智能生态今日宣布米家旅行箱 Pro 全渠道开售，新品首发价 799 元起。此前，这款产品在小米有品进行过众筹活动。 IT之家从商品页面获悉，米家旅行箱 Pro 采用硬质高透 PC 复合共挤镜面流光工艺，搭载米家旗舰静音双轴承轮组并获 SGS …",
-        "url": "https://www.ithome.com/1/043/754.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 14:21:18 GMT",
+        "publishedAt": "Fri, 18 Dec 2026 03:34:32 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
@@ -970,13 +951,63 @@
         ]
       },
       {
-        "id": "ithome-22-1797529319551",
-        "title": "一加小魔盒发布：双路 140W MAX、三口盲插超级闪充，首发 329 元",
-        "summary": "IT之家 12 月 17 日消息，一加小魔盒今日正式开售。这款 140W 三口超级闪充氮化镓充电器主打“双路 140W MAX 快速补能、三口盲插超级闪充、智能动态功率调峰”， 定价 349 元、限时优惠价 329 元 。 京东 一加小魔盒 双路 140W MAX | 三口盲插超…",
-        "url": "https://www.ithome.com/1/043/746.htm",
+        "id": "ithome-8-1797566975098",
+        "title": "1:1 复刻标准 A4 版式：汉王手写办公本 M10 Max 官宣 12 月 24 日发布，13.3 英寸 300PPI 墨水屏配高通跃龙 QCS8550",
+        "summary": "IT之家 12 月 18 日消息，汉王发文，预热旗下汉王手写办公本 M10 Max 将于 12 月 24 日晚 8 点发布。 该机轮廓方正，左侧提供实体翻页按键，正面配有一块 13.3 英寸 300PPI“Oxide 增压瞬浮屏”墨水屏面板，结合 T2000 快刷引擎，主打 1:…",
+        "url": "https://www.ithome.com/1/043/932.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 13:57:24 GMT",
+        "publishedAt": "Fri, 18 Dec 2026 03:30:17 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-9-1797566975098",
+        "title": "Mistral 预览 DeepSeek V4.1 Flash 1214 同档性能模型，仅需 55% 参数",
+        "summary": "IT之家 12 月 18 日消息，法国人工智能企业 Mistral AI 当地时间 17 日发布了其最新高效开源模型 Mistral 5 Nano / Flash 的预览版。 这两款模型也被称为 \"NemoChonks\"，是 NVIDIA（英伟达）Nemotron 联盟计划的产物…",
+        "url": "https://www.ithome.com/1/043/930.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 18 Dec 2026 03:26:05 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "aiNews",
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-11-1797566975098",
+        "title": "动嘴不动手：iPhone Duo 版 Skydive 上线，让 AI 听话自动加购星巴克",
+        "summary": "IT之家 12 月 18 日消息，开发者 Eliot Hertenstein 今天（12 月 18 日）在 X 平台发布推文， 宣布在苹果首款折叠 iPhone Duo 上，成功移植 OpenAI 的 AI 电脑操作工具 Skydive。 该开发者还附上了一段 69 秒的演示视频…",
+        "url": "https://www.ithome.com/1/043/927.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 18 Dec 2026 03:23:15 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "aiNews",
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-13-1797566975098",
+        "title": "马斯克自曝 17 年前委屈往事：芒格当面唱衰特斯拉，却未提及已重仓比亚迪",
+        "summary": "IT之家 12 月 18 日消息，全球首富埃隆 · 马斯克（Elon Musk）昨日（12 月 17 日）在 X 平台发布推文， 回忆 17 年前和已故投资人查理 · 芒格（Charlie Munger）的往事，称当时他唱衰特斯拉时已投资比亚迪。 IT之家查询公开资料，芒格（19…",
+        "url": "https://www.ithome.com/1/043/924.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 18 Dec 2026 03:07:28 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
@@ -987,30 +1018,13 @@
         ]
       },
       {
-        "id": "ithome-23-1797529319551",
-        "title": "华硕发布 Radeon RX 9060 XT LP 显卡坞：1199 欧元，75W 功耗",
-        "summary": "IT之家 12 月 17 日消息，华硕现已发布 Radeon RX 9060 XT LP 显卡坞。该产品已在欧洲部分市场开售， 定价 1,199 欧元 （IT之家注：现汇率约合 8,611 元人民币） 。 据介绍， 这款显卡坞内置 Radeon RX 9060 XT LP GPU…",
-        "url": "https://www.ithome.com/1/043/745.htm",
+        "id": "ithome-14-1797566975098",
+        "title": "号称军规品质，荣耀手表 Fit 6 官宣 12 月 25 日全渠道开售",
+        "summary": "IT之家 12 月 18 日消息，荣耀手机官微今天（18 日）上午宣布，荣耀手表 Fit 6 将于 12 月 25 日全渠道开售。这款手表主打“知冷知热、风雪无阻、夯级耐造、放肆玩乐”，号称军规品质。 目前该产品价格信息暂未公布，IT之家将持续关注并带来跟进报道。 荣耀手表 Fi…",
+        "url": "https://www.ithome.com/1/043/923.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 13:53:49 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": [
-          "aiNews",
-          "marketing"
-        ]
-      },
-      {
-        "id": "ithome-24-1797529319551",
-        "title": "IDC 报告：2026 全球腕戴市场前三季度出货 1.5 亿台同比下滑 1.3%，华为小米苹果前三",
-        "summary": "IT之家 12 月 17 日消息，根据国际数据公司（IDC）12 月 16 日发布的《全球可穿戴设备市场季度跟踪报告》，2026 年前三季度全球腕戴设备市场出货量为 1.5 亿台 ，同比下滑 1.3%。腕戴设备市场包含智能手表和手环产品。其中，全球智能手表市场出货量 1.2 亿台…",
-        "url": "https://www.ithome.com/1/043/744.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 13:53:28 GMT",
+        "publishedAt": "Fri, 18 Dec 2026 03:00:12 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
@@ -1021,148 +1035,216 @@
         ]
       },
       {
-        "id": "leiphone-1-1797529323722",
-        "title": "美团2026酒吧指南发布：中国酒吧融入本土特色，长出自己的性格",
-        "summary": "贵州的糟辣椒、潮州的凤凰单丛、北京胡同里的炸酱面酱，都被写进了中国酒吧的酒单。12月17日，美团2026酒吧指南在深圳正式揭晓，本届指南以美团、大众点评的用户真实数据为主要依据，结合行业专家评审意见，考察出品、服务、创意风格、到店友好度等维度，从平台12万家酒吧中甄选出206家。…",
-        "url": "https://www.leiphone.com/category/industrynews/CX9X4fQRC0qj2s3u.html",
-        "source": "雷锋网",
-        "sourceId": "leiphone",
-        "publishedAt": "Thu, 17 Dec 2026 19:35:00 +0800",
+        "id": "ithome-16-1797566975098",
+        "title": "英伟达与云提供商探索新收入分成模式，股价大涨 11.75%",
+        "summary": "IT之家 12 月 18 日消息，彭博社昨日（12 月 17 日）发布博文，报道称售英伟达与云提供商探索新收入分成模式等利好消息影响， 英伟达股价周四大涨 11.75%，并带动芯片板块整体走高。 在美国东部时间 12 月 17 日 16 点（北京时间 12 月 18 日凌晨 5 …",
+        "url": "https://www.ithome.com/1/043/912.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 18 Dec 2026 02:49:56 GMT",
         "prefer": [
-          "aiNews"
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "aiNews",
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-20-1797566975098",
+        "title": "日均惠及 5700 万车次：谷歌“绿灯计划”覆盖百城，路口停车次数暴降 30%",
+        "summary": "IT之家 12 月 18 日消息，谷歌研究院昨日（12 月 17 日）发布博文，宣布“绿灯计划”（Green Light）自 2021 年启动以来，已在全球 100 多个城市落地，通过优化信号灯配时来缓解拥堵、降低碳排放。 IT之家援引博文介绍，在城市交通场景下，由于车辆走走停停…",
+        "url": "https://www.ithome.com/1/043/892.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 18 Dec 2026 02:38:57 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "sspai-1-1797566976450",
+        "title": "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等",
+        "summary": "Anthropic 与 Arm 合作推进 MHS 标准、一加发布 Turbo 7 系列等。 查看全文",
+        "url": "https://sspai.com/post/120954",
+        "source": "少数派",
+        "sourceId": "sspai",
+        "publishedAt": "Fri, 18 Dec 2026 08:47:22 +0800",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
         ],
         "tags": [
           "top500",
-          "marketing"
-        ]
-      },
-      {
-        "id": "leiphone-5-1797529323722",
-        "title": "“芝麻找客”首批接入千问办公，为中小企业增加获客途径",
-        "summary": "近日，千问办公首批入驻应用正式官宣，蚂蚁集团旗下芝麻企业信用的toB智能拓客产品“芝麻找客”位列其中。此前，“芝麻找客”完成新一轮产品升级——基于海量企业信用数据、由AI驱动，为中小企业提供从寻找潜在客户到赢得订单全链路助力，把AI拓客能力直接带入中小企业的日常，专注服务中小企业…",
-        "url": "https://www.leiphone.com/category/industrynews/7ABgxe0PQ0dA9bRt.html",
-        "source": "雷锋网",
-        "sourceId": "leiphone",
-        "publishedAt": "Thu, 17 Dec 2026 17:11:00 +0800",
-        "prefer": [
-          "aiNews"
-        ],
-        "tags": [
-          "industryInvest",
-          "marketing"
-        ]
-      },
-      {
-        "id": "leiphone-6-1797529323722",
-        "title": "如果AI能看懂你的身体，会发生什么？",
-        "summary": "你的身体，每天都在发生变化。 有些变化，照照镜子就能看见。比如新长出来的白发，眼角多出的细纹。 还有一些，却要放大几十倍，或是将相隔数月的医学影像放在一起，才能看清。 如果AI能够帮助我们发现这些细节，会发生什么？ 近日，德适科技发布了人体世界模型 iMed-6 Horus。 它…",
-        "url": "https://www.leiphone.com/category/industrynews/87EDYCPksxaUfpnm.html",
-        "source": "雷锋网",
-        "sourceId": "leiphone",
-        "publishedAt": "Thu, 17 Dec 2026 16:47:00 +0800",
-        "prefer": [
-          "aiNews"
-        ],
-        "tags": [
           "marketing"
         ]
       }
     ],
-    "influencerVideos": [
-      {
-        "id": "ithome-9-1797529319551",
-        "title": "AI 伪造“张家界大峡谷玻璃桥坍塌”案宣判，被告获刑八个月",
-        "summary": "IT之家 12 月 17 日消息，据央视今日报道，湖南张家界市慈利县人民法院对利用 AI 造谣“张家界大峡谷玻璃桥坍塌”一案宣判。被告人马某某犯编造、故意传播虚假信息罪，被判处有期徒刑八个月。 2026 年 4 月 26 日，一则“湖南张家界大峡谷玻璃桥垮塌”短视频在某视频平台发…",
-        "url": "https://www.ithome.com/1/043/776.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 15:08:34 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": [
-          "marketing"
-        ]
-      },
-      {
-        "id": "cyzone-13-1797529325191",
-        "title": "刘丁硕粉丝超百万",
-        "summary": "近日，张继科在直播中公开晒出聊天记录，质疑刘丁硕或是其团队售卖李宁假货，这导致其直播间无法上架该品牌商品，引发热议。此前，刘丁硕在直播中称有人“倚老卖老”，推出25元90分钟乒乓球体验课扰乱市场，被网友解读为批评张继科。 第三方数据显示，刘丁硕短视频账号近3日持续掉粉，当前粉丝总…",
-        "url": "https://www.cyzone.cn/article/856696.html",
-        "source": "创业邦",
-        "sourceId": "cyzone",
-        "publishedAt": "Wed, 09 Dec 2026 03:57:38 GMT",
-        "prefer": [
-          "startup",
-          "industryInvest"
-        ],
-        "tags": [
-          "marketing"
-        ]
-      }
-    ],
+    "influencerVideos": [],
     "crossCollab": [
       {
-        "id": "ithome-6-1797529319551",
-        "title": "摩根大通推出全新 AI 平台：近 1.1 万名财富顾问每人配 25 个智能体，能模仿顶级银行家工作方式",
-        "summary": "IT之家 12 月 17 日消息，据外媒 CNBC 今天报道，摩根大通正在推出全新 AI 平台。该机构近 1.1 万名财富管理顾问，每人都能分到 25 个专业智能体。 摩根大通私人银行 AI 与创新负责人穆 · 哈利法表示，这些智能体将与财管顾问合作完成大部分工作，包含贷款或授信…",
-        "url": "https://www.ithome.com/1/043/779.htm",
+        "id": "ithome-5-1797566975098",
+        "title": "我国商业测运控能力取得创新性突破，中国卫通顺利完成船载卫星测控试验任务",
+        "summary": "IT之家 12 月 18 日消息，中国卫通公众号今天（18 日）上午发文宣布，近日，由中国卫通牵头，联合商业航天器测控产业领域合作伙伴，在我国南海海域顺利完成面向卫星长期在轨管理场景的船载测控试验任务。本次试验是中国卫通 首次使用海基平台执行在轨卫星测控管理工作 ，标志着我国商业…",
+        "url": "https://www.ithome.com/1/043/935.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 15:22:31 GMT",
+        "publishedAt": "Fri, 18 Dec 2026 03:39:44 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
         ],
         "tags": [
-          "aiNews",
           "marketing"
         ]
       },
       {
-        "id": "ithome-16-1797529319551",
-        "title": "美光 6 亿美元牵手 Wolfspeed，联合开发 300mm 碳化硅方案",
-        "summary": "IT之家 12 月 17 日消息，美光与 Wolfspeed 今日宣布一项总额 6 亿美元 （IT之家注：现汇率约合 40.27 亿元人民币） 的多年期战略合作，其中包含 2 亿美元 （现汇率约合 13.42 亿元人民币） 股权投资 ，旨在推进下一代半导体技术、加速面向 AI 数…",
-        "url": "https://www.ithome.com/1/043/768.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 14:32:39 GMT",
+        "id": "sspai-1-1797566976450",
+        "title": "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等",
+        "summary": "Anthropic 与 Arm 合作推进 MHS 标准、一加发布 Turbo 7 系列等。 查看全文",
+        "url": "https://sspai.com/post/120954",
+        "source": "少数派",
+        "sourceId": "sspai",
+        "publishedAt": "Fri, 18 Dec 2026 08:47:22 +0800",
         "prefer": [
           "aiNews",
           "hotTopics"
+        ],
+        "tags": [
+          "top500",
+          "marketing"
+        ]
+      },
+      {
+        "id": "tmtpost-6-1797566977931",
+        "title": "创新药这一年：千亿美元BD换轨，地缘“噪声”倒逼能力型出海",
+        "summary": "多家机构研判，审评制度优化带动创新药上市节奏提速，一批Biotech迈入盈利兑现周期，ADC、IO 2.0等赛道涌现具备全球竞争力的临床数据，BD合作也从单一分子授权，升级为平台层面的深度绑定。",
+        "url": "https://www.tmtpost.com/8244613.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Fri, 18 Dec 2026 08:15:00 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
         ],
         "tags": [
           "industryInvest",
-          "marketing"
+          "marketing",
+          "startup"
         ]
       },
       {
-        "id": "cyzone-14-1797529325191",
-        "title": "王一博近期涨粉2.6万",
-        "summary": "据媒体报道，乐华娱乐2026年上半年总营收5.12亿元，其中艺人管理业务收入为3.92亿元。统计周期内，王一博没有上新主演剧集，不过，这段时间其持续新增多个全球向品牌合作，同时参与时装周、赛车赛事等公开活动。相关话题#王一博没剧播乐华经纪收入近4亿#引发网友热议。 第三方数据平台…",
-        "url": "https://www.cyzone.cn/article/856593.html",
-        "source": "创业邦",
-        "sourceId": "cyzone",
-        "publishedAt": "Tue, 08 Dec 2026 09:22:10 GMT",
+        "id": "tmtpost-7-1797566977931",
+        "title": "【钛晨报】十三部门印发指导意见，推动核技术多点赋能实体经济与民生领域；马斯克否认SpaceX与博通合作研发AI芯片；国家移民管理局：6项政策措施支持海南自贸港建设，新增20国公民免签入境海南",
+        "summary": "幸运咖中国大区CEO潘国飞被免职；腾讯混元发布新一代图像模型Hy Image3.5；大韩航空与韩亚航空完成整合，韩国诞生超大型航空公司；亚马逊云服务：加快后量子密码技术迁移，90%服务已提供支持；Anthropic据报因网络攻击暂停与AI数据公司Mercor合作；两部门：《通知》…",
+        "url": "https://www.tmtpost.com/8245032.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Fri, 18 Dec 2026 07:20:00 +0800",
         "prefer": [
-          "startup",
-          "industryInvest"
+          "industryInvest",
+          "aiNews"
         ],
         "tags": [
+          "aiNews",
+          "top500",
           "marketing"
         ]
       }
     ],
     "hotTopics": [
       {
-        "id": "ithome-0-1797529319551",
-        "title": "PHP 8.6.1 等五大版本同步更新：修复多个高危漏洞",
-        "summary": "IT之家 12 月 18 日消息，PHP 团队于 12 月 17 日发布多项安全更新，包括 PHP 8.2.37、8.3.38、8.4.29、8.5.14 和 8.6.1，涉及目前受支持的多个 PHP 分支。 本次更新主要修复安全漏洞，官方建议所有相关版本用户尽快升级。 根据 P…",
-        "url": "https://www.ithome.com/1/043/786.htm",
+        "id": "ithome-0-1797566975098",
+        "title": "湖北重拳整治涉企网络黑嘴：一批 AI 造假抹黑、恶意拉踩账号依法遭罚",
+        "summary": "IT之家 12 月 18 日消息，“网信湖北”公众号今天（12 月 18 日）公布了“清朗荆楚 · 优化营商网络环境整治恶意炒作涉企信息”专项行动治理成果，有关部门处置了一批侵害企业合法权益的违法违规账号，具体部分案例通报如下： 案例一 ：抖音账号“旧 ** 口”借助 AI 技术…",
+        "url": "https://www.ithome.com/1/043/946.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 16:10:39 GMT",
+        "publishedAt": "Fri, 18 Dec 2026 03:55:17 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": []
+      },
+      {
+        "id": "ithome-1-1797566975098",
+        "title": "好莱坞影星本 · 阿弗莱克认为 AI 并无意识：说到底只是浮点运算、线性代数",
+        "summary": "IT之家 12 月 18 日消息，据《商业内幕》报道，当地时间 16 日，主业是演戏、业余爱好是钻研 AI 的好莱坞影星本 · 阿弗莱克在播客节目中谈到了 AI 模型究竟有没有感知能力的争议。 这个问题在 AI 圈内争论已久，也逐渐进入公众视野。今年 4 月，Anthropic …",
+        "url": "https://www.ithome.com/1/043/940.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 18 Dec 2026 03:53:31 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": []
+      },
+      {
+        "id": "ithome-2-1797566975098",
+        "title": "比 Siri 好用：iPhone 版 Skydive AI 智能体 Poki 登场，动嘴就能刷小红书",
+        "summary": "IT之家 12 月 18 日消息，开发者 @openmys 今天（12 月 18 日）在 X 平台发布推文， 宣布开源 Poki 智能体项目，是一款在 iPhone 上运行的开源智能体项目，可以完成当前 Siri 无法做到的任务。 推文称，Poki 支持实时语音控制（无需语音 A…",
+        "url": "https://www.ithome.com/1/043/939.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 18 Dec 2026 03:52:01 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "aiNews",
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-3-1797566975098",
+        "title": "时隔五年 HUAWEI 标回归：中国电信天翼终端麦芒 50 开售，麒麟 8020 加 8800mAh 电池，2599 元起",
+        "summary": "IT之家 12 月 18 日消息，中国电信天翼终端旗下麦芒 50 手机现已正式发售，机身背面除了麦芒品牌标识，重新出现了“HUAWEI”标识，定价 2599 元起，国补到手价 2209.15 元起。 256GB 版本 2599 元，国补到手价 2209.15 元 512GB 版本…",
+        "url": "https://www.ithome.com/1/043/937.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 18 Dec 2026 03:50:44 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "top500",
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-4-1797566975098",
+        "title": "AI 原生汽车“超级具身智能”登场：首款“纯血豆包车型”赛力斯赛豆科技 AIVA ME7 官宣“生命进化日”活动 12 月 21 日举办",
+        "summary": "IT之家 12 月 18 日消息，火山引擎和赛力斯投资的赛豆科技 AIVA 宣布，将于 12 月 21 日 14:00 举行“AIVA 生命进化日”活动，并预告将跟随影视飓风走近 AIVA ME7 背后的技术，展示其所称的“超级具身智能”如何改变汽车。 公开信息显示，AIVA 是…",
+        "url": "https://www.ithome.com/1/043/936.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 18 Dec 2026 03:45:33 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "aiNews",
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-5-1797566975098",
+        "title": "我国商业测运控能力取得创新性突破，中国卫通顺利完成船载卫星测控试验任务",
+        "summary": "IT之家 12 月 18 日消息，中国卫通公众号今天（18 日）上午发文宣布，近日，由中国卫通牵头，联合商业航天器测控产业领域合作伙伴，在我国南海海域顺利完成面向卫星长期在轨管理场景的船载测控试验任务。本次试验是中国卫通 首次使用海基平台执行在轨卫星测控管理工作 ，标志着我国商业…",
+        "url": "https://www.ithome.com/1/043/935.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 18 Dec 2026 03:39:44 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
@@ -1172,45 +1254,110 @@
         ]
       },
       {
-        "id": "ithome-1-1797529319551",
-        "title": "曝鸿海子公司近百颗英伟达 B200 芯片失窃，涉事员工已被羁押",
-        "summary": "IT之家 12 月 17 日消息，据《日经亚洲》今日报道，鸿海集团旗下 AI 服务器制造商工业富联子公司鸿佰科技解雇了数名涉嫌参与英伟达 B200 芯片盗窃事件的员工，涉案芯片数量达到近百颗。 鸿海表示，鸿佰科技在发现货运数据存在异常、并观察到包括生产线员工在内的多名员工行为可疑…",
-        "url": "https://www.ithome.com/1/043/784.htm",
+        "id": "ithome-6-1797566975098",
+        "title": "地平线余凯发布征程 7P 智驾芯片：迈向 L4 级自动驾驶的超级计算平台，2027 年推向市场",
+        "summary": "IT之家 12 月 18 日消息，2026 地平线技术生态大会于今日（12 月 18 日）举行，地平线创始人兼 CEO 余凯正式发布 征程 7P 智驾芯片 。 面效比提升 3 倍 感知信息量提升 16 倍 典型模型性能提升 5 倍 系统总线带宽提升 4 倍 BPU 可用带宽提升 …",
+        "url": "https://www.ithome.com/1/043/934.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 15:55:19 GMT",
+        "publishedAt": "Fri, 18 Dec 2026 03:36:27 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
         ],
         "tags": [
-          "aiNews"
+          "marketing"
         ]
       },
       {
-        "id": "ithome-2-1797529319551",
-        "title": "可以给“大肥鱼”打电话了，DeepSeek 语音聊天功能上线",
-        "summary": "IT之家 12 月 17 日消息，DeepSeek 近日迎来功能上新，带来了“语音助手”功能，支持陪聊、回答问题、查信息、帮写、帮分析等能力。 IT之家实测，DeepSeek“语音助手”功能支持音色更换，提供贝壳（百变活泼）、白浪（明朗坚定）、海星（俏皮甜美）和暗潮（低沉浑厚）四…",
-        "url": "https://www.ithome.com/1/043/783.htm",
+        "id": "ithome-7-1797566975098",
+        "title": "首发价 2899 元：小米米家冰箱巨能装 Pro 513L 法式开启预约，双系统设计、机身薄至 60cm",
+        "summary": "IT之家 12 月 18 日消息，小米旗下米家冰箱巨能装 Pro 513L 法式现已在有品（ 点此访问 ）正式开启预约，并公布了首发价，该产品定价 3499 元，首发价 2899 元。 据介绍，这款冰箱采用双系统设计，带有 2 个蒸发器、2 个风机，可减少食材串味现象，高效锁鲜。…",
+        "url": "https://www.ithome.com/1/043/933.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 15:53:39 GMT",
+        "publishedAt": "Fri, 18 Dec 2026 03:34:32 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
         ],
         "tags": [
-          "aiNews"
+          "top500",
+          "marketing"
         ]
       },
       {
-        "id": "ithome-3-1797529319551",
-        "title": "澎湃 OS 4.0.100.1 Beta 测试版推送，小米 18 Fold「传奇一瞬」、「调色盘」上线",
-        "summary": "IT之家 12 月 17 日消息， 小米澎湃 OS 4.0.100.1 Beta 测试版已推送 ，新增录屏上岛、信号堆叠、应用多音量改版、三方密码管理器、相册切换浏览顺序等，更新机型包括 Xiaomi 18 Fold 、 Xiaomi 18 Pro Max 、 REDMI K10…",
-        "url": "https://www.ithome.com/1/043/782.htm",
+        "id": "ithome-8-1797566975098",
+        "title": "1:1 复刻标准 A4 版式：汉王手写办公本 M10 Max 官宣 12 月 24 日发布，13.3 英寸 300PPI 墨水屏配高通跃龙 QCS8550",
+        "summary": "IT之家 12 月 18 日消息，汉王发文，预热旗下汉王手写办公本 M10 Max 将于 12 月 24 日晚 8 点发布。 该机轮廓方正，左侧提供实体翻页按键，正面配有一块 13.3 英寸 300PPI“Oxide 增压瞬浮屏”墨水屏面板，结合 T2000 快刷引擎，主打 1:…",
+        "url": "https://www.ithome.com/1/043/932.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 15:37:23 GMT",
+        "publishedAt": "Fri, 18 Dec 2026 03:30:17 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-9-1797566975098",
+        "title": "Mistral 预览 DeepSeek V4.1 Flash 1214 同档性能模型，仅需 55% 参数",
+        "summary": "IT之家 12 月 18 日消息，法国人工智能企业 Mistral AI 当地时间 17 日发布了其最新高效开源模型 Mistral 5 Nano / Flash 的预览版。 这两款模型也被称为 \"NemoChonks\"，是 NVIDIA（英伟达）Nemotron 联盟计划的产物…",
+        "url": "https://www.ithome.com/1/043/930.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 18 Dec 2026 03:26:05 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "aiNews",
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-10-1797566975098",
+        "title": "美国一男子听信 Grok 赌博建议输光积蓄后自杀，遗属把 xAI 告上法庭",
+        "summary": "IT之家 12 月 18 日消息，据彭博社报道，美国马里兰州 27 岁男子理查德 · 韦布五世的家人将马斯克旗下的 xAI 告上法庭，称其 听信聊天机器人 Grok 的赌博建议，输光毕生积蓄 ，后来又 按照 Grok 提供的方法自杀身亡 。 当地时间 17 日，韦布一家向得克萨斯…",
+        "url": "https://www.ithome.com/1/043/929.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 18 Dec 2026 03:25:59 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": []
+      },
+      {
+        "id": "ithome-11-1797566975098",
+        "title": "动嘴不动手：iPhone Duo 版 Skydive 上线，让 AI 听话自动加购星巴克",
+        "summary": "IT之家 12 月 18 日消息，开发者 Eliot Hertenstein 今天（12 月 18 日）在 X 平台发布推文， 宣布在苹果首款折叠 iPhone Duo 上，成功移植 OpenAI 的 AI 电脑操作工具 Skydive。 该开发者还附上了一段 69 秒的演示视频…",
+        "url": "https://www.ithome.com/1/043/927.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 18 Dec 2026 03:23:15 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "aiNews",
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-12-1797566975098",
+        "title": "把血压计戴在手上：荣耀 HONOR Life Watch H3 开售，国补后 1274.15 元",
+        "summary": "IT之家 12 月 18 日消息，荣耀 HONOR Life Watch H3 腕式电子血压计现已在京东发售，厂商指导价为 1499 元，国补后到手价 1274.15 元。 京东 HONOR Life Watch H3 腕式电子血压计 1499 元 直达链接 HONOR Life…",
+        "url": "https://www.ithome.com/1/043/926.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 18 Dec 2026 03:21:46 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
@@ -1220,132 +1367,13 @@
         ]
       },
       {
-        "id": "ithome-4-1797529319551",
-        "title": "V社 Steam Deck 掌机迎更新：允许断网后手动切换离线模式",
-        "summary": "IT之家 12 月 17 日消息，Valve 近日为 Steam 客户端推送更新。对 Steam Deck 掌机用户来说， 本次更新将允许断网后手动切换至离线模式 。 据了解，这项限制最早可以追溯至 2022 年 8 月。当时，V社在 Steam Deck 出货不到半年加入了这个…",
-        "url": "https://www.ithome.com/1/043/781.htm",
+        "id": "ithome-13-1797566975098",
+        "title": "马斯克自曝 17 年前委屈往事：芒格当面唱衰特斯拉，却未提及已重仓比亚迪",
+        "summary": "IT之家 12 月 18 日消息，全球首富埃隆 · 马斯克（Elon Musk）昨日（12 月 17 日）在 X 平台发布推文， 回忆 17 年前和已故投资人查理 · 芒格（Charlie Munger）的往事，称当时他唱衰特斯拉时已投资比亚迪。 IT之家查询公开资料，芒格（19…",
+        "url": "https://www.ithome.com/1/043/924.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 15:29:40 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": []
-      },
-      {
-        "id": "ithome-5-1797529319551",
-        "title": "Epic 游戏商城 2026 圣诞 15 连送第二弹：《沙石镇时光》24 小时内免费领，Steam 国区 98 元",
-        "summary": "IT之家 12 月 17 日消息，Epic 游戏商城 2026 年圣诞假日特惠免费游戏活动正式开启，第二款神秘游戏现已揭晓，为《 沙石镇时光 》，24 小时（IT之家注：12 月 18 日 0 时至 24 时）免费领取。 《沙石镇时光》由 Pathea Games 开发，是《波西…",
-        "url": "https://www.ithome.com/1/043/780.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 15:28:19 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": []
-      },
-      {
-        "id": "ithome-6-1797529319551",
-        "title": "摩根大通推出全新 AI 平台：近 1.1 万名财富顾问每人配 25 个智能体，能模仿顶级银行家工作方式",
-        "summary": "IT之家 12 月 17 日消息，据外媒 CNBC 今天报道，摩根大通正在推出全新 AI 平台。该机构近 1.1 万名财富管理顾问，每人都能分到 25 个专业智能体。 摩根大通私人银行 AI 与创新负责人穆 · 哈利法表示，这些智能体将与财管顾问合作完成大部分工作，包含贷款或授信…",
-        "url": "https://www.ithome.com/1/043/779.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 15:22:31 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": [
-          "aiNews",
-          "marketing"
-        ]
-      },
-      {
-        "id": "ithome-7-1797529319551",
-        "title": "珍稀文献有了赛博分身：国家图书馆联合多家机构发布古籍数字资源约 1.3 万部",
-        "summary": "IT之家 12 月 17 日消息，据央视新闻今日报道，今天（12 月 17 日），国家图书馆联合多家古籍存藏机构发布古籍数字资源 13896 部， 其中“中华古籍资源库”新增发布 7336 部 。 至此， 全国古籍及特藏文献影像资源总量达 17.6 万部（件） 。 IT之家查询获…",
-        "url": "https://www.ithome.com/1/043/778.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 15:17:03 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": [
-          "marketing"
-        ]
-      },
-      {
-        "id": "ithome-8-1797529319551",
-        "title": "豆瓣评分跌破 6.0 后，漫威《复仇者联盟 5》最新预测票房降至 12.29 亿",
-        "summary": "IT之家 12 月 17 日消息，漫威新片《复仇者联盟 5：毁灭之日》已于昨日在中国内地正式上映，比北美提前两天，票房已破 3 亿。 本片昨日豆瓣开分 6.3， 今日却直接下跌至了 6.0 ，与《牛来》处于同一分数线。IT之家注意到，据灯塔专业版， 影片《复仇者联盟 5》最新预测…",
-        "url": "https://www.ithome.com/1/043/777.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 15:10:56 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": []
-      },
-      {
-        "id": "ithome-9-1797529319551",
-        "title": "AI 伪造“张家界大峡谷玻璃桥坍塌”案宣判，被告获刑八个月",
-        "summary": "IT之家 12 月 17 日消息，据央视今日报道，湖南张家界市慈利县人民法院对利用 AI 造谣“张家界大峡谷玻璃桥坍塌”一案宣判。被告人马某某犯编造、故意传播虚假信息罪，被判处有期徒刑八个月。 2026 年 4 月 26 日，一则“湖南张家界大峡谷玻璃桥垮塌”短视频在某视频平台发…",
-        "url": "https://www.ithome.com/1/043/776.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 15:08:34 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": [
-          "marketing"
-        ]
-      },
-      {
-        "id": "ithome-10-1797529319551",
-        "title": "莲花全球首款超混 SUV 超跑车型 For Me Scura 开启交付，限量 66 台",
-        "summary": "IT之家 12 月 17 日消息，莲花中国今天宣布，全新 For Me Scura 陆续开始交付，首批已抵达全国门店。该车是莲花集团全球首款超混 SUV 车型，官方指导价 66.8 万元， 全球限量发售 66 台 。 IT之家了解到，该车型采用哑光灰车漆搭配碳纤维外观组件，内饰采…",
-        "url": "https://www.ithome.com/1/043/775.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 15:05:55 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": []
-      },
-      {
-        "id": "ithome-11-1797529319551",
-        "title": "小岛秀夫：《OD》游戏即将进入打磨和完善阶段",
-        "summary": "IT之家 12 月 17 日消息，小岛秀夫昨日接受日本杂志《anan》采访时透露：“ 《OD》即将进入打磨和完善阶段 …… 虽然我还不知道最终效果会如何，但我觉得这款游戏可能会让人们害怕敲门声。” 从目前的公开信息来看，《OD》似乎并不是一款传统意义的恐怖游戏，而是融合了电影叙事…",
-        "url": "https://www.ithome.com/1/043/773.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 14:55:41 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": []
-      },
-      {
-        "id": "ithome-12-1797529319551",
-        "title": "网易《逆水寒》手游全新 DIY【拼豆】玩法即将上线：伏羲 AI 加持，拼完还能戴身上",
-        "summary": "IT之家 12 月 17 日消息，网易《逆水寒》手游今日官宣，全新 DIY【 拼豆 】玩法即将上线。 12 月 25 日 新版本上线当天，即可免费获取佩饰「拼豆小笺」，开启拼豆玩法。 从一颗颗豆子的颜色，到整幅图案的设计，再到最后的熨烫定型，现实里拼豆的快乐，都在游戏中进行了还原…",
-        "url": "https://www.ithome.com/1/043/772.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 14:50:02 GMT",
+        "publishedAt": "Fri, 18 Dec 2026 03:07:28 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
@@ -1356,13 +1384,13 @@
         ]
       },
       {
-        "id": "ithome-13-1797529319551",
-        "title": "先进芯片没电也得歇菜：国家能源局预计 2030 年全国算力或将“吃”掉 8 个三峡大坝",
-        "summary": "IT之家 12 月 17 日消息，据澎湃新闻报道，人工智能快速扩张对电力系统提出了新挑战：以美国为典型，制约因素来自电力供应能力不足，电力基础设施建设滞后于算力扩张，是“算在等电”。近日在《财经》年会“人工智能时代的能源挑战”论坛上，多位行业人士集中讨论了算力扩张与电力系统的对接…",
-        "url": "https://www.ithome.com/1/043/771.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 14:48:52 GMT",
+        "id": "ifanr-0-1797566976048",
+        "title": "2026 年度单词：AI 时代，我们更需要「能动性」",
+        "summary": "Use agents. Have agency. #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1701933?utm_source=rss&utm_medium=rss&utm_campaign",
+        "source": "爱范儿",
+        "sourceId": "ifanr",
+        "publishedAt": "Fri, 18 Dec 2026 03:07:10 +0000",
         "prefer": [
           "aiNews",
           "hotTopics"
@@ -1370,39 +1398,45 @@
         "tags": [
           "aiNews"
         ]
-      },
-      {
-        "id": "ithome-14-1797529319551",
-        "title": "全球最先进之一，美光投资 250 亿美元拟建设在美首个高带宽内存先进封装基地",
-        "summary": "IT之家 12 月 17 日消息，美光科技今日宣布计划投资 250 亿美元 （IT之家注：现汇率约合 1,677.97 亿元人民币） ，在纽约州马西（Marcy）建设其在美国本土的 首个 高带宽内存（HBM）先进封装基地，面向未来 HBM 产品。 据官方新闻稿，该基地将配备用于先…",
-        "url": "https://www.ithome.com/1/043/770.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 17 Dec 2026 14:45:57 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": []
       }
     ],
     "startup": [
       {
-        "id": "cyzone-0-1797529325191",
-        "title": "住宅小区公共收益管理规范提速，物业服务更透明",
-        "summary": "",
-        "url": "https://www.cyzone.cn/article/857603.html",
-        "source": "创业邦",
-        "sourceId": "cyzone",
-        "publishedAt": "Thu, 17 Dec 2026 07:52:53 GMT",
+        "id": "tmtpost-2-1797566977931",
+        "title": "巴西总统一句抱怨，戳中美国软肋",
+        "summary": "迈阿密G20像一次提前到来的预演。它提醒所有人，这一轮技术浪潮，可能不会给后来者留下太多弯道超车的机会。",
+        "url": "https://www.tmtpost.com/8245192.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Fri, 18 Dec 2026 09:59:14 +0800",
         "prefer": [
-          "startup",
-          "industryInvest"
+          "industryInvest",
+          "aiNews"
         ],
-        "tags": []
+        "tags": [
+          "startup"
+        ]
       },
       {
-        "id": "tmtpost-9-1797529323258",
+        "id": "tmtpost-6-1797566977931",
+        "title": "创新药这一年：千亿美元BD换轨，地缘“噪声”倒逼能力型出海",
+        "summary": "多家机构研判，审评制度优化带动创新药上市节奏提速，一批Biotech迈入盈利兑现周期，ADC、IO 2.0等赛道涌现具备全球竞争力的临床数据，BD合作也从单一分子授权，升级为平台层面的深度绑定。",
+        "url": "https://www.tmtpost.com/8244613.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Fri, 18 Dec 2026 08:15:00 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": [
+          "industryInvest",
+          "marketing",
+          "startup"
+        ]
+      },
+      {
+        "id": "tmtpost-16-1797566977931",
         "title": "从Token消耗到算力回报，全球金融业的平安样本",
         "summary": "对于全球金融业而言，平安样本的意义或许并不只是用约2倍的算力增长支撑20倍的Token输出，而是当智能成为新的生产要素，一家大型金融集团如何生产智能、配置智能，并最终经营智能。",
         "url": "https://www.tmtpost.com/8242567.html",
@@ -1419,21 +1453,7 @@
         ]
       },
       {
-        "id": "cyzone-1-1797529325191",
-        "title": "柚家纸巾因致癌物超标被罚",
-        "summary": "天眼查经营风险信息显示，近日，柚家纸巾关联公司上海柚家科技有限公司因以不合格产品冒充合格产品，被上海市徐汇区市场监督管理局罚款3300余元，并被没收非法财物和违法所得。处罚事由显示，该公司标称生产的“柚家厨房纸巾”因丙烯酰胺项目不符合标准要求，被判定为不合格产品，此外，该公司被查…",
-        "url": "https://www.cyzone.cn/article/857602.html",
-        "source": "创业邦",
-        "sourceId": "cyzone",
-        "publishedAt": "Thu, 17 Dec 2026 04:00:37 GMT",
-        "prefer": [
-          "startup",
-          "industryInvest"
-        ],
-        "tags": []
-      },
-      {
-        "id": "leiphone-13-1797529323722",
+        "id": "leiphone-14-1797566983785",
         "title": "阿里速卖通Brand+入选联合国报告",
         "summary": "阿里巴巴旗下跨境电商平台速卖通的“Brand+品牌出海计划”，日前入选联合国《2026中国上市公司全球化发展报告》。报告指出，速卖通Brand+的成功实践为中国企业高质量出海提供了重要启示：跨境出海进入品牌化、高质量发展的新阶段，速卖通已经从单纯的销售渠道向品牌成长基础设施跃迁。…",
         "url": "https://www.leiphone.com/category/industrynews/fUodxHaFAR2xzieS.html",
@@ -1451,7 +1471,7 @@
         ]
       },
       {
-        "id": "ifanr-6-1797529320915",
+        "id": "ifanr-9-1797566976048",
         "title": "早报｜国行iPhone可接收地震预警/民航局回应充电宝新规/汽车新国标要求保留实体按键",
         "summary": "· 新国标充电宝卖到四五百元、民航局回应将预留过渡期 · 蔡浩宇创业后的首款 AI 游戏《群星低语》将停服，玩家可申请全额退款 · 百度回应文心智能体平台停运：相关能力已并入「百度一镜」 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
         "url": "https://www.ifanr.com/1702057?utm_source=rss&utm_medium=rss&utm_campaign",
@@ -1469,39 +1489,7 @@
         ]
       },
       {
-        "id": "cyzone-2-1797529325191",
-        "title": "奶蛙科技成立不到1年",
-        "summary": "12月16日，“奶龙”IP运营方发布律师声明，称个别主体围绕“奶蛙”相关形象与标识申请了近200件商标，要求立即停止未经授权的商业化使用、推广、对外授权及相关商标申请等行为。 天眼查App显示，北京奶蛙科技有限公司名下已有199条商标信息，包括“奶蛙”“奶娃”“奶氏家族”“MIL…",
-        "url": "https://www.cyzone.cn/article/857468.html",
-        "source": "创业邦",
-        "sourceId": "cyzone",
-        "publishedAt": "Wed, 16 Dec 2026 07:26:10 GMT",
-        "prefer": [
-          "startup",
-          "industryInvest"
-        ],
-        "tags": [
-          "marketing"
-        ]
-      },
-      {
-        "id": "cyzone-3-1797529325191",
-        "title": "双象股份全资子公司重庆双象光学增资至5亿元",
-        "summary": "12月15日，双象股份（002395）公告称，全资子公司重庆双象光学材料有限公司已完成工商变更登记，注册资本由3亿元增至5亿元，并取得重庆市长寿区市场监督管理局换发的营业执照。公司此前公告，拟以现金向该子公司增资2亿元，增资款全部计入注册资本，用于“年产35万吨特种材料项目”建设…",
-        "url": "https://www.cyzone.cn/article/857467.html",
-        "source": "创业邦",
-        "sourceId": "cyzone",
-        "publishedAt": "Wed, 16 Dec 2026 05:40:55 GMT",
-        "prefer": [
-          "startup",
-          "industryInvest"
-        ],
-        "tags": [
-          "industryInvest"
-        ]
-      },
-      {
-        "id": "ifanr-16-1797529320915",
+        "id": "ifanr-19-1797566976048",
         "title": "ChatGPT Skydive 重新定义 AI 操控电脑，苹果最担心的事情发生了",
         "summary": "奥特曼甚至不需要赢得操作系统战争，就有机会赢得操作系统之上的入口战争。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
         "url": "https://www.ifanr.com/1701296?utm_source=rss&utm_medium=rss&utm_campaign",
@@ -1518,107 +1506,19 @@
         ]
       },
       {
-        "id": "cyzone-4-1797529325191",
-        "title": "广州聚昇600万元控制价采购湖南卫视&芒果TV跨年演唱会宣传服务",
-        "summary": "天眼查App显示，12月12日，广州聚昇投资发展有限公司新增一条招投标中标公告：2026-2027湖南卫视&芒果TV跨年演唱会宣传服务，采购控制价600万元，中标单位为广州珠江体育文化发展股份有限公司（简称珠江文体），中标金额栏为“-”，未披露成交金额。 天眼查App显示，广州聚…",
-        "url": "https://www.cyzone.cn/article/857320.html",
-        "source": "创业邦",
-        "sourceId": "cyzone",
-        "publishedAt": "Tue, 15 Dec 2026 06:08:41 GMT",
+        "id": "sina_tech-7-1797566976355",
+        "title": "国内创业者们如何看待今年的新款iPhone ？",
+        "summary": "原标题：12000+的iPhone你会买吗？ 来源：寻找中国创客 统筹：薛星星 编辑：苏琦 苹果已经成功地将一款消费级电子产品打造成轻奢品，最新发售的 iPhone XS 系列最高配价格已经上探到12799元，是北京市去年月平均工资的1.5倍。有人高呼，今年的苹果一块“肾”已经.…",
+        "url": "http://go.rss.sina.com.cn/redirect.php?url=https://tech.sina.com.cn/t/2018-09-23/doc-ihkmwytn6791142.shtml",
+        "source": "新浪科技",
+        "sourceId": "sina_tech",
+        "publishedAt": "Sun, 23 Sep 2018 06:02:39 GMT",
         "prefer": [
-          "startup",
-          "industryInvest"
-        ],
-        "tags": []
-      },
-      {
-        "id": "cyzone-5-1797529325191",
-        "title": "追觅6.1亿股权被冻结",
-        "summary": "天眼查法律诉讼信息显示，近期，追觅创新科技（苏州）有限公司新增12则股权冻结信息，被执行人为该公司，股权所在企业分别为追觅贸易（厦门）有限公司、追觅智能科技（绍兴）有限公司、追觅创新科技（广东）有限公司、追觅创新智能机器人（广东）有限公司，冻结股权数额合计6.1亿余元人民币，执行…",
-        "url": "https://www.cyzone.cn/article/857319.html",
-        "source": "创业邦",
-        "sourceId": "cyzone",
-        "publishedAt": "Tue, 15 Dec 2026 03:48:45 GMT",
-        "prefer": [
-          "startup",
-          "industryInvest"
-        ],
-        "tags": []
-      },
-      {
-        "id": "cyzone-6-1797529325191",
-        "title": "兰州蓝星纤维再招重整投资人",
-        "summary": "12月12日，兰州蓝星纤维有限公司管理人发布第二轮公开招募重整投资人公告，报名截止2026年12月26日18时。公告称，首轮招募10月22日启动、11月23日18时截止，其间虽有部分意向投资人报名并洽谈，但截至截止日，未有同时符合规定条件并足额缴纳保证金的合格意向投资人。 按首轮…",
-        "url": "https://www.cyzone.cn/article/857191.html",
-        "source": "创业邦",
-        "sourceId": "cyzone",
-        "publishedAt": "Mon, 14 Dec 2026 06:54:24 GMT",
-        "prefer": [
-          "startup",
+          "aiNews",
           "industryInvest"
         ],
         "tags": [
-          "marketing"
-        ]
-      },
-      {
-        "id": "cyzone-7-1797529325191",
-        "title": "ST赛为董事兼研发总监辞任",
-        "summary": "*ST赛为12月13日晚公告，非独立董事、产品研发总监汪玉冰因个人原因辞任，辞职后不再担任公司任何职务。公司与其解除劳动合同，并拟支付经济补偿金及其他费用合计不超过57万元。由于其离任未满12个月仍被视为关联方，本次补偿构成关联交易。公司同时提名现任副总经理袁爱钧为非独立董事候选…",
-        "url": "https://www.cyzone.cn/article/857190.html",
-        "source": "创业邦",
-        "sourceId": "cyzone",
-        "publishedAt": "Mon, 14 Dec 2026 03:41:32 GMT",
-        "prefer": [
-          "startup",
-          "industryInvest"
-        ],
-        "tags": []
-      },
-      {
-        "id": "cyzone-8-1797529325191",
-        "title": "莫少君接连退出红果短剧及旗下公司",
-        "summary": "天眼查App显示，近日，湖北福瑞兴网络科技有限公司发生工商变更，莫少君卸任法定代表人、执行董事、经理，白斌接任法定代表人、经理，并担任董事。 该公司成立于2022年4月，注册资本100万人民币，经营范围含互联网信息服务、第一类增值电信业务、第二类增值电信业务等，由红果短剧关联公司…",
-        "url": "https://www.cyzone.cn/article/856981.html",
-        "source": "创业邦",
-        "sourceId": "cyzone",
-        "publishedAt": "Fri, 11 Dec 2026 04:00:08 GMT",
-        "prefer": [
-          "startup",
-          "industryInvest"
-        ],
-        "tags": [
-          "industryInvest"
-        ]
-      },
-      {
-        "id": "cyzone-9-1797529325191",
-        "title": "猪肉消费价格同比回落，居民餐桌成本也随之减轻",
-        "summary": "",
-        "url": "https://www.cyzone.cn/article/856980.html",
-        "source": "创业邦",
-        "sourceId": "cyzone",
-        "publishedAt": "Fri, 11 Dec 2026 03:36:29 GMT",
-        "prefer": [
-          "startup",
-          "industryInvest"
-        ],
-        "tags": []
-      },
-      {
-        "id": "cyzone-10-1797529325191",
-        "title": "3238万西贝股权再被质押",
-        "summary": "天眼查App显示，近日，内蒙古西贝餐饮集团有限公司新增三则股权质押信息，出质人分别为北京西贝企业管理有限公司、北京千城餐饮管理合伙企业（有限合伙）、北京万店餐饮管理合伙企业（有限合伙），出质股权标的企业为该公司，质权人为中国银行股份有限公司呼和浩特市新华支行、中国农业银行股份有限…",
-        "url": "https://www.cyzone.cn/article/856841.html",
-        "source": "创业邦",
-        "sourceId": "cyzone",
-        "publishedAt": "Thu, 10 Dec 2026 03:31:31 GMT",
-        "prefer": [
-          "startup",
-          "industryInvest"
-        ],
-        "tags": [
-          "top500"
+          "startup"
         ]
       }
     ]
@@ -1628,16 +1528,16 @@
       "IT之家",
       "爱范儿",
       "量子位",
+      "新浪科技",
       "少数派",
       "新浪财经",
-      "新浪科技",
       "钛媒体",
-      "雷锋网",
-      "创业邦"
+      "雷锋网"
     ],
     "failed": [
       "极客公园（HTTP 403）",
-      "数英网（HTTP 403）"
+      "数英网（HTTP 403）",
+      "创业邦（The operation was aborted due to timeout）"
     ]
   }
 }
