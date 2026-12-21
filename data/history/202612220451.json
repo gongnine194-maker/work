@@ -1,0 +1,1592 @@
+{
+  "app": "智讯工作台",
+  "version": 1,
+  "updatedAt": "2026-12-22T04:51:30.435+08:00",
+  "sections": {
+    "aiNews": [
+      {
+        "id": "ithome-0-1797886270754",
+        "title": "苹果 macOS 27.3.1 正式版发布",
+        "summary": "IT之家 12 月 22 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.3.1 更新（内部版本号：26C91），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会…",
+        "url": "https://www.ithome.com/1/045/424.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 19:08:34 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-1-1797886270754",
+        "title": "苹果 iOS/iPadOS 27.3.1 正式版发布",
+        "summary": "IT之家 12 月 22 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS/iPadOS 27.3.1 更新（内部版本号：24C101），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间…",
+        "url": "https://www.ithome.com/1/045/423.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 19:08:33 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-2-1797886270754",
+        "title": "苹果 iPadOS 17.7.12 正式版发布",
+        "summary": "IT之家 12 月 22 日消息，苹果今日向 iPad 用户推送了 iPadOS 17.7.12 更新，本次更新距离上次发布正式版间隔 224 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人…",
+        "url": "https://www.ithome.com/1/045/422.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 19:07:13 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-3-1797886270754",
+        "title": "苹果 iOS/iPadOS 18.7.13 正式版发布",
+        "summary": "IT之家 12 月 22 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS/iPadOS 18.7.13 更新（内部版本号：22H401），本次更新距离上次发布正式版间隔 42 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的…",
+        "url": "https://www.ithome.com/1/045/421.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 19:07:13 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-4-1797886270754",
+        "title": "苹果 iPadOS 26.7.5 正式版发布",
+        "summary": "IT之家 12 月 22 日消息，苹果今日向 iPad 用户推送了 iPadOS 26.7.5 更新，本次更新距离上次发布正式版间隔 14 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布…",
+        "url": "https://www.ithome.com/1/045/420.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 19:07:12 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-5-1797886270754",
+        "title": "苹果 watchOS 27.3.1 正式版发布",
+        "summary": "IT之家 12 月 22 日消息，苹果今日向 Apple Watch 用户推送了 watchOS 27.3.1 更新（内部版本号：24S320），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，…",
+        "url": "https://www.ithome.com/1/045/419.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 19:07:12 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-6-1797886270754",
+        "title": "苹果 visionOS 27.3.1 正式版发布",
+        "summary": "IT之家 12 月 22 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.3.1 更新（内部版本号：24N340），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，…",
+        "url": "https://www.ithome.com/1/045/418.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 19:07:11 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "qbitai-0-1797886272238",
+        "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+        "summary": "“把AI当外挂换不来生产力”",
+        "url": "https://www.qbitai.com/2026/12/518444.html",
+        "source": "量子位",
+        "sourceId": "qbitai",
+        "publishedAt": "Mon, 21 Dec 2026 18:42:33 +0000",
+        "prefer": [
+          "aiNews"
+        ],
+        "tags": [
+          "aiNews"
+        ]
+      },
+      {
+        "id": "qbitai-1-1797886272238",
+        "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
+        "summary": "聚焦物理世界感知和本体控制",
+        "url": "https://www.qbitai.com/2026/12/518393.html",
+        "source": "量子位",
+        "sourceId": "qbitai",
+        "publishedAt": "Mon, 21 Dec 2026 18:26:18 +0000",
+        "prefer": [
+          "aiNews"
+        ],
+        "tags": []
+      },
+      {
+        "id": "ifanr-0-1797886271719",
+        "title": "OpenAI 的 AI 集体失控了，开始恋爱、结婚、生孩子",
+        "summary": "爱情、诗歌与纪念 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1703355?utm_source=rss&utm_medium=rss&utm_campaign",
+        "source": "爱范儿",
+        "sourceId": "ifanr",
+        "publishedAt": "Mon, 21 Dec 2026 17:07:13 +0000",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "aiNews"
+        ]
+      },
+      {
+        "id": "ifanr-1-1797886271719",
+        "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上",
+        "summary": "什么叫机械降神，这就叫机械降神 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1703327?utm_source=rss&utm_medium=rss&utm_campaign",
+        "source": "爱范儿",
+        "sourceId": "ifanr",
+        "publishedAt": "Mon, 21 Dec 2026 16:45:56 +0000",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "aiNews",
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-7-1797886270754",
+        "title": "Epic 喜加一：《我地麻》游戏免费领取",
+        "summary": "IT之家 12 月 22 日消息，Epic 今日送出的游戏是《Demonic Mahjong（我在地府打麻将、我地麻）》， 限免截至 12 月 23 日 0:00 。 领取链接： 《我在地府打麻将》 IT之家附《我在地府打麻将》游戏简介： 《我地麻》是一款以麻将为灵感并结合了麻将…",
+        "url": "https://www.ithome.com/1/045/416.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 16:05:23 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": []
+      },
+      {
+        "id": "ithome-8-1797886270754",
+        "title": "今日冬至：岁首年近，寒冬交九之始",
+        "summary": "IT之家 12 月 22 日消息今日是是二十四节气当中的“冬至”，也是农历当中的重要节气，冬至这天，太阳运行至黄经 270°（冬至点），太阳直射地面的位置到达一年的最南端，太阳几乎直射南回归线（又称为冬至线），阳光对北半球最为倾斜，这也意味着今天是北半球白昼最短的一天。 对于南北…",
+        "url": "https://www.ithome.com/1/045/415.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 16:01:12 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": []
+      },
+      {
+        "id": "tmtpost-0-1797886273550",
+        "title": "China’s “Mini Four-wheelers” Now a Hot Commodity in Global Markets",
+        "summary": "Over the past decade, CFMOTO’s all-terrain vehicle sales jumped from 20,000 units to 200,000, driving the company’s revenue to nearly a tenf…",
+        "url": "https://www.tmtpost.com/8248645.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Mon, 21 Dec 2026 23:43:14 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": []
+      },
+      {
+        "id": "ithome-9-1797886270754",
+        "title": "两起数据泄露事件波及上亿用户，美国电信巨头 AT&T 同意支付 5900 万美元与 43 个州和解",
+        "summary": "IT之家 12 月 21 日消息，据科技媒体 TechCrunch 今天报道， 美国电信运营商 AT&amp;T 将向 43 个州支付 5,900 万美元 （IT之家注：现汇率约合 3.96 亿元人民币） ，就其未能妥善保护客户数据的指控达成和解。 纽约州总检察长利蒂希娅 · 詹…",
+        "url": "https://www.ithome.com/1/045/414.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 15:41:55 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": []
+      },
+      {
+        "id": "ithome-10-1797886270754",
+        "title": "澳门轻轨上线首批新闸机，新增支付宝 / 微信等乘车码、全国交通一卡通",
+        "summary": "IT之家 12 月 21 日消息，据澳门日报今天报道，澳门轻轨首批逾 80 条多元电子支付闸机今起投运，覆盖全线车站。 IT之家从原报道获悉，这些新闸机除了支持单程票、澳门通等本地支付方式外， 还兼容内地常用的乘车码（含微信、支付宝、云闪付）和“全国交通一卡通”（交通联合） ，配…",
+        "url": "https://www.ithome.com/1/045/413.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 15:34:11 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": []
+      },
+      {
+        "id": "ithome-11-1797886270754",
+        "title": "甲骨文押注 AI 数据中心，消息称部分高层目标员工降至 10 万人以下",
+        "summary": "IT之家 12 月 21 日消息，据美国《商业内幕》（Business Insider）12 月 21 日深度报道，在甲骨文从企业软件转向 AI 数据中心业务的过程中，部分高层目标将员工总数削减至 10 万人以下 ；联席 CEO Clay Magouyrk 多次向管理层表示，云计…",
+        "url": "https://www.ithome.com/1/045/412.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 15:27:59 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": []
+      },
+      {
+        "id": "ithome-12-1797886270754",
+        "title": "曝苹果重新设计 iOS“照片”应用：新照片移至屏幕顶部、筛选操作大幅简化",
+        "summary": "IT之家 12 月 21 日消息，代码发掘者 pdfu 今日在 X 平台发文称，苹果正在测试 iOS 系统的新版“照片”应用程序，让用户更轻松地浏览成千上万张照片。 据介绍，新版“照片”应用首次将新旧照片的排序方式改为倒序， 新照片将显示在图库顶端 （IT之家注：此前是底端），从…",
+        "url": "https://www.ithome.com/1/045/411.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 15:23:58 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": []
+      },
+      {
+        "id": "ithome-13-1797886270754",
+        "title": "Meta 被指下载盗版书训练 AI 时为“安娜的档案”做种，上传约 82TiB 数据",
+        "summary": "IT之家 12 月 21 日消息，据 TorrentFreak 报道，起诉 Meta 使用盗版书籍训练 Llama 人工智能模型的作者与出版商群体，已于上周在加利福尼亚州联邦法院提交简易判决动议。 在关联案件中，原告方援引专家估算指控称，Meta 在通过 BitTorrent 从…",
+        "url": "https://www.ithome.com/1/045/410.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 15:16:48 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "aiNews"
+        ]
+      },
+      {
+        "id": "ithome-14-1797886270754",
+        "title": "JBL Clip 6 蓝牙音箱曝光：自带挂扣可当支架使用",
+        "summary": "IT之家 12 月 21 日消息，消息人士 billbil-kun 今日在 Dealabs 平台发文，曝光 JBL Clip 6 便携式蓝牙音箱。 该产品零售价预计为 74.99 欧元 （IT之家注：现汇率约合 536.9 元人民币） ，提供七种配色可选。 据介绍，这款音箱配备多…",
+        "url": "https://www.ithome.com/1/045/409.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 15:12:19 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": []
+      }
+    ],
+    "industryInvest": [
+      {
+        "id": "tmtpost-0-1797886273550",
+        "title": "China’s “Mini Four-wheelers” Now a Hot Commodity in Global Markets",
+        "summary": "Over the past decade, CFMOTO’s all-terrain vehicle sales jumped from 20,000 units to 200,000, driving the company’s revenue to nearly a tenf…",
+        "url": "https://www.tmtpost.com/8248645.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Mon, 21 Dec 2026 23:43:14 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": []
+      },
+      {
+        "id": "tmtpost-1-1797886273550",
+        "title": "金杯电工3.15亿控股佳腾电业，补微细扁电磁线短板｜并购一线",
+        "summary": "拟配套13.67亿可转债，主业并购路径再延续。",
+        "url": "https://www.tmtpost.com/8248565.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Mon, 21 Dec 2026 22:03:38 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": [
+          "industryInvest"
+        ]
+      },
+      {
+        "id": "tmtpost-2-1797886273550",
+        "title": "迪士尼的IMAX对手存诚信争议，但该股仍具备买入价值",
+        "summary": "StoneX表示，尽管迪士尼的“Infinity Vision”（作为IMAX的替代方案）存在一些缺陷，但迪士尼股票仍然值得买入。",
+        "url": "https://www.tmtpost.com/8248590.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Mon, 21 Dec 2026 21:48:04 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": []
+      },
+      {
+        "id": "tmtpost-3-1797886273550",
+        "title": "只会生成逼真画面不算世界模型，智象提出Agentic World Model",
+        "summary": "数字世界的能力越强，物理世界的短板越明显，世界模型要补的正是这一课。",
+        "url": "https://www.tmtpost.com/8248224.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Mon, 21 Dec 2026 18:49:41 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": [
+          "aiNews"
+        ]
+      },
+      {
+        "id": "tmtpost-4-1797886273550",
+        "title": "3130万亿Token之后，失衡的账本与换轨的底座",
+        "summary": "在这场剧烈的重定价里，资本对单纯的用户与故事失去耐心，行业正被迫从单一模型竞赛，强行换轨向大厂全栈算力、不挑卡的极端工程化、世界模型，以及企业组织的重写。",
+        "url": "https://www.tmtpost.com/8239087.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Mon, 21 Dec 2026 18:49:03 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": [
+          "aiNews",
+          "industryInvest"
+        ]
+      },
+      {
+        "id": "tmtpost-5-1797886273550",
+        "title": "Kimi K3退场、Flash接棒，月之暗面的新取舍？",
+        "summary": "杨植麟的战略转向。",
+        "url": "https://www.tmtpost.com/8247588.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Mon, 21 Dec 2026 18:27:41 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": [
+          "aiNews"
+        ]
+      },
+      {
+        "id": "tmtpost-6-1797886273550",
+        "title": "中国品牌正在改写商场的鄙视链",
+        "summary": "过去，判断一个中国品牌做到了哪一步，我们习惯看它能和谁做邻居。 往后，倒可以看看，谁愿意为了和它做邻居，多付一点租金。",
+        "url": "https://www.tmtpost.com/8248030.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Mon, 21 Dec 2026 18:27:15 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "tmtpost-7-1797886273550",
+        "title": "低价大模型，正在吃掉批量任务市场",
+        "summary": "不再比拼 “最强”：低价长上下文模型重塑企业 AI 采购逻辑。",
+        "url": "https://www.tmtpost.com/8247605.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Mon, 21 Dec 2026 18:27:11 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": [
+          "aiNews"
+        ]
+      },
+      {
+        "id": "tmtpost-8-1797886273550",
+        "title": "当初爱奇艺如果选择猥琐发育会怎样",
+        "summary": "文章设想爱奇艺若更早布局免费短剧，或许能争取用户时间与内容供给。AI能降低制作成本，但平台的分发能力、版权合作和观众入口，才是竞争的关键。",
+        "url": "https://www.tmtpost.com/8247822.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Mon, 21 Dec 2026 18:27:05 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "tmtpost-9-1797886273550",
+        "title": "烧钱百亿元折戟中国，OYO靠新故事上市了",
+        "summary": "规模扩张之外，还要把标准和运营做扎实。",
+        "url": "https://www.tmtpost.com/8248109.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Mon, 21 Dec 2026 18:26:02 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": [
+          "industryInvest",
+          "marketing"
+        ]
+      },
+      {
+        "id": "tmtpost-10-1797886273550",
+        "title": "AI让大学文凭变废纸？马克思100年前就说透了真相",
+        "summary": "马克思的含金量还在上升。",
+        "url": "https://www.tmtpost.com/8247167.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Mon, 21 Dec 2026 18:18:37 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": []
+      },
+      {
+        "id": "tmtpost-11-1797886273550",
+        "title": "2027，中国互联网巨头集体二次创业",
+        "summary": "2027年，资本市场会为哪一种创业买单？",
+        "url": "https://www.tmtpost.com/8247882.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Mon, 21 Dec 2026 18:18:32 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": [
+          "industryInvest",
+          "startup"
+        ]
+      },
+      {
+        "id": "tmtpost-12-1797886273550",
+        "title": "携程、字节等巨头相继布局，跨境医疗赛道为何爆火？",
+        "summary": "跨境医疗的吸引力，在于高价值需求，难点则在于背后的高风险与高责任。",
+        "url": "https://www.tmtpost.com/8247954.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Mon, 21 Dec 2026 18:18:27 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": [
+          "top500",
+          "startup"
+        ]
+      },
+      {
+        "id": "tmtpost-13-1797886273550",
+        "title": "黑五分化：TikTok Shop狂欢，Temu和SHEIN换挡",
+        "summary": "一套供应链，难再打天下。",
+        "url": "https://www.tmtpost.com/8248194.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Mon, 21 Dec 2026 18:18:19 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": [
+          "top500"
+        ]
+      },
+      {
+        "id": "tmtpost-14-1797886273550",
+        "title": "天普股份收购案余波：两家上市公司踩雷，艾布鲁押上一半身家",
+        "summary": "跨界投资踩雷",
+        "url": "https://www.tmtpost.com/8248176.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Mon, 21 Dec 2026 18:02:50 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": [
+          "industryInvest",
+          "marketing"
+        ]
+      },
+      {
+        "id": "tmtpost-15-1797886273550",
+        "title": "考研之外，他们选择了“本升专”",
+        "summary": "他们也想靠读书，给自己多找一条出路。",
+        "url": "https://www.tmtpost.com/8248043.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Mon, 21 Dec 2026 17:49:06 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": []
+      },
+      {
+        "id": "tmtpost-16-1797886273550",
+        "title": "一克黄金卖1600块，但之禾这次跟风也太晚了点",
+        "summary": "之禾想懂中国女人的一生。",
+        "url": "https://www.tmtpost.com/8248133.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Mon, 21 Dec 2026 17:49:01 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": []
+      },
+      {
+        "id": "cyzone-0-1797886275005",
+        "title": "珠海科技产业集团增资71亿",
+        "summary": "天眼查App显示，近日，珠海科技产业集团有限公司发生工商变更，新增珠海市人民政府国有资产监督管理委员会为股东，同时，注册资本由500亿元人民币增至约571.03亿元人民币，增幅约14.21%。 该公司成立于2025年5月，法定代表人为郭瑾，经营范围含自有资金投资的资产管理服务、新…",
+        "url": "https://www.cyzone.cn/article/857961.html",
+        "source": "创业邦",
+        "sourceId": "cyzone",
+        "publishedAt": "Mon, 21 Dec 2026 07:36:01 GMT",
+        "prefer": [
+          "startup",
+          "industryInvest"
+        ],
+        "tags": [
+          "industryInvest"
+        ]
+      },
+      {
+        "id": "cyzone-1-1797886275005",
+        "title": "传感器产业迈向感知计算融合，技术路线加快演进",
+        "summary": "",
+        "url": "https://www.cyzone.cn/article/857960.html",
+        "source": "创业邦",
+        "sourceId": "cyzone",
+        "publishedAt": "Mon, 21 Dec 2026 05:42:19 GMT",
+        "prefer": [
+          "startup",
+          "industryInvest"
+        ],
+        "tags": []
+      },
+      {
+        "id": "ifanr-6-1797886271719",
+        "title": "早报｜Claude将拦截大模型预训练研究/OpenAI宣称证出千禧年难题/《沙丘3》取消中国首映礼",
+        "summary": "· 吉利与沃尔沃拟组建合资公司，取得根特工厂 75% 股权 · OpenAI 融资谈判承压，贷款机构要求把期限从 5 年缩短至 3 年 · 腾势 Z 官宣本月底国内上市，量产电车纽北圈速第一 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉…",
+        "url": "https://www.ifanr.com/1702764?utm_source=rss&utm_medium=rss&utm_campaign",
+        "source": "爱范儿",
+        "sourceId": "ifanr",
+        "publishedAt": "Mon, 21 Dec 2026 00:39:48 +0000",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "aiNews",
+          "industryInvest",
+          "marketing"
+        ]
+      }
+    ],
+    "top500": [
+      {
+        "id": "tmtpost-12-1797886273550",
+        "title": "携程、字节等巨头相继布局，跨境医疗赛道为何爆火？",
+        "summary": "跨境医疗的吸引力，在于高价值需求，难点则在于背后的高风险与高责任。",
+        "url": "https://www.tmtpost.com/8247954.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Mon, 21 Dec 2026 18:18:27 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": [
+          "top500",
+          "startup"
+        ]
+      },
+      {
+        "id": "tmtpost-13-1797886273550",
+        "title": "黑五分化：TikTok Shop狂欢，Temu和SHEIN换挡",
+        "summary": "一套供应链，难再打天下。",
+        "url": "https://www.tmtpost.com/8248194.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Mon, 21 Dec 2026 18:18:19 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": [
+          "top500"
+        ]
+      },
+      {
+        "id": "sspai-1-1797886272389",
+        "title": "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
+        "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+        "url": "https://sspai.com/post/120733",
+        "source": "少数派",
+        "sourceId": "sspai",
+        "publishedAt": "Mon, 21 Dec 2026 14:57:33 +0800",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "top500"
+        ]
+      },
+      {
+        "id": "ifanr-5-1797886271719",
+        "title": "vivo S70 上手：挂上氙气闪光灯，它想做一台当代「拍立得」",
+        "summary": "给手机装上一盏闪光灯 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1702793?utm_source=rss&utm_medium=rss&utm_campaign",
+        "source": "爱范儿",
+        "sourceId": "ifanr",
+        "publishedAt": "Mon, 21 Dec 2026 01:43:41 +0000",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "top500"
+        ]
+      },
+      {
+        "id": "qbitai-8-1797886272238",
+        "title": "李斌回应单电机「违背祖训」：打脸就打吧！",
+        "summary": "蔚来再立3年内Flag",
+        "url": "https://www.qbitai.com/2026/12/518279.html",
+        "source": "量子位",
+        "sourceId": "qbitai",
+        "publishedAt": "Mon, 21 Dec 2026 01:00:19 +0000",
+        "prefer": [
+          "aiNews"
+        ],
+        "tags": [
+          "top500"
+        ]
+      },
+      {
+        "id": "cyzone-3-1797886275005",
+        "title": "罗永浩新直播公司大股东关联锤子科技",
+        "summary": "据媒体报道，近日，记者查询发现，在招聘网站上出现一家全新的直播电商公司名为“拾字路口”，让人很容易联想到罗永浩的播客“罗永浩的十字路口”。 天眼查App显示，罗永浩新直播电商关联公司广东拾字路口文化科技有限公司成立于2026年2月，注册资本100万人民币，法定代表人为张燕峰，经营…",
+        "url": "https://www.cyzone.cn/article/857693.html",
+        "source": "创业邦",
+        "sourceId": "cyzone",
+        "publishedAt": "Fri, 18 Dec 2026 05:53:12 GMT",
+        "prefer": [
+          "startup",
+          "industryInvest"
+        ],
+        "tags": [
+          "industryInvest",
+          "top500",
+          "marketing"
+        ]
+      },
+      {
+        "id": "cyzone-14-1797886275005",
+        "title": "3238万西贝股权再被质押",
+        "summary": "天眼查App显示，近日，内蒙古西贝餐饮集团有限公司新增三则股权质押信息，出质人分别为北京西贝企业管理有限公司、北京千城餐饮管理合伙企业（有限合伙）、北京万店餐饮管理合伙企业（有限合伙），出质股权标的企业为该公司，质权人为中国银行股份有限公司呼和浩特市新华支行、中国农业银行股份有限…",
+        "url": "https://www.cyzone.cn/article/856841.html",
+        "source": "创业邦",
+        "sourceId": "cyzone",
+        "publishedAt": "Thu, 10 Dec 2026 03:31:31 GMT",
+        "prefer": [
+          "startup",
+          "industryInvest"
+        ],
+        "tags": [
+          "top500"
+        ]
+      },
+      {
+        "id": "sina_tech-10-1797886272492",
+        "title": "赚了10亿美金，陌陌却不是阿里投资的成功案例？",
+        "summary": "原标题：赚了10亿美金，陌陌却不是阿里的成功案例？| 前操盘手回忆（五） 虎嗅注：本文是《阿里投资：一个昔日操盘者的回忆和思考》的第五篇。在前面的章节里，张鸿平讲述了阿里投天宇朗通、投陌陌、投快的的故事。一个急需解答的问题或许是，作为产业资本，到底该如何衡....",
+        "url": "http://go.rss.sina.com.cn/redirect.php?url=https://tech.sina.com.cn/i/2018-09-23/doc-ihkmwytn6656954.shtml",
+        "source": "新浪科技",
+        "sourceId": "sina_tech",
+        "publishedAt": "Sun, 23 Sep 2018 04:38:57 GMT",
+        "prefer": [
+          "aiNews",
+          "industryInvest"
+        ],
+        "tags": [
+          "industryInvest",
+          "top500"
+        ]
+      },
+      {
+        "id": "sina_tech-12-1797886272492",
+        "title": "解密阿里合伙人 “接班人”创新样本",
+        "summary": "作者：李立 刚在杭州落幕的阿里巴巴2018全球投资者大会，是阿里巴巴宣布“传承计划”之后的第一次投资者大会。作为阿里巴巴传承计划的重要基石，阿里独特的合伙人制度成为投资人和外界关注的焦点。 表面上看，传承计划的直接体现是创始人马云交棒现任CEO 张勇，背后则....",
+        "url": "http://go.rss.sina.com.cn/redirect.php?url=https://tech.sina.com.cn/i/2018-09-23/doc-ihkmwytn6563740.shtml",
+        "source": "新浪科技",
+        "sourceId": "sina_tech",
+        "publishedAt": "Sun, 23 Sep 2018 03:42:46 GMT",
+        "prefer": [
+          "aiNews",
+          "industryInvest"
+        ],
+        "tags": [
+          "top500"
+        ]
+      },
+      {
+        "id": "sina_tech-13-1797886272492",
+        "title": "手机商\"暗战\":供应链汇顶科技供货违约遭OPPO\"拉黑\"",
+        "summary": "作者：周昊 深圳市汇顶科技股份有限公司（以下简称“汇顶科技”）作为目前最大的屏下指纹供应商之一，在今年受到了多家厂商的青睐。 《中国经营报》记者注意到，由于受其他客户压力影响，汇顶科技因未能按承诺向OPPO供货，被OPPO列入供应商禁用名单，禁止期限为5年。....",
+        "url": "http://go.rss.sina.com.cn/redirect.php?url=https://tech.sina.com.cn/i/2018-09-23/doc-ihkmwytn6552006.shtml",
+        "source": "新浪科技",
+        "sourceId": "sina_tech",
+        "publishedAt": "Sun, 23 Sep 2018 03:36:30 GMT",
+        "prefer": [
+          "aiNews",
+          "industryInvest"
+        ],
+        "tags": [
+          "top500"
+        ]
+      }
+    ],
+    "newProducts": [
+      {
+        "id": "ithome-0-1797886270754",
+        "title": "苹果 macOS 27.3.1 正式版发布",
+        "summary": "IT之家 12 月 22 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.3.1 更新（内部版本号：26C91），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会…",
+        "url": "https://www.ithome.com/1/045/424.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 19:08:34 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-1-1797886270754",
+        "title": "苹果 iOS/iPadOS 27.3.1 正式版发布",
+        "summary": "IT之家 12 月 22 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS/iPadOS 27.3.1 更新（内部版本号：24C101），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间…",
+        "url": "https://www.ithome.com/1/045/423.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 19:08:33 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-2-1797886270754",
+        "title": "苹果 iPadOS 17.7.12 正式版发布",
+        "summary": "IT之家 12 月 22 日消息，苹果今日向 iPad 用户推送了 iPadOS 17.7.12 更新，本次更新距离上次发布正式版间隔 224 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人…",
+        "url": "https://www.ithome.com/1/045/422.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 19:07:13 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-3-1797886270754",
+        "title": "苹果 iOS/iPadOS 18.7.13 正式版发布",
+        "summary": "IT之家 12 月 22 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS/iPadOS 18.7.13 更新（内部版本号：22H401），本次更新距离上次发布正式版间隔 42 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的…",
+        "url": "https://www.ithome.com/1/045/421.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 19:07:13 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-4-1797886270754",
+        "title": "苹果 iPadOS 26.7.5 正式版发布",
+        "summary": "IT之家 12 月 22 日消息，苹果今日向 iPad 用户推送了 iPadOS 26.7.5 更新，本次更新距离上次发布正式版间隔 14 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布…",
+        "url": "https://www.ithome.com/1/045/420.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 19:07:12 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-5-1797886270754",
+        "title": "苹果 watchOS 27.3.1 正式版发布",
+        "summary": "IT之家 12 月 22 日消息，苹果今日向 Apple Watch 用户推送了 watchOS 27.3.1 更新（内部版本号：24S320），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，…",
+        "url": "https://www.ithome.com/1/045/419.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 19:07:12 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-6-1797886270754",
+        "title": "苹果 visionOS 27.3.1 正式版发布",
+        "summary": "IT之家 12 月 22 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.3.1 更新（内部版本号：24N340），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，…",
+        "url": "https://www.ithome.com/1/045/418.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 19:07:11 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "ifanr-1-1797886271719",
+        "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上",
+        "summary": "什么叫机械降神，这就叫机械降神 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1703327?utm_source=rss&utm_medium=rss&utm_campaign",
+        "source": "爱范儿",
+        "sourceId": "ifanr",
+        "publishedAt": "Mon, 21 Dec 2026 16:45:56 +0000",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "aiNews",
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-17-1797886270754",
+        "title": "Ninkear 推出 Ybook 14 翻转本，酷睿 3 304 处理器",
+        "summary": "IT之家 12 月 21 日消息，Ninkear 现已在海外市场推出 Ybook 14 翻转本。该产品采用英特尔 Wildcat Lake 平台， 内置 53.88Wh 电池 ，续航号称可达 8 小时，首发售价 674 美元 （IT之家注：现汇率约合 4,521 元人民币） 。 …",
+        "url": "https://www.ithome.com/1/045/401.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 14:45:02 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-19-1797886270754",
+        "title": "OpenAI 公布 GPT-Ada 芯片设计成果：90% 满足标准，吞吐量达参考核 5 倍",
+        "summary": "IT之家 12 月 21 日消息，OpenAI 官网今日发布 Voyager 计划介绍，该公司披露了首个模型 GPT-Ada 在芯片设计与 GPU 内核优化方向的早期内部成果；相关评估基于专有芯片设计与基准测试，模型尚未公开发布。 在 RISC-V CPU 核设计评估中，GPT-…",
+        "url": "https://www.ithome.com/1/045/399.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 14:37:11 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "aiNews",
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-22-1797886270754",
+        "title": "华硕 ROG 预热新款幻 (Zephyrus) 游戏本，CES 2027 发布",
+        "summary": "IT之家 12 月 21 日消息，华硕 (ASUS) 玩家国度 (ROG) 今日发布新品前瞻，为即将在 CES 2027 上发布的新一代幻 (Zephyrus) 游戏本预热。 可以看到，新一代幻延续了此前的极简未来主义 A 面设计， 继续搭载斜向 Slash 条纹 LED 光带 …",
+        "url": "https://www.ithome.com/1/045/395.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 14:16:50 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-24-1797886270754",
+        "title": "OpenAI 与 Anthropic 被曝拟出售未公开前沿 AI 模型的访问权限，部分交易或达数亿美元",
+        "summary": "IT之家 12 月 21 日消息，据 Axios 援引知情人士报道，OpenAI 和 Anthropic 已向潜在合作伙伴提议付费开放未公开发布的前沿 AI 模型访问权限， 部分拟议合作的交易金额涉及九位数（即数亿美元） ，具体交易结构为定制化，会因合作伙伴与使用量而异。 报道称…",
+        "url": "https://www.ithome.com/1/045/392.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 14:00:49 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "aiNews",
+          "marketing"
+        ]
+      }
+    ],
+    "influencerVideos": [
+      {
+        "id": "cyzone-3-1797886275005",
+        "title": "罗永浩新直播公司大股东关联锤子科技",
+        "summary": "据媒体报道，近日，记者查询发现，在招聘网站上出现一家全新的直播电商公司名为“拾字路口”，让人很容易联想到罗永浩的播客“罗永浩的十字路口”。 天眼查App显示，罗永浩新直播电商关联公司广东拾字路口文化科技有限公司成立于2026年2月，注册资本100万人民币，法定代表人为张燕峰，经营…",
+        "url": "https://www.cyzone.cn/article/857693.html",
+        "source": "创业邦",
+        "sourceId": "cyzone",
+        "publishedAt": "Fri, 18 Dec 2026 05:53:12 GMT",
+        "prefer": [
+          "startup",
+          "industryInvest"
+        ],
+        "tags": [
+          "industryInvest",
+          "top500",
+          "marketing"
+        ]
+      },
+      {
+        "id": "cyzone-17-1797886275005",
+        "title": "刘丁硕粉丝超百万",
+        "summary": "近日，张继科在直播中公开晒出聊天记录，质疑刘丁硕或是其团队售卖李宁假货，这导致其直播间无法上架该品牌商品，引发热议。此前，刘丁硕在直播中称有人“倚老卖老”，推出25元90分钟乒乓球体验课扰乱市场，被网友解读为批评张继科。 第三方数据显示，刘丁硕短视频账号近3日持续掉粉，当前粉丝总…",
+        "url": "https://www.cyzone.cn/article/856696.html",
+        "source": "创业邦",
+        "sourceId": "cyzone",
+        "publishedAt": "Wed, 09 Dec 2026 03:57:38 GMT",
+        "prefer": [
+          "startup",
+          "industryInvest"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      }
+    ],
+    "crossCollab": [
+      {
+        "id": "ithome-21-1797886270754",
+        "title": "亚马逊首次向第三方个人 AI 助手开放购物服务，Instinct 率先接入商品信息",
+        "summary": "IT之家 12 月 21 日消息，亚马逊今天宣布与 AI 智能体初创企业 Instinct 达成合作， 使 Instinct 成为首个获得亚马逊官方授权 、 集成其购物服务的第三方个人 AI 助手 ，亚马逊曾在此前禁止 Meta 的 Muse 智能体在其平台上购物。 据介绍，这项…",
+        "url": "https://www.ithome.com/1/045/397.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 14:28:38 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "aiNews",
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-24-1797886270754",
+        "title": "OpenAI 与 Anthropic 被曝拟出售未公开前沿 AI 模型的访问权限，部分交易或达数亿美元",
+        "summary": "IT之家 12 月 21 日消息，据 Axios 援引知情人士报道，OpenAI 和 Anthropic 已向潜在合作伙伴提议付费开放未公开发布的前沿 AI 模型访问权限， 部分拟议合作的交易金额涉及九位数（即数亿美元） ，具体交易结构为定制化，会因合作伙伴与使用量而异。 报道称…",
+        "url": "https://www.ithome.com/1/045/392.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 14:00:49 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "aiNews",
+          "marketing"
+        ]
+      },
+      {
+        "id": "tmtpost-8-1797886273550",
+        "title": "当初爱奇艺如果选择猥琐发育会怎样",
+        "summary": "文章设想爱奇艺若更早布局免费短剧，或许能争取用户时间与内容供给。AI能降低制作成本，但平台的分发能力、版权合作和观众入口，才是竞争的关键。",
+        "url": "https://www.tmtpost.com/8247822.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Mon, 21 Dec 2026 18:27:05 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "tmtpost-14-1797886273550",
+        "title": "天普股份收购案余波：两家上市公司踩雷，艾布鲁押上一半身家",
+        "summary": "跨界投资踩雷",
+        "url": "https://www.tmtpost.com/8248176.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Mon, 21 Dec 2026 18:02:50 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": [
+          "industryInvest",
+          "marketing"
+        ]
+      },
+      {
+        "id": "cyzone-18-1797886275005",
+        "title": "王一博近期涨粉2.6万",
+        "summary": "据媒体报道，乐华娱乐2026年上半年总营收5.12亿元，其中艺人管理业务收入为3.92亿元。统计周期内，王一博没有上新主演剧集，不过，这段时间其持续新增多个全球向品牌合作，同时参与时装周、赛车赛事等公开活动。相关话题#王一博没剧播乐华经纪收入近4亿#引发网友热议。 第三方数据平台…",
+        "url": "https://www.cyzone.cn/article/856593.html",
+        "source": "创业邦",
+        "sourceId": "cyzone",
+        "publishedAt": "Tue, 08 Dec 2026 09:22:10 GMT",
+        "prefer": [
+          "startup",
+          "industryInvest"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      }
+    ],
+    "hotTopics": [
+      {
+        "id": "ithome-0-1797886270754",
+        "title": "苹果 macOS 27.3.1 正式版发布",
+        "summary": "IT之家 12 月 22 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.3.1 更新（内部版本号：26C91），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会…",
+        "url": "https://www.ithome.com/1/045/424.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 19:08:34 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-1-1797886270754",
+        "title": "苹果 iOS/iPadOS 27.3.1 正式版发布",
+        "summary": "IT之家 12 月 22 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS/iPadOS 27.3.1 更新（内部版本号：24C101），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间…",
+        "url": "https://www.ithome.com/1/045/423.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 19:08:33 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-2-1797886270754",
+        "title": "苹果 iPadOS 17.7.12 正式版发布",
+        "summary": "IT之家 12 月 22 日消息，苹果今日向 iPad 用户推送了 iPadOS 17.7.12 更新，本次更新距离上次发布正式版间隔 224 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人…",
+        "url": "https://www.ithome.com/1/045/422.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 19:07:13 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-3-1797886270754",
+        "title": "苹果 iOS/iPadOS 18.7.13 正式版发布",
+        "summary": "IT之家 12 月 22 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS/iPadOS 18.7.13 更新（内部版本号：22H401），本次更新距离上次发布正式版间隔 42 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的…",
+        "url": "https://www.ithome.com/1/045/421.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 19:07:13 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-4-1797886270754",
+        "title": "苹果 iPadOS 26.7.5 正式版发布",
+        "summary": "IT之家 12 月 22 日消息，苹果今日向 iPad 用户推送了 iPadOS 26.7.5 更新，本次更新距离上次发布正式版间隔 14 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布…",
+        "url": "https://www.ithome.com/1/045/420.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 19:07:12 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-5-1797886270754",
+        "title": "苹果 watchOS 27.3.1 正式版发布",
+        "summary": "IT之家 12 月 22 日消息，苹果今日向 Apple Watch 用户推送了 watchOS 27.3.1 更新（内部版本号：24S320），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，…",
+        "url": "https://www.ithome.com/1/045/419.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 19:07:12 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-6-1797886270754",
+        "title": "苹果 visionOS 27.3.1 正式版发布",
+        "summary": "IT之家 12 月 22 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.3.1 更新（内部版本号：24N340），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，…",
+        "url": "https://www.ithome.com/1/045/418.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 19:07:11 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "ifanr-0-1797886271719",
+        "title": "OpenAI 的 AI 集体失控了，开始恋爱、结婚、生孩子",
+        "summary": "爱情、诗歌与纪念 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1703355?utm_source=rss&utm_medium=rss&utm_campaign",
+        "source": "爱范儿",
+        "sourceId": "ifanr",
+        "publishedAt": "Mon, 21 Dec 2026 17:07:13 +0000",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "aiNews"
+        ]
+      },
+      {
+        "id": "ifanr-1-1797886271719",
+        "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上",
+        "summary": "什么叫机械降神，这就叫机械降神 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1703327?utm_source=rss&utm_medium=rss&utm_campaign",
+        "source": "爱范儿",
+        "sourceId": "ifanr",
+        "publishedAt": "Mon, 21 Dec 2026 16:45:56 +0000",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "aiNews",
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-7-1797886270754",
+        "title": "Epic 喜加一：《我地麻》游戏免费领取",
+        "summary": "IT之家 12 月 22 日消息，Epic 今日送出的游戏是《Demonic Mahjong（我在地府打麻将、我地麻）》， 限免截至 12 月 23 日 0:00 。 领取链接： 《我在地府打麻将》 IT之家附《我在地府打麻将》游戏简介： 《我地麻》是一款以麻将为灵感并结合了麻将…",
+        "url": "https://www.ithome.com/1/045/416.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 16:05:23 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": []
+      },
+      {
+        "id": "ithome-8-1797886270754",
+        "title": "今日冬至：岁首年近，寒冬交九之始",
+        "summary": "IT之家 12 月 22 日消息今日是是二十四节气当中的“冬至”，也是农历当中的重要节气，冬至这天，太阳运行至黄经 270°（冬至点），太阳直射地面的位置到达一年的最南端，太阳几乎直射南回归线（又称为冬至线），阳光对北半球最为倾斜，这也意味着今天是北半球白昼最短的一天。 对于南北…",
+        "url": "https://www.ithome.com/1/045/415.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 16:01:12 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": []
+      },
+      {
+        "id": "ithome-9-1797886270754",
+        "title": "两起数据泄露事件波及上亿用户，美国电信巨头 AT&T 同意支付 5900 万美元与 43 个州和解",
+        "summary": "IT之家 12 月 21 日消息，据科技媒体 TechCrunch 今天报道， 美国电信运营商 AT&amp;T 将向 43 个州支付 5,900 万美元 （IT之家注：现汇率约合 3.96 亿元人民币） ，就其未能妥善保护客户数据的指控达成和解。 纽约州总检察长利蒂希娅 · 詹…",
+        "url": "https://www.ithome.com/1/045/414.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 15:41:55 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": []
+      },
+      {
+        "id": "ithome-10-1797886270754",
+        "title": "澳门轻轨上线首批新闸机，新增支付宝 / 微信等乘车码、全国交通一卡通",
+        "summary": "IT之家 12 月 21 日消息，据澳门日报今天报道，澳门轻轨首批逾 80 条多元电子支付闸机今起投运，覆盖全线车站。 IT之家从原报道获悉，这些新闸机除了支持单程票、澳门通等本地支付方式外， 还兼容内地常用的乘车码（含微信、支付宝、云闪付）和“全国交通一卡通”（交通联合） ，配…",
+        "url": "https://www.ithome.com/1/045/413.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 15:34:11 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": []
+      },
+      {
+        "id": "ithome-11-1797886270754",
+        "title": "甲骨文押注 AI 数据中心，消息称部分高层目标员工降至 10 万人以下",
+        "summary": "IT之家 12 月 21 日消息，据美国《商业内幕》（Business Insider）12 月 21 日深度报道，在甲骨文从企业软件转向 AI 数据中心业务的过程中，部分高层目标将员工总数削减至 10 万人以下 ；联席 CEO Clay Magouyrk 多次向管理层表示，云计…",
+        "url": "https://www.ithome.com/1/045/412.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 15:27:59 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": []
+      },
+      {
+        "id": "ithome-12-1797886270754",
+        "title": "曝苹果重新设计 iOS“照片”应用：新照片移至屏幕顶部、筛选操作大幅简化",
+        "summary": "IT之家 12 月 21 日消息，代码发掘者 pdfu 今日在 X 平台发文称，苹果正在测试 iOS 系统的新版“照片”应用程序，让用户更轻松地浏览成千上万张照片。 据介绍，新版“照片”应用首次将新旧照片的排序方式改为倒序， 新照片将显示在图库顶端 （IT之家注：此前是底端），从…",
+        "url": "https://www.ithome.com/1/045/411.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Mon, 21 Dec 2026 15:23:58 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": []
+      }
+    ],
+    "startup": [
+      {
+        "id": "tmtpost-11-1797886273550",
+        "title": "2027，中国互联网巨头集体二次创业",
+        "summary": "2027年，资本市场会为哪一种创业买单？",
+        "url": "https://www.tmtpost.com/8247882.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Mon, 21 Dec 2026 18:18:32 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": [
+          "industryInvest",
+          "startup"
+        ]
+      },
+      {
+        "id": "tmtpost-12-1797886273550",
+        "title": "携程、字节等巨头相继布局，跨境医疗赛道为何爆火？",
+        "summary": "跨境医疗的吸引力，在于高价值需求，难点则在于背后的高风险与高责任。",
+        "url": "https://www.tmtpost.com/8247954.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Mon, 21 Dec 2026 18:18:27 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": [
+          "top500",
+          "startup"
+        ]
+      },
+      {
+        "id": "cyzone-0-1797886275005",
+        "title": "珠海科技产业集团增资71亿",
+        "summary": "天眼查App显示，近日，珠海科技产业集团有限公司发生工商变更，新增珠海市人民政府国有资产监督管理委员会为股东，同时，注册资本由500亿元人民币增至约571.03亿元人民币，增幅约14.21%。 该公司成立于2025年5月，法定代表人为郭瑾，经营范围含自有资金投资的资产管理服务、新…",
+        "url": "https://www.cyzone.cn/article/857961.html",
+        "source": "创业邦",
+        "sourceId": "cyzone",
+        "publishedAt": "Mon, 21 Dec 2026 07:36:01 GMT",
+        "prefer": [
+          "startup",
+          "industryInvest"
+        ],
+        "tags": [
+          "industryInvest"
+        ]
+      },
+      {
+        "id": "cyzone-1-1797886275005",
+        "title": "传感器产业迈向感知计算融合，技术路线加快演进",
+        "summary": "",
+        "url": "https://www.cyzone.cn/article/857960.html",
+        "source": "创业邦",
+        "sourceId": "cyzone",
+        "publishedAt": "Mon, 21 Dec 2026 05:42:19 GMT",
+        "prefer": [
+          "startup",
+          "industryInvest"
+        ],
+        "tags": []
+      },
+      {
+        "id": "cyzone-2-1797886275005",
+        "title": "北京服务机器人产量成倍增长，落地场景加快拓展",
+        "summary": "",
+        "url": "https://www.cyzone.cn/article/857694.html",
+        "source": "创业邦",
+        "sourceId": "cyzone",
+        "publishedAt": "Fri, 18 Dec 2026 06:13:43 GMT",
+        "prefer": [
+          "startup",
+          "industryInvest"
+        ],
+        "tags": [
+          "startup"
+        ]
+      },
+      {
+        "id": "cyzone-3-1797886275005",
+        "title": "罗永浩新直播公司大股东关联锤子科技",
+        "summary": "据媒体报道，近日，记者查询发现，在招聘网站上出现一家全新的直播电商公司名为“拾字路口”，让人很容易联想到罗永浩的播客“罗永浩的十字路口”。 天眼查App显示，罗永浩新直播电商关联公司广东拾字路口文化科技有限公司成立于2026年2月，注册资本100万人民币，法定代表人为张燕峰，经营…",
+        "url": "https://www.cyzone.cn/article/857693.html",
+        "source": "创业邦",
+        "sourceId": "cyzone",
+        "publishedAt": "Fri, 18 Dec 2026 05:53:12 GMT",
+        "prefer": [
+          "startup",
+          "industryInvest"
+        ],
+        "tags": [
+          "industryInvest",
+          "top500",
+          "marketing"
+        ]
+      },
+      {
+        "id": "cyzone-4-1797886275005",
+        "title": "住宅小区公共收益管理规范提速，物业服务更透明",
+        "summary": "",
+        "url": "https://www.cyzone.cn/article/857603.html",
+        "source": "创业邦",
+        "sourceId": "cyzone",
+        "publishedAt": "Thu, 17 Dec 2026 07:52:53 GMT",
+        "prefer": [
+          "startup",
+          "industryInvest"
+        ],
+        "tags": []
+      },
+      {
+        "id": "cyzone-5-1797886275005",
+        "title": "柚家纸巾因致癌物超标被罚",
+        "summary": "天眼查经营风险信息显示，近日，柚家纸巾关联公司上海柚家科技有限公司因以不合格产品冒充合格产品，被上海市徐汇区市场监督管理局罚款3300余元，并被没收非法财物和违法所得。处罚事由显示，该公司标称生产的“柚家厨房纸巾”因丙烯酰胺项目不符合标准要求，被判定为不合格产品，此外，该公司被查…",
+        "url": "https://www.cyzone.cn/article/857602.html",
+        "source": "创业邦",
+        "sourceId": "cyzone",
+        "publishedAt": "Thu, 17 Dec 2026 04:00:37 GMT",
+        "prefer": [
+          "startup",
+          "industryInvest"
+        ],
+        "tags": []
+      },
+      {
+        "id": "cyzone-6-1797886275005",
+        "title": "奶蛙科技成立不到1年",
+        "summary": "12月16日，“奶龙”IP运营方发布律师声明，称个别主体围绕“奶蛙”相关形象与标识申请了近200件商标，要求立即停止未经授权的商业化使用、推广、对外授权及相关商标申请等行为。 天眼查App显示，北京奶蛙科技有限公司名下已有199条商标信息，包括“奶蛙”“奶娃”“奶氏家族”“MIL…",
+        "url": "https://www.cyzone.cn/article/857468.html",
+        "source": "创业邦",
+        "sourceId": "cyzone",
+        "publishedAt": "Wed, 16 Dec 2026 07:26:10 GMT",
+        "prefer": [
+          "startup",
+          "industryInvest"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "cyzone-7-1797886275005",
+        "title": "双象股份全资子公司重庆双象光学增资至5亿元",
+        "summary": "12月15日，双象股份（002395）公告称，全资子公司重庆双象光学材料有限公司已完成工商变更登记，注册资本由3亿元增至5亿元，并取得重庆市长寿区市场监督管理局换发的营业执照。公司此前公告，拟以现金向该子公司增资2亿元，增资款全部计入注册资本，用于“年产35万吨特种材料项目”建设…",
+        "url": "https://www.cyzone.cn/article/857467.html",
+        "source": "创业邦",
+        "sourceId": "cyzone",
+        "publishedAt": "Wed, 16 Dec 2026 05:40:55 GMT",
+        "prefer": [
+          "startup",
+          "industryInvest"
+        ],
+        "tags": [
+          "industryInvest"
+        ]
+      },
+      {
+        "id": "cyzone-8-1797886275005",
+        "title": "广州聚昇600万元控制价采购湖南卫视&芒果TV跨年演唱会宣传服务",
+        "summary": "天眼查App显示，12月12日，广州聚昇投资发展有限公司新增一条招投标中标公告：2026-2027湖南卫视&芒果TV跨年演唱会宣传服务，采购控制价600万元，中标单位为广州珠江体育文化发展股份有限公司（简称珠江文体），中标金额栏为“-”，未披露成交金额。 天眼查App显示，广州聚…",
+        "url": "https://www.cyzone.cn/article/857320.html",
+        "source": "创业邦",
+        "sourceId": "cyzone",
+        "publishedAt": "Tue, 15 Dec 2026 06:08:41 GMT",
+        "prefer": [
+          "startup",
+          "industryInvest"
+        ],
+        "tags": []
+      },
+      {
+        "id": "cyzone-9-1797886275005",
+        "title": "追觅6.1亿股权被冻结",
+        "summary": "天眼查法律诉讼信息显示，近期，追觅创新科技（苏州）有限公司新增12则股权冻结信息，被执行人为该公司，股权所在企业分别为追觅贸易（厦门）有限公司、追觅智能科技（绍兴）有限公司、追觅创新科技（广东）有限公司、追觅创新智能机器人（广东）有限公司，冻结股权数额合计6.1亿余元人民币，执行…",
+        "url": "https://www.cyzone.cn/article/857319.html",
+        "source": "创业邦",
+        "sourceId": "cyzone",
+        "publishedAt": "Tue, 15 Dec 2026 03:48:45 GMT",
+        "prefer": [
+          "startup",
+          "industryInvest"
+        ],
+        "tags": []
+      },
+      {
+        "id": "cyzone-10-1797886275005",
+        "title": "兰州蓝星纤维再招重整投资人",
+        "summary": "12月12日，兰州蓝星纤维有限公司管理人发布第二轮公开招募重整投资人公告，报名截止2026年12月26日18时。公告称，首轮招募10月22日启动、11月23日18时截止，其间虽有部分意向投资人报名并洽谈，但截至截止日，未有同时符合规定条件并足额缴纳保证金的合格意向投资人。 按首轮…",
+        "url": "https://www.cyzone.cn/article/857191.html",
+        "source": "创业邦",
+        "sourceId": "cyzone",
+        "publishedAt": "Mon, 14 Dec 2026 06:54:24 GMT",
+        "prefer": [
+          "startup",
+          "industryInvest"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "cyzone-11-1797886275005",
+        "title": "ST赛为董事兼研发总监辞任",
+        "summary": "*ST赛为12月13日晚公告，非独立董事、产品研发总监汪玉冰因个人原因辞任，辞职后不再担任公司任何职务。公司与其解除劳动合同，并拟支付经济补偿金及其他费用合计不超过57万元。由于其离任未满12个月仍被视为关联方，本次补偿构成关联交易。公司同时提名现任副总经理袁爱钧为非独立董事候选…",
+        "url": "https://www.cyzone.cn/article/857190.html",
+        "source": "创业邦",
+        "sourceId": "cyzone",
+        "publishedAt": "Mon, 14 Dec 2026 03:41:32 GMT",
+        "prefer": [
+          "startup",
+          "industryInvest"
+        ],
+        "tags": []
+      },
+      {
+        "id": "cyzone-12-1797886275005",
+        "title": "莫少君接连退出红果短剧及旗下公司",
+        "summary": "天眼查App显示，近日，湖北福瑞兴网络科技有限公司发生工商变更，莫少君卸任法定代表人、执行董事、经理，白斌接任法定代表人、经理，并担任董事。 该公司成立于2022年4月，注册资本100万人民币，经营范围含互联网信息服务、第一类增值电信业务、第二类增值电信业务等，由红果短剧关联公司…",
+        "url": "https://www.cyzone.cn/article/856981.html",
+        "source": "创业邦",
+        "sourceId": "cyzone",
+        "publishedAt": "Fri, 11 Dec 2026 04:00:08 GMT",
+        "prefer": [
+          "startup",
+          "industryInvest"
+        ],
+        "tags": [
+          "industryInvest"
+        ]
+      }
+    ]
+  },
+  "sources": {
+    "ok": [
+      "IT之家",
+      "爱范儿",
+      "量子位",
+      "少数派",
+      "新浪科技",
+      "新浪财经",
+      "钛媒体",
+      "创业邦"
+    ],
+    "failed": [
+      "极客公园（HTTP 403）",
+      "数英网（HTTP 403）",
+      "雷锋网（The operation was aborted due to timeout）"
+    ]
+  }
+}
