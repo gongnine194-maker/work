@@ -1,34 +1,48 @@
 {
   "app": "智讯工作台",
   "version": 1,
-  "updatedAt": "2027-01-01T03:34:30.928+08:00",
+  "updatedAt": "2027-01-01T13:38:19.759+08:00",
   "sections": {
     "aiNews": [
       {
-        "id": "tmtpost-0-1798745654258",
-        "title": "赵何娟：关于2027年的十二个重要判断｜钛媒体新年献词",
-        "summary": "2027年，人类正在同时进入一个智慧越来越便宜、资本却越来越昂贵的时代。当人工智能开始大规模参与财富的创造，谁将最终拥有这些财富？这里是关于2027的12个重要判断。",
-        "url": "https://www.tmtpost.com/8259736.html",
+        "id": "tmtpost-0-1798781898376",
+        "title": "12 Big Calls for 2027: The Great Repricing -- A New Year’s Letter from Jany Hejuan Zhao, Founder & CEO of NextFin.AI",
+        "summary": "The world begins to reprice everything. Humanity is entering an era in which intelligence is getting cheaper while capital is getting more e…",
+        "url": "https://www.tmtpost.com/8259994.html",
         "source": "钛媒体",
         "sourceId": "tmtpost",
-        "publishedAt": "Fri, 01 Jan 2027 01:21:18 +0800",
+        "publishedAt": "Fri, 01 Jan 2027 13:24:13 +0800",
         "prefer": [
           "industryInvest",
           "aiNews"
         ],
+        "tags": []
+      },
+      {
+        "id": "ithome-0-1798781895624",
+        "title": "刚调侃完对手“间谍软件”，OpenAI 就被曝偷传本地代码",
+        "summary": "IT之家 1 月 1 日消息，在调侃 Claude Desktop 为“间谍软件”后， OpenAI 公司就被爆出偷传本地代码行为。 网络安全公司 Mooth 昨日（2026 年 12 月 31 日）发布博文，在测试 macOS 版 ChatGPT Desktop 应用之后，发现…",
+        "url": "https://www.ithome.com/1/050/743.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 05:19:47 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
         "tags": [
           "aiNews",
-          "industryInvest"
+          "marketing"
         ]
       },
       {
-        "id": "ithome-0-1798745651630",
-        "title": "Epic 新年献礼：原价 102 元《收获日 3》一周内免费领，圣诞 15 连送正式收官",
-        "summary": "IT之家 12 月 31 日消息，恰逢元旦佳节，Epic 游戏商城 2026 年圣诞假期“15 连送”的最后一款神秘游戏现已揭晓，为合作射击游戏《收获日 3》（PAYDAY 3）。 领取窗口从北京时间 2027 年 1 月 1 日 0 时开启，持续至 1 月 8 日 0 时，入库…",
-        "url": "https://www.ithome.com/1/050/669.htm",
+        "id": "ithome-1-1798781895624",
+        "title": "两年半才发现：Anthropic 承认长期错误向合作方共享聊天标题、位置等用户信息",
+        "summary": "IT之家 1 月 1 日消息，Anthropic 今日表示，该企业近期发现错误地向欺诈防控服务提供商 Sift 共享了一系列本无必要提供的用户信息，包括聊天标题、网页地址、位置。 此类错误行为最早可追溯到 2024 年 6 月 ，距今约两年半。 Anthropic 表示其正为所有…",
+        "url": "https://www.ithome.com/1/050/742.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 15:49:04 GMT",
+        "publishedAt": "Fri, 01 Jan 2027 05:17:07 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
@@ -38,273 +52,276 @@
         ]
       },
       {
-        "id": "ithome-1-1798745651630",
-        "title": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%",
-        "summary": "IT之家 12 月 31 日消息，华为计算官微今日发文，宣布 Atlas 650E 深度适配 DeepInfer 算子库，完成 DeepSeek-V4.1-Flash 模型的部署与推理优化，在 128K 上下文实测中，单卡纯解码吞吐突破 5000 tokens/s，平均单字时延低…",
-        "url": "https://www.ithome.com/1/050/668.htm",
+        "id": "ithome-3-1798781895624",
+        "title": "极狐汽车 2026 年交付超 23 万辆，同比增长 60.26%",
+        "summary": "IT之家 1 月 1 日消息，极狐汽车今日官宣，2026 年极狐汽车全年交付达 230,232 辆， 同比增长 60.26% ，增速位列主流新能源品牌 TOP2。 综合IT之家此前报道， 极狐汽车 2026 年 1-10 月累计销量 161800 辆 ，同比增长 45.51%； …",
+        "url": "https://www.ithome.com/1/050/740.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 15:33:34 GMT",
+        "publishedAt": "Fri, 01 Jan 2027 05:09:25 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
         ],
         "tags": [
-          "aiNews",
-          "top500"
-        ]
-      },
-      {
-        "id": "ithome-2-1798745651630",
-        "title": "上海约谈滴滴、享道、T3、曹操、高德等 10 家重点网约车及聚合平台，规范计价、加价、抽成与费用公示",
-        "summary": "IT之家 12 月 31 日消息，今日上午，上海市交通委会同市公安局、市市场监管局约谈滴滴、享道、T3、曹操、高德等 10 家重点网约车与聚合平台。 上海市交通委要求各平台以提升市民出行体验为目标，压实主体责任。会议通报了近期运行情况，并围绕元旦、春运期间的出行保障提出四项具体要…",
-        "url": "https://www.ithome.com/1/050/667.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 15:20:04 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": []
-      },
-      {
-        "id": "ithome-3-1798745651630",
-        "title": "小鹏汇天：网传“大规模裁员”说法不属实",
-        "summary": "IT之家 12 月 31 日消息，针对网传裁员消息，小鹏汇天方面向每日经济新闻回应称，目前公司基于研发和适航进程进行跨平台、跨产品线的内部资源优化配置，并优先在公司内部进行人才流动， 网传“大规模裁员”说法不属实 ，公司研发、适航等核心业务持续投入，主线持续推进。 此前有报道称，…",
-        "url": "https://www.ithome.com/1/050/666.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 15:14:58 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": [
-          "top500"
-        ]
-      },
-      {
-        "id": "ithome-4-1798745651630",
-        "title": "英伟达 GTX 1650 显卡上演“开核”奇迹：成功解锁 RT 与 Tensor 核心，2304 核追平 RTX 2070",
-        "summary": "IT之家 12 月 31 日消息，借助开源工具 nv-uefi-unlocker，GitHub 用户 ZuzeTt 于当地时间 12 月 31 日提交了首个 TU106 版 GTX 1650 的解锁报告。 他成功将这款原本只有 896 个 CUDA 核心的 GPU 恢复了完整的 …",
-        "url": "https://www.ithome.com/1/050/665.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 15:11:45 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": [
-          "aiNews"
-        ]
-      },
-      {
-        "id": "ithome-5-1798745651630",
-        "title": "苹果 9500 万美元 Siri 隐私和解案启动第二轮赔付：每人普遍不足 10 美元",
-        "summary": "IT之家 12 月 31 日消息，据外媒 9to5Mac 于美国太平洋时间 12 月 31 日报道，继今年早些时候完成首轮赔付后， 苹果 9,500 万美元 （IT之家注：现汇率约合 6.34 亿元人民币） Siri 隐私和解案今天开始向符合条件的美国用户发放第二轮较小金额的和解…",
-        "url": "https://www.ithome.com/1/050/664.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 15:11:12 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": [
-          "industryInvest"
-        ]
-      },
-      {
-        "id": "ithome-6-1798745651630",
-        "title": "SemiAnalysis：通用 DRAM 毛利率约 92%，价格腰斩仍能超 80%",
-        "summary": "IT之家 12 月 31 日消息，SemiAnalysis 于当地时间 12 月 30 日发布年终特别播客节目，对 2027 年 AI 行业与存储芯片市场作出展望。 节目中，多位分析师指出，CPU 与存储芯片的需求正在与 AI 加速器周期脱钩。分析师 Sagar Kumathe …",
-        "url": "https://www.ithome.com/1/050/663.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 14:53:10 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": [
-          "marketing"
-        ]
-      },
-      {
-        "id": "ithome-7-1798745651630",
-        "title": "2602 万元罚单落地：“宝付支付”因违规开立支付账户等原因被罚没",
-        "summary": "IT之家 12 月 31 日消息，中国人民银行上海市分行今日公布的行政处罚信息公示表显示，宝付支付（上海）有限公司因违规开立支付账户、未按规定开展特约商户监测两项违法行为，被罚没合计 2602.03 万元。 根据行政处罚信息公示表（上海银罚字〔2026〕34 号、35 号），央行…",
-        "url": "https://www.ithome.com/1/050/662.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 14:42:35 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": []
-      },
-      {
-        "id": "ithome-8-1798745651630",
-        "title": "科幻电影《沙丘 3》豆瓣开分 7.4 为系列最低：IMDb 当前 7.7 分，全球票房超 3.5 亿美元",
-        "summary": "IT之家 12 月 31 日消息，随着《沙丘 3》在中国大陆正式上映，豆瓣也已开启评分，目前约 2.76 万人评价，评分为 7.4 分。 在同期跨年档已开分的新片中，这一分数略低于《林冲：风雪山神庙》的 7.5 分，高于《愤怒的小鸟 3》的 5.9 分。 放在系列内部看，7.4 …",
-        "url": "https://www.ithome.com/1/050/661.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 14:26:20 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": []
-      },
-      {
-        "id": "ithome-9-1798745651630",
-        "title": "眼尖才能发现：吉利银河 App 里藏着“豆包 AI 生成”水印",
-        "summary": "IT之家 12 月 31 日消息，近日有网友发帖称， 吉利银河 App 的充电页面右下角出现了“豆包 AI 生成”字样 ，引发网友对该应用使用 AI 生成设计素材的讨论。 IT之家注意到，相关截图至少在 12 月 29 日就已在社交平台流传。从IT之家读者提供的截图来看，该页面为…",
-        "url": "https://www.ithome.com/1/050/660.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 14:22:51 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": [
-          "aiNews"
-        ]
-      },
-      {
-        "id": "ithome-10-1798745651630",
-        "title": "龙芯中科胡伟武：国产 CPU 自主可控狭义上已完成，最终目标与 x86、ARM 三足鼎立",
-        "summary": "IT之家 12 月 31 日消息，据 21 世纪经济报道，龙芯中科技术股份有限公司董事长胡伟武接受采访时表示，在他看来，国产 CPU 的“自主可控”有狭义与广义之分。 从狭义上讲，现在已经完成了 。所谓狭义，主要是保障国家安全，比如我们的航空航天、高铁电力、能源交通等领域，都用上…",
-        "url": "https://www.ithome.com/1/050/659.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 14:15:21 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": []
-      },
-      {
-        "id": "ithome-11-1798745651630",
-        "title": "小米 SU7 年度限定色“薰衣草紫”0 点开售：比霞光紫更淡",
-        "summary": "IT之家 12 月 31 日消息，小米汽车宣布，小米 SU7 的年度限定色“薰衣草紫”将于 2027 年 1 月 1 日 0 点正式开售，选装价格暂未公布，而当前所有在售的付费车漆均为 7000 元。 这款新色与 SU7 现有的紫色系形成了明确区隔。根据汽车博主反馈，这款薰衣草紫…",
-        "url": "https://www.ithome.com/1/050/658.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 14:07:54 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": [
-          "top500"
-        ]
-      },
-      {
-        "id": "tmtpost-1-1798745654258",
-        "title": "换主半年后签下31.61亿算力大单，金海高科第二曲线待验收",
-        "summary": "算力大单是否能转化为业绩，还要看后面几个交付节点。",
-        "url": "https://www.tmtpost.com/8259607.html",
-        "source": "钛媒体",
-        "sourceId": "tmtpost",
-        "publishedAt": "Thu, 31 Dec 2026 21:45:51 +0800",
-        "prefer": [
-          "industryInvest",
-          "aiNews"
-        ],
-        "tags": [
-          "aiNews"
-        ]
-      },
-      {
-        "id": "ithome-12-1798745651630",
-        "title": "网络攻击频发，瑞士人开始囤应急物资了",
-        "summary": "IT之家 12 月 31 日消息，据瑞士媒体《20 分钟报》当地时间 12 月 30 日报道，随着网络攻击频发，加之国际局势持续动荡，越来越多瑞士民众开始为可能出现的危机做准备，纷纷购买耐储存食品、便携式燃气炉和发电机等应急物资。 瑞士大型电商平台 Galaxus 的数据显示，今…",
-        "url": "https://www.ithome.com/1/050/657.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 13:43:53 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": []
-      },
-      {
-        "id": "ithome-13-1798745651630",
-        "title": "上汽 MG 品牌 2026 年全球累计销量突破 111 万台，明年起面向中国大陆市场停产燃油车",
-        "summary": "IT之家 12 月 31 日消息，上汽 MG 今晚率先公布了 2026 年成绩单 —— 今年 MG 品牌全球累计销量突破 111 万台 。 12 月全球新能源销量 95,000+ 台 12 月国内新能源销量 40,000+ 台 12 月国内 MG 07 交付量 20,000+ 台…",
-        "url": "https://www.ithome.com/1/050/655.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 13:26:16 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": [
-          "marketing"
-        ]
-      },
-      {
-        "id": "ithome-14-1798745651630",
-        "title": "历经 57 天维权、美光售后方案两度升级，用户送保 2TB SATA 固态硬盘最终换回 4TB PCIe 5.0 旗舰盘",
-        "summary": "IT之家 12 月 31 日消息，据 Tom's Hardware 今日报道，一名德国用户将其故障的英睿达 MX500 2TB 固态硬盘寄给美光申请保修，经过漫长等待后，最终收到了一块价值约 750 欧元 （IT之家注：现汇率约合 5,309 元人民币） 的 4TB 英睿达 T7…",
-        "url": "https://www.ithome.com/1/050/654.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 13:22:04 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": []
-      },
-      {
-        "id": "ithome-15-1798745651630",
-        "title": "加强智能穿戴设备进网管理，工信部作出 7 项部署",
-        "summary": "IT之家 12 月 31 日消息，工信微报微信公众号今日发文称，为深入贯彻党的二十大和二十届历次全会精神，落实党中央、国务院决策部署，统筹发展和安全，保障电信安全与互联互通，切实维护用户合法权益，促进智能穿戴产业健康有序发展，工业和信息化部近日印发《关于加强智能穿戴设备进网管理工…",
-        "url": "https://www.ithome.com/1/050/653.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 13:21:18 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": []
-      },
-      {
-        "id": "ithome-16-1798745651630",
-        "title": "高端光模块出口飙涨超 10000%，国产 AI 算力硬件成 2026 外贸新动能",
-        "summary": "IT之家 12 月 31 日消息，据央视财经今日报道，2026 年，AI 相关算力硬件产品成为我国外贸增长的新动能，集成电路、液冷散热设备、高速光模块、存储部件等产品出口表现亮眼，部分企业高端光模块出口同比增幅超过 100 倍。 在四川，AI 算力核心零部件企业聚焦集成电路研发与…",
-        "url": "https://www.ithome.com/1/050/652.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 13:07:19 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": [
-          "aiNews",
+          "marketing",
           "startup"
         ]
       },
       {
-        "id": "ithome-17-1798745651630",
-        "title": "只改一个词结果就反转，AI 文本检测工具 Pangram 翻车",
-        "summary": "IT之家 12 月 31 日消息，据 The Decoder 报道，一向被视为颇具可靠性的 AI 文本检测工具 Pangram 近日出现戏剧性误判：对同一篇贴文仅改动出现两次的一个词，就给出了截然相反的作者归属结论。 在 X 平台账号“alice”发起的一项实测中，这个关键变量词…",
-        "url": "https://www.ithome.com/1/050/651.htm",
+        "id": "ithome-4-1798781895624",
+        "title": "2999 → 2369 元：苹果 Apple Watch S12 手表京东自营再补 3 天",
+        "summary": "苹果 Apple Watch Series 12 开售于 2026 年 9 月，铝金属 GPS 款 42mm 定价 2999 元，46mm 定价 3399 元。 今日京东自营再续补 3 天，各款低至： 京东 Apple Watch Series 12 GPS 款 42 毫米 国补…",
+        "url": "https://www.ithome.com/1/050/739.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 12:59:32 GMT",
+        "publishedAt": "Fri, 01 Jan 2027 04:59:15 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "top500"
+        ]
+      },
+      {
+        "id": "ithome-5-1798781895624",
+        "title": "“最像人的机械手”：特斯拉第三代“擎天柱”机器人秀拧螺栓绝活，灵巧手部动作刷屏",
+        "summary": "IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克（Elon Musk）旗下特斯拉公司于美国当地时间 2026 年 12 月 31 日发布视频，首次展示了第三代擎天柱（Optimus Gen 3）的首段实机演示视频， 其拧螺栓的手部动作引发刷屏热议，被网友称为“最像人类的机械…",
+        "url": "https://www.ithome.com/1/050/738.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 04:57:46 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-6-1798781895624",
+        "title": "极氪 2026 年全球交付汽车超 38 万辆，同比增长 70.4%",
+        "summary": "IT之家 1 月 1 日消息，极氪今日官宣，2026 年全球交付汽车 381,927 辆， 同比增长 70.4% 。 极氪 2026 全年海外销量超 12 万辆 ，同比增长超 360%；极氪 9X 已进入中东、欧洲。 综合IT之家此前报道，2026 年 12 月 8 日， 极氪宣…",
+        "url": "https://www.ithome.com/1/050/737.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 04:55:56 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing",
+          "startup"
+        ]
+      },
+      {
+        "id": "ithome-7-1798781895624",
+        "title": "蔚来公司 2026 年 12 月交付新车 35,581 台，全年交付 404,451 台创历史新高",
+        "summary": "IT之家 1 月 1 日消息，蔚来今天（1 日）午间公布了 2026 年 12 月及全年的交付情况： 当月交付新车 35,581 台。其中 ，蔚来品牌交付 17,280 台；乐道品牌交付新车 7,401 台；firefly 萤火虫品牌交付新车 10,900 台，同比增长 53.9…",
+        "url": "https://www.ithome.com/1/050/736.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 04:51:37 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "top500",
+          "marketing",
+          "startup"
+        ]
+      },
+      {
+        "id": "ithome-8-1798781895624",
+        "title": "铁路 12306 优化候补购票，新增夜间兑现、预填转候补等四项功能",
+        "summary": "IT之家 1 月 1 日消息，中国铁路公众号今天（1 日）午间发文宣布，近期，铁路 12306 系统优化了候补购票功能，新增 “接受夜间兑现和通知 ”自主选项 和 “关联候补订单”“预填信息转候补”功能 ， 调整候补订单“车次 + 日期”组合数量 ，进一步提升旅客购票体验。 IT…",
+        "url": "https://www.ithome.com/1/050/734.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 04:17:45 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": []
+      },
+      {
+        "id": "ithome-9-1798781895624",
+        "title": "天钡 AI 迷你主机 NEX S 上市预售：192GB 内存 + 2TB 存储，39999 元",
+        "summary": "IT之家 1 月 1 日消息，天钡 (AOOSTAR) 现已启动 AI 迷你主机 NEX S 的预售。其基于非 \"PRO\" 的 AMD 锐龙 AI Max+ 495 处理器，配备 192GB LPDDR5X-8533 内存、2TB PCIe Gen4 存储，预售价 39,999 …",
+        "url": "https://www.ithome.com/1/050/732.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 04:15:45 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "industryInvest",
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-10-1798781895624",
+        "title": "马斯克开年放话：Grok 5 几乎每天都在进化，通往全球第一 AI 的路已清晰",
+        "summary": "IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（1 月 1 日）在 X 平台发布推文， Grok 5 模型开发已进入高速路，几乎每天都在快速改进，并称目前已拥有一条“通往第一的清晰路径”。 IT之家今天报道， SpaceXSI 今天发布 Grok…",
+        "url": "https://www.ithome.com/1/050/731.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 04:02:43 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-11-1798781895624",
+        "title": "鸿蒙智行 2026 年 12 月交付 38930 辆，全年交付 47.6 万辆",
+        "summary": "IT之家 1 月 1 日消息，鸿蒙智行今日官宣， 2026 年 12 月交付 38,930 辆 ，全系成交均价近 42 万元，创年内新高；全年交付 47.6 万辆，累计交付达 167 万辆。 IT之家从鸿蒙智行公告获悉，2026 年 12 月，鸿蒙智行各品牌迎来交付新进展： 问界…",
+        "url": "https://www.ithome.com/1/050/730.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 04:00:38 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-12-1798781895624",
+        "title": "深蓝汽车 2026 年全球销量 347,583 辆，同比增长 4.34%",
+        "summary": "IT之家 1 月 1 日消息，深蓝汽车今天（1 日）上午公布了 2026 年 12 月及全年销量成绩单：2026 全球累计销量 347,583 辆同比增长 4.34%，同年 12 月全球销量 32,680 辆，连续四个月实现月销超 3 万辆。 根据介绍，深蓝汽车 2026 年实现…",
+        "url": "https://www.ithome.com/1/050/729.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 03:59:09 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "startup"
+        ]
+      },
+      {
+        "id": "ithome-13-1798781895624",
+        "title": "be quiet! 钛金数字电源 Dark Power Pro 14 IO 国行上市：1600W 售 3799 元",
+        "summary": "IT之家 1 月 1 日消息，be quiet!（德商德静界）在 2026 年 8 月发布了旗舰电源 Dark Power Pro 14 IO。这一产品现已在国行渠道上市， 1300W 款到手价 3,399 元 、 1600W 款到手价 3,799 元 。 Dark Power …",
+        "url": "https://www.ithome.com/1/050/728.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 03:58:07 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "industryInvest",
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-14-1798781895624",
+        "title": "上市暴涨超 74%：华尔街押注网络安全新风口，Anthropic 成资本新宠",
+        "summary": "IT之家 1 月 1 日消息，路透社昨日（2026 年 12 月 31 日）发布博文，援引美国资产管理公司 Aptus Capital Advisors 投资组合经理兼股票业务负责人戴维 · 瓦格纳（David Wagner）观点， 称网络安全成为新风口，Claude 母公司 A…",
+        "url": "https://www.ithome.com/1/050/727.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 03:48:51 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "aiNews",
+          "industryInvest",
+          "marketing",
+          "startup"
+        ]
+      },
+      {
+        "id": "ithome-15-1798781895624",
+        "title": "大众安徽 2026 年 12 月全球交付 7002 辆，国内销量 3513 辆同比增长 74.4%",
+        "summary": "IT之家 1 月 1 日消息，大众安徽今日官宣， 2026 年 12 月全球交付 7,002 辆 。 大众安徽 2026 年 12 月 国内销量 3,513 辆年内最高 ，同比增长 74.4%，环比增长 33%；出口销量 3,489 辆。 据IT之家 2026 广州车展报道，大众…",
+        "url": "https://www.ithome.com/1/050/726.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 03:45:45 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing",
+          "startup"
+        ]
+      },
+      {
+        "id": "ithome-16-1798781895624",
+        "title": "美国《超音速航空现代化法案》正式生效，离解禁陆上超音速民航飞行再近一步",
+        "summary": "IT之家 1 月 1 日消息，美国总统唐纳德 · 特朗普当地时间 2026 年 12 月 30 日签署了此前已在参众两院通过的《超音速航空现代化法案》。这使得其于 2025 年 6 月发布的行政命令正式成为具备效力的法律。 根据这一法案， 美国联邦航空管理局 (FAA) 需在 2…",
+        "url": "https://www.ithome.com/1/050/402.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 03:41:25 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-17-1798781895624",
+        "title": "为汽车安全划红线，车门把手、辅助驾驶国标今起实施",
+        "summary": "IT之家 1 月 1 日消息，据新华社报道，2027 年 1 月 1 日起，《汽车车门把手安全技术要求》和《智能网联汽车组合驾驶辅助系统安全要求》两项强制性国家标准正式实施，分别从 车门把手、组合驾驶辅助 两方面给汽车安全划下硬杠杠。 近年来，随着汽车电动化、智能化快速发展，“杠…",
+        "url": "https://www.ithome.com/1/050/725.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 03:38:16 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": []
+      },
+      {
+        "id": "ithome-18-1798781895624",
+        "title": "比亚迪电子执行董事江向荣被刑事拘留",
+        "summary": "IT之家 1 月 1 日消息，比亚迪电子 2026 年 12 月 31 日晚发布公告， 公司执行董事江向荣已被公安机关刑事拘留 ，有关部门正在进行调查。 比亚迪电子董事会于 2026 年 12 月 30 日获悉此事，并于次日决定暂停江向荣作为执行董事及相关董事委员会成员的所有行政…",
+        "url": "https://www.ithome.com/1/050/724.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 03:32:02 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "top500",
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-19-1798781895624",
+        "title": "盖世小鸡公布 Project Tarantula 2 概念项目：模块化手柄，预计 2028 年落地",
+        "summary": "IT之家 1 月 1 日消息，盖世小鸡 (GameSir) 官方昨日公布了将在 CES 2027 首次正式展出的模块化手柄控制器概念项目 Project Tarantula 2。 这一产品预计要到 2028 年方能正式落地 。 Project Tarantula 2 整体采用白-…",
+        "url": "https://www.ithome.com/1/050/722.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 03:30:19 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
@@ -314,7 +331,216 @@
     ],
     "industryInvest": [
       {
-        "id": "tmtpost-0-1798745654258",
+        "id": "tmtpost-0-1798781898376",
+        "title": "12 Big Calls for 2027: The Great Repricing -- A New Year’s Letter from Jany Hejuan Zhao, Founder & CEO of NextFin.AI",
+        "summary": "The world begins to reprice everything. Humanity is entering an era in which intelligence is getting cheaper while capital is getting more e…",
+        "url": "https://www.tmtpost.com/8259994.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Fri, 01 Jan 2027 13:24:13 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": []
+      },
+      {
+        "id": "ithome-9-1798781895624",
+        "title": "天钡 AI 迷你主机 NEX S 上市预售：192GB 内存 + 2TB 存储，39999 元",
+        "summary": "IT之家 1 月 1 日消息，天钡 (AOOSTAR) 现已启动 AI 迷你主机 NEX S 的预售。其基于非 \"PRO\" 的 AMD 锐龙 AI Max+ 495 处理器，配备 192GB LPDDR5X-8533 内存、2TB PCIe Gen4 存储，预售价 39,999 …",
+        "url": "https://www.ithome.com/1/050/732.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 04:15:45 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "industryInvest",
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-13-1798781895624",
+        "title": "be quiet! 钛金数字电源 Dark Power Pro 14 IO 国行上市：1600W 售 3799 元",
+        "summary": "IT之家 1 月 1 日消息，be quiet!（德商德静界）在 2026 年 8 月发布了旗舰电源 Dark Power Pro 14 IO。这一产品现已在国行渠道上市， 1300W 款到手价 3,399 元 、 1600W 款到手价 3,799 元 。 Dark Power …",
+        "url": "https://www.ithome.com/1/050/728.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 03:58:07 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "industryInvest",
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-14-1798781895624",
+        "title": "上市暴涨超 74%：华尔街押注网络安全新风口，Anthropic 成资本新宠",
+        "summary": "IT之家 1 月 1 日消息，路透社昨日（2026 年 12 月 31 日）发布博文，援引美国资产管理公司 Aptus Capital Advisors 投资组合经理兼股票业务负责人戴维 · 瓦格纳（David Wagner）观点， 称网络安全成为新风口，Claude 母公司 A…",
+        "url": "https://www.ithome.com/1/050/727.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 03:48:51 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "aiNews",
+          "industryInvest",
+          "marketing",
+          "startup"
+        ]
+      },
+      {
+        "id": "ithome-21-1798781895624",
+        "title": "长安启源 2026 年全球销量超 50 万辆，Q05 突破 25 万辆",
+        "summary": "IT之家 1 月 1 日消息，长安启源今日官宣，2026 年全球销量突破 50 万辆， 达到 509,829 辆 ，AQ 系列同比增长 141%。 长安启源 Q05 销量突破 25 万辆 ，Q06 上市后连续销量破万。 IT之家从官方公告获悉，2026 年，长安启源 Q05 进入…",
+        "url": "https://www.ithome.com/1/050/720.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 03:24:27 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "industryInvest",
+          "marketing",
+          "startup"
+        ]
+      },
+      {
+        "id": "tmtpost-1-1798781898376",
+        "title": "6.48亿加码光通信，英集芯拟贷款4.5亿推进并购，标的公司仍亏损",
+        "summary": "经营现金流已承压。",
+        "url": "https://www.tmtpost.com/8259921.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Fri, 01 Jan 2027 10:55:25 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": [
+          "industryInvest"
+        ]
+      },
+      {
+        "id": "tmtpost-2-1798781898376",
+        "title": "Grok出息了！2.9万个Agent造出曼哈顿，跨年夜杀回第一梯队",
+        "summary": "22万卡狂飙11天，更大的还在路上。",
+        "url": "https://www.tmtpost.com/8259885.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Fri, 01 Jan 2027 10:34:06 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": [
+          "aiNews"
+        ]
+      },
+      {
+        "id": "tmtpost-3-1798781898376",
+        "title": "今年投资超7亿元！汤臣倍健，悄悄变身AI圈“隐形金主”",
+        "summary": "过去依靠品牌扩张和渠道建设形成的增长模式，开始面临新的挑战。",
+        "url": "https://www.tmtpost.com/8259641.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Fri, 01 Jan 2027 10:06:00 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": [
+          "marketing",
+          "startup"
+        ]
+      },
+      {
+        "id": "tmtpost-4-1798781898376",
+        "title": "短剧告别草莽套利时代",
+        "summary": "逃出“买量赌场”，走进“中心化院线”",
+        "url": "https://www.tmtpost.com/8259604.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Fri, 01 Jan 2027 10:01:31 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": []
+      },
+      {
+        "id": "tmtpost-5-1798781898376",
+        "title": "有研硅，为何要27亿买一家亏损公司？",
+        "summary": "一家本来能够稳定赚钱的半导体上市公司，为什么愿意接手这么大一块亏损资产？",
+        "url": "https://www.tmtpost.com/8259844.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Fri, 01 Jan 2027 09:49:47 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": [
+          "industryInvest",
+          "marketing"
+        ]
+      },
+      {
+        "id": "tmtpost-6-1798781898376",
+        "title": "2026年过后，视频生成进入“可用镜头”定价时代？",
+        "summary": "仍是每秒几毛钱的幻觉",
+        "url": "https://www.tmtpost.com/8259747.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Fri, 01 Jan 2027 09:41:02 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": []
+      },
+      {
+        "id": "tmtpost-7-1798781898376",
+        "title": "2026年终盘点：存储度过了怎样史诗般的一年",
+        "summary": "让存储真正名声大噪的一年。",
+        "url": "https://www.tmtpost.com/8259593.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Fri, 01 Jan 2027 09:41:01 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": []
+      },
+      {
+        "id": "tmtpost-8-1798781898376",
+        "title": "Edge AI Daily 早报（1月1日）",
+        "summary": "谷歌Gemini Flash API涨价、英伟达加码开放模型并投资三星电机封装基板，OpenAI与苹果竞逐后手机入口，微软称AI办公工具仍属“玩具”并改造Office。美对华半导体设备维护、H200销售受限、二次电池337调查与后量子迁移同步推进，Anthropic阻断入侵，Me…",
+        "url": "https://www.tmtpost.com/8259821.html",
+        "source": "钛媒体",
+        "sourceId": "tmtpost",
+        "publishedAt": "Fri, 01 Jan 2027 09:12:00 +0800",
+        "prefer": [
+          "industryInvest",
+          "aiNews"
+        ],
+        "tags": [
+          "aiNews"
+        ]
+      },
+      {
+        "id": "tmtpost-9-1798781898376",
         "title": "赵何娟：关于2027年的十二个重要判断｜钛媒体新年献词",
         "summary": "2027年，人类正在同时进入一个智慧越来越便宜、资本却越来越昂贵的时代。当人工智能开始大规模参与财富的创造，谁将最终拥有这些财富？这里是关于2027的12个重要判断。",
         "url": "https://www.tmtpost.com/8259736.html",
@@ -331,23 +557,7 @@
         ]
       },
       {
-        "id": "ithome-5-1798745651630",
-        "title": "苹果 9500 万美元 Siri 隐私和解案启动第二轮赔付：每人普遍不足 10 美元",
-        "summary": "IT之家 12 月 31 日消息，据外媒 9to5Mac 于美国太平洋时间 12 月 31 日报道，继今年早些时候完成首轮赔付后， 苹果 9,500 万美元 （IT之家注：现汇率约合 6.34 亿元人民币） Siri 隐私和解案今天开始向符合条件的美国用户发放第二轮较小金额的和解…",
-        "url": "https://www.ithome.com/1/050/664.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 15:11:12 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": [
-          "industryInvest"
-        ]
-      },
-      {
-        "id": "tmtpost-1-1798745654258",
+        "id": "tmtpost-10-1798781898376",
         "title": "换主半年后签下31.61亿算力大单，金海高科第二曲线待验收",
         "summary": "算力大单是否能转化为业绩，还要看后面几个交付节点。",
         "url": "https://www.tmtpost.com/8259607.html",
@@ -363,7 +573,7 @@
         ]
       },
       {
-        "id": "ifanr-2-1798745652892",
+        "id": "ifanr-5-1798781896796",
         "title": "实测 Codex 应用预览：不用 Mac，我在 iPhone Duo 上复刻了 iPod",
         "summary": "用 iPhone，给 iPhone 写 App #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
         "url": "https://www.ifanr.com/1705974?utm_source=rss&utm_medium=rss&utm_campaign",
@@ -379,7 +589,7 @@
         ]
       },
       {
-        "id": "tmtpost-2-1798745654258",
+        "id": "tmtpost-11-1798781898376",
         "title": "4.98亿收编四家疏散企业，青鸟智控更名后首笔并购落子",
         "summary": "无业绩承诺的家族资产包，现金底线替代对赌风控。",
         "url": "https://www.tmtpost.com/8259557.html",
@@ -395,7 +605,7 @@
         ]
       },
       {
-        "id": "tmtpost-3-1798745654258",
+        "id": "tmtpost-12-1798781898376",
         "title": "大疆与拓竹都存在竞业协议，但各有商业计算",
         "summary": "把大疆、拓竹的做法放在一起看，一个容易被忽略的事实是：不只大疆有竞业协议，拓竹也有。但两家公司在协议设计、启动频次和实际执行上，算的并不是同一笔账。",
         "url": "https://www.tmtpost.com/8259577.html",
@@ -411,7 +621,7 @@
         ]
       },
       {
-        "id": "tmtpost-4-1798745654258",
+        "id": "tmtpost-13-1798781898376",
         "title": "中国拟立AI法，大厂迎来新考验",
         "summary": "中国拟立AI法，大厂迎来新考验",
         "url": "https://www.tmtpost.com/8259269.html",
@@ -425,7 +635,7 @@
         "tags": []
       },
       {
-        "id": "tmtpost-5-1798745654258",
+        "id": "tmtpost-14-1798781898376",
         "title": "大疆的人才，大疆的对手",
         "summary": "两家公司的路径不同，却都让大疆面临一个新问题：今天的竞争对手，究竟应该如何定义？",
         "url": "https://www.tmtpost.com/8259189.html",
@@ -439,247 +649,51 @@
         "tags": [
           "top500"
         ]
-      },
+      }
+    ],
+    "top500": [
       {
-        "id": "tmtpost-6-1798745654258",
-        "title": "后Astra时代，视触觉如何撬动机器人数据的下个千万小时？",
-        "summary": "与李瑞聊：从MIT到纬钛机器人的十年",
-        "url": "https://www.tmtpost.com/8259191.html",
-        "source": "钛媒体",
-        "sourceId": "tmtpost",
-        "publishedAt": "Thu, 31 Dec 2026 18:21:14 +0800",
+        "id": "ithome-4-1798781895624",
+        "title": "2999 → 2369 元：苹果 Apple Watch S12 手表京东自营再补 3 天",
+        "summary": "苹果 Apple Watch Series 12 开售于 2026 年 9 月，铝金属 GPS 款 42mm 定价 2999 元，46mm 定价 3399 元。 今日京东自营再续补 3 天，各款低至： 京东 Apple Watch Series 12 GPS 款 42 毫米 国补…",
+        "url": "https://www.ithome.com/1/050/739.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 04:59:15 GMT",
         "prefer": [
-          "industryInvest",
-          "aiNews"
-        ],
-        "tags": []
-      },
-      {
-        "id": "tmtpost-7-1798745654258",
-        "title": "剥离非核心资产，安彩高科三次转型全剧终：“第二曲线”卖回给控股股东",
-        "summary": "上市27年累亏20.95亿元，三次转型均未长成第二曲线",
-        "url": "https://www.tmtpost.com/8259414.html",
-        "source": "钛媒体",
-        "sourceId": "tmtpost",
-        "publishedAt": "Thu, 31 Dec 2026 18:16:10 +0800",
-        "prefer": [
-          "industryInvest",
-          "aiNews"
+          "aiNews",
+          "hotTopics"
         ],
         "tags": [
-          "industryInvest",
-          "marketing"
+          "top500"
         ]
       },
       {
-        "id": "tmtpost-8-1798745654258",
-        "title": "400台机器人，“洗”出了2027具身智能分水岭",
-        "summary": "具身智能开启“干中学”时代",
-        "url": "https://www.tmtpost.com/8258722.html",
-        "source": "钛媒体",
-        "sourceId": "tmtpost",
-        "publishedAt": "Thu, 31 Dec 2026 18:02:00 +0800",
+        "id": "ithome-7-1798781895624",
+        "title": "蔚来公司 2026 年 12 月交付新车 35,581 台，全年交付 404,451 台创历史新高",
+        "summary": "IT之家 1 月 1 日消息，蔚来今天（1 日）午间公布了 2026 年 12 月及全年的交付情况： 当月交付新车 35,581 台。其中 ，蔚来品牌交付 17,280 台；乐道品牌交付新车 7,401 台；firefly 萤火虫品牌交付新车 10,900 台，同比增长 53.9…",
+        "url": "https://www.ithome.com/1/050/736.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 04:51:37 GMT",
         "prefer": [
-          "industryInvest",
-          "aiNews"
-        ],
-        "tags": []
-      },
-      {
-        "id": "tmtpost-9-1798745654258",
-        "title": "AI抢入口，即时零售抢供给：互联网巨头进入效率竞争时代",
-        "summary": "当电商增长逐渐触及天花板，用亏损换增长的模式逐渐失效，互联网巨头争夺的重点，正在从流量转向交易。",
-        "url": "https://www.tmtpost.com/8255337.html",
-        "source": "钛媒体",
-        "sourceId": "tmtpost",
-        "publishedAt": "Thu, 31 Dec 2026 17:55:45 +0800",
-        "prefer": [
-          "industryInvest",
-          "aiNews"
+          "aiNews",
+          "hotTopics"
         ],
         "tags": [
-          "startup"
-        ]
-      },
-      {
-        "id": "tmtpost-10-1798745654258",
-        "title": "方源资本收购M Stand；好想来自有品牌推出常温乳品；亚朵发布全新高端生活方式品牌Nūra麓然｜消研所周报",
-        "summary": "北京DT51携手沃尔玛打造Walmart x DT；MUJI 无印良品全新上海世界旗舰店预热围挡正式亮相。",
-        "url": "https://www.tmtpost.com/8259393.html",
-        "source": "钛媒体",
-        "sourceId": "tmtpost",
-        "publishedAt": "Thu, 31 Dec 2026 17:54:06 +0800",
-        "prefer": [
-          "industryInvest",
-          "aiNews"
-        ],
-        "tags": [
-          "industryInvest",
-          "marketing"
-        ]
-      },
-      {
-        "id": "tmtpost-11-1798745654258",
-        "title": "9家机构清仓套现2.22亿，奥来德2.48亿接盘未盈利TGV设备商",
-        "summary": "不控股、无对赌、不并表。",
-        "url": "https://www.tmtpost.com/8259358.html",
-        "source": "钛媒体",
-        "sourceId": "tmtpost",
-        "publishedAt": "Thu, 31 Dec 2026 16:52:31 +0800",
-        "prefer": [
-          "industryInvest",
-          "aiNews"
-        ],
-        "tags": []
-      },
-      {
-        "id": "tmtpost-12-1798745654258",
-        "title": "2027年1月5日起，国内航线燃油附加费下降",
-        "summary": "2027年1月5日起，国内航线燃油附加费下降",
-        "url": "https://www.tmtpost.com/8259463.html",
-        "source": "钛媒体",
-        "sourceId": "tmtpost",
-        "publishedAt": "Thu, 31 Dec 2026 16:43:34 +0800",
-        "prefer": [
-          "industryInvest",
-          "aiNews"
-        ],
-        "tags": []
-      },
-      {
-        "id": "tmtpost-13-1798745654258",
-        "title": "三张图重排具身智能赛道：跑得快的未必值钱｜钛媒体研究院联合智源研究院发布《具身智能商业化落地白皮书 2026》",
-        "summary": "揭示技术供给与产业需求之间的差距。",
-        "url": "https://www.tmtpost.com/8259185.html",
-        "source": "钛媒体",
-        "sourceId": "tmtpost",
-        "publishedAt": "Thu, 31 Dec 2026 16:29:49 +0800",
-        "prefer": [
-          "industryInvest",
-          "aiNews"
-        ],
-        "tags": [
+          "top500",
           "marketing",
           "startup"
         ]
       },
       {
-        "id": "tmtpost-14-1798745654258",
-        "title": "复盘泡泡玛特开出的三家食品超市",
-        "summary": "IP引流之后，生意回到日常，礼盒撑起高客单，标品降低开店难度，POP BAKERY的甜头与硬伤。",
-        "url": "https://www.tmtpost.com/8258492.html",
-        "source": "钛媒体",
-        "sourceId": "tmtpost",
-        "publishedAt": "Thu, 31 Dec 2026 16:26:36 +0800",
-        "prefer": [
-          "industryInvest",
-          "aiNews"
-        ],
-        "tags": []
-      },
-      {
-        "id": "tmtpost-15-1798745654258",
-        "title": "AI算力的下一个瓶颈在网络建设丨ToB产业观察",
-        "summary": "如今，网络从算力基础设施背后的“管道”，变成决定算力能否被真正用起来的“发动机”之一。",
-        "url": "https://www.tmtpost.com/8259245.html",
-        "source": "钛媒体",
-        "sourceId": "tmtpost",
-        "publishedAt": "Thu, 31 Dec 2026 16:13:03 +0800",
-        "prefer": [
-          "industryInvest",
-          "aiNews"
-        ],
-        "tags": [
-          "aiNews"
-        ]
-      },
-      {
-        "id": "tmtpost-16-1798745654258",
-        "title": "A股2026年收官之日，4700多只个股飘红",
-        "summary": "A股2026年收官之日，4700多只个股飘红",
-        "url": "https://www.tmtpost.com/8259466.html",
-        "source": "钛媒体",
-        "sourceId": "tmtpost",
-        "publishedAt": "Thu, 31 Dec 2026 15:20:12 +0800",
-        "prefer": [
-          "industryInvest",
-          "aiNews"
-        ],
-        "tags": []
-      },
-      {
-        "id": "tmtpost-17-1798745654258",
-        "title": "2026年度盘点：AI手机百花齐放，答案还在路上",
-        "summary": "AI手机争到最后，模型只是其中一项供应",
-        "url": "https://www.tmtpost.com/8258620.html",
-        "source": "钛媒体",
-        "sourceId": "tmtpost",
-        "publishedAt": "Thu, 31 Dec 2026 14:51:04 +0800",
-        "prefer": [
-          "industryInvest",
-          "aiNews"
-        ],
-        "tags": []
-      }
-    ],
-    "top500": [
-      {
-        "id": "ithome-1-1798745651630",
-        "title": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%",
-        "summary": "IT之家 12 月 31 日消息，华为计算官微今日发文，宣布 Atlas 650E 深度适配 DeepInfer 算子库，完成 DeepSeek-V4.1-Flash 模型的部署与推理优化，在 128K 上下文实测中，单卡纯解码吞吐突破 5000 tokens/s，平均单字时延低…",
-        "url": "https://www.ithome.com/1/050/668.htm",
+        "id": "ithome-18-1798781895624",
+        "title": "比亚迪电子执行董事江向荣被刑事拘留",
+        "summary": "IT之家 1 月 1 日消息，比亚迪电子 2026 年 12 月 31 日晚发布公告， 公司执行董事江向荣已被公安机关刑事拘留 ，有关部门正在进行调查。 比亚迪电子董事会于 2026 年 12 月 30 日获悉此事，并于次日决定暂停江向荣作为执行董事及相关董事委员会成员的所有行政…",
+        "url": "https://www.ithome.com/1/050/724.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 15:33:34 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": [
-          "aiNews",
-          "top500"
-        ]
-      },
-      {
-        "id": "ithome-3-1798745651630",
-        "title": "小鹏汇天：网传“大规模裁员”说法不属实",
-        "summary": "IT之家 12 月 31 日消息，针对网传裁员消息，小鹏汇天方面向每日经济新闻回应称，目前公司基于研发和适航进程进行跨平台、跨产品线的内部资源优化配置，并优先在公司内部进行人才流动， 网传“大规模裁员”说法不属实 ，公司研发、适航等核心业务持续投入，主线持续推进。 此前有报道称，…",
-        "url": "https://www.ithome.com/1/050/666.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 15:14:58 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": [
-          "top500"
-        ]
-      },
-      {
-        "id": "ithome-11-1798745651630",
-        "title": "小米 SU7 年度限定色“薰衣草紫”0 点开售：比霞光紫更淡",
-        "summary": "IT之家 12 月 31 日消息，小米汽车宣布，小米 SU7 的年度限定色“薰衣草紫”将于 2027 年 1 月 1 日 0 点正式开售，选装价格暂未公布，而当前所有在售的付费车漆均为 7000 元。 这款新色与 SU7 现有的紫色系形成了明确区隔。根据汽车博主反馈，这款薰衣草紫…",
-        "url": "https://www.ithome.com/1/050/658.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 14:07:54 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": [
-          "top500"
-        ]
-      },
-      {
-        "id": "ithome-18-1798745651630",
-        "title": "闪极首款 2027 新国标充电宝：199 元 mini3 口红移动电源开启预售，4400mAh 容量 + 22.5W 快充",
-        "summary": "IT之家 12 月 31 日消息，闪极 2027 款随行 mini3 移动电源（型号 T2）今日上架并开启预售，首发价 199 元。 天猫 【2026 新国标 3C 认证】闪极 Mini3 口红充电宝 迷你胶囊移动电源 22.5W 快充小巧便携可上飞机适用苹果 18 小米华为 1…",
-        "url": "https://www.ithome.com/1/050/650.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 12:50:57 GMT",
+        "publishedAt": "Fri, 01 Jan 2027 03:32:02 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
@@ -690,40 +704,74 @@
         ]
       },
       {
-        "id": "ithome-21-1798745651630",
-        "title": "QQ 鸿蒙版 App 获 9.3.3 邀测升级，空间新增设置手机机型展示",
-        "summary": "IT之家 12 月 31 日消息，QQ 鸿蒙版 App 今日在华为应用市场（App Gallery）发布了 9.3.3 (3836) 版本邀测升级（需收到短信通知后点击链接跳转安装），测试时间为 2026/12/31-2027/1/21。 IT之家附 QQ 鸿蒙版 App 本次升…",
-        "url": "https://www.ithome.com/1/050/647.htm",
+        "id": "ithome-2-1798781895624",
+        "title": "2026 年全年及 12 月汽车销量 / 交付汇总：蔚来超 40 万辆创历史新高（实时更新）",
+        "summary": "IT之家 1 月 1 日消息，2027 开年首日，各家汽车品牌也陆续交出了上个月和过去一年的成绩单。IT之家为大家实时更新和汇总如下。 上汽乘用车 ：2026 年全年销量超 123.9 万辆，累计同比增长近 40%。2026 年 MG 品牌全球累计销量突破 111 万辆。 零跑汽…",
+        "url": "https://www.ithome.com/1/050/695.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 12:28:59 GMT",
+        "publishedAt": "Fri, 01 Jan 2027 01:32:06 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
         ],
         "tags": [
           "top500",
-          "marketing"
+          "marketing",
+          "startup"
         ]
       },
       {
-        "id": "ithome-22-1798745651630",
-        "title": "小米澎程 2027 年 1-2 月限时权益公布：珍珠白车漆、砂陶米 / 摩卡棕双色内饰等免费送",
-        "summary": "IT之家 12 月 31 日消息，小米澎程官方今晚公布了 2027 年 1 月 1 日-2 月 28 日下定可享的限时权益。 新增价值 28000 元权益，免费送： 珍珠白车漆、砂陶米 / 摩卡棕双色内饰，全系定制新车与现车均可享 前排零重力座椅免费送（N70 全系、N90 Ma…",
-        "url": "https://www.ithome.com/1/050/636.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 12:20:59 GMT",
+        "id": "geekpark-0-1798781897232",
+        "title": "SpaceX 推出 Grok 5，媲美友商旗舰模型；腾讯发全员信：所有业务站上 AI 前线，重启创业；全球 3.5 亿部 iPhone 面临安全威胁",
+        "summary": "SpaceX 推出 Grok 5 测试版 Grok Bot，首次回复速度提升约六成 SpaceX 已向 Ultra 订阅用户和受邀测试者开放 Grok 5 测试版。该公司称，这款新 AI 模型在 Grok Bot 中生成首次回复的速度提高约 60%。 已订阅 Ultra 的用户可…",
+        "url": "http://www.geekpark.net/news/376244",
+        "source": "极客公园",
+        "sourceId": "geekpark",
+        "publishedAt": "Fri, 01 Jan 2027 08:44:12 +0800",
+        "prefer": [
+          "aiNews"
+        ],
+        "tags": [
+          "top500",
+          "startup"
+        ]
+      },
+      {
+        "id": "ifanr-0-1798781896796",
+        "title": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
+        "summary": "· 飞书 CEO 谢欣将转岗，继续兼任飞书首席顾问 · 腾讯新年全员信：每一个成熟业务都应该成为新的创业阵地 · 英伟达公布 CES 2027 日程，将与 SpaceX 探讨在轨计算 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign",
+        "source": "爱范儿",
+        "sourceId": "ifanr",
+        "publishedAt": "Fri, 01 Jan 2027 00:35:20 +0000",
         "prefer": [
           "aiNews",
           "hotTopics"
+        ],
+        "tags": [
+          "aiNews",
+          "top500",
+          "startup"
+        ]
+      },
+      {
+        "id": "geekpark-1-1798781897232",
+        "title": "当辅助驾驶越来越普及，我们该如何衡量它的进步？",
+        "summary": "一脚紧急刹车，或许能让人记住一项技术。但一次提前减速，让一切平安如常，又该如何衡量它的价值？ 2026 年，当辅助驾驶逐渐成为新车的基础配置，衡量技术进步的标准也在发生变化。 从世界模型的演进，到主动安全能力的升级，再到数百万辆汽车的真实道路表现，极客公园梳理了华为乾崑智驾 AD…",
+        "url": "http://www.geekpark.net/news/376242",
+        "source": "极客公园",
+        "sourceId": "geekpark",
+        "publishedAt": "Thu, 31 Dec 2026 19:57:09 +0800",
+        "prefer": [
+          "aiNews"
         ],
         "tags": [
           "top500"
         ]
       },
       {
-        "id": "tmtpost-3-1798745654258",
+        "id": "tmtpost-12-1798781898376",
         "title": "大疆与拓竹都存在竞业协议，但各有商业计算",
         "summary": "把大疆、拓竹的做法放在一起看，一个容易被忽略的事实是：不只大疆有竞业协议，拓竹也有。但两家公司在协议设计、启动频次和实际执行上，算的并不是同一笔账。",
         "url": "https://www.tmtpost.com/8259577.html",
@@ -739,7 +787,7 @@
         ]
       },
       {
-        "id": "tmtpost-5-1798745654258",
+        "id": "tmtpost-14-1798781898376",
         "title": "大疆的人才，大疆的对手",
         "summary": "两家公司的路径不同，却都让大疆面临一个新问题：今天的竞争对手，究竟应该如何定义？",
         "url": "https://www.tmtpost.com/8259189.html",
@@ -755,7 +803,58 @@
         ]
       },
       {
-        "id": "ifanr-10-1798745652892",
+        "id": "cyzone-1-1798781899754",
+        "title": "蔚来公布NOMI维权进展",
+        "summary": "12月30日，蔚来法务部发布关于NOMI知识产权维权进展的公告。公告称，行政程序认定上海某科技服务有限公司使用与蔚来注册商标高度相似的标识、销售相同商品，责令改正并处罚款；民事诉讼程序认定浙江某科技智能有限公司使用近似标识及与蔚来作品实质性相似的动态图样，构成商标侵权及著作权侵权…",
+        "url": "https://www.cyzone.cn/article/859222.html",
+        "source": "创业邦",
+        "sourceId": "cyzone",
+        "publishedAt": "Thu, 31 Dec 2026 09:58:46 GMT",
+        "prefer": [
+          "startup",
+          "industryInvest"
+        ],
+        "tags": [
+          "top500",
+          "marketing"
+        ]
+      },
+      {
+        "id": "cyzone-3-1798781899754",
+        "title": "理想汽车芯片子公司再获2亿增资",
+        "summary": "12月31日，理想汽车在港交所公告称，其旗下芯片子公司上海马赫心科技有限公司（以下简称马赫心科技）拟获2亿元追加投资。据媒体报道，追加后马赫心科技股权融资认购总额增至18.25亿元，按公告测算投后估值约168亿元。认购事项及额外认购事项完成后，马赫心科技将不再是理想汽车的全资子公…",
+        "url": "https://www.cyzone.cn/article/859220.html",
+        "source": "创业邦",
+        "sourceId": "cyzone",
+        "publishedAt": "Thu, 31 Dec 2026 08:19:44 GMT",
+        "prefer": [
+          "startup",
+          "industryInvest"
+        ],
+        "tags": [
+          "industryInvest",
+          "top500"
+        ]
+      },
+      {
+        "id": "cyzone-12-1798781899754",
+        "title": "宁德时代等入股鸿之时代科技公司",
+        "summary": "天眼查App显示，近日，鸿之时代科技（上海）有限公司发生工商变更，新增宁德时代旗下宁波梅山保税港区问鼎投资有限公司、上海知主时代企业管理合伙企业（有限合伙）为股东，同时，注册资本由500万人民币增至2500万人民币。 该公司成立于2024年7月，法定代表人为王音，经营范围包括技术…",
+        "url": "https://www.cyzone.cn/article/859177.html",
+        "source": "创业邦",
+        "sourceId": "cyzone",
+        "publishedAt": "Thu, 31 Dec 2026 03:35:58 GMT",
+        "prefer": [
+          "startup",
+          "industryInvest"
+        ],
+        "tags": [
+          "industryInvest",
+          "top500"
+        ]
+      },
+      {
+        "id": "ifanr-12-1798781896796",
         "title": "比亚迪给 300 万车主免单，但智驾「按月收费」才是更健康的生意",
         "summary": "大势所趋。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
         "url": "https://www.ifanr.com/1705551?utm_source=rss&utm_medium=rss&utm_campaign",
@@ -771,7 +870,7 @@
         ]
       },
       {
-        "id": "sspai-3-1798745653491",
+        "id": "sspai-3-1798781897097",
         "title": "派早报：阿里巴巴推出 Qwen 系列新款模型等",
         "summary": "deepin 27 正式版发布、Pixel 系列将移除 AI 拍摄指导功能等。 查看全文",
         "url": "https://sspai.com/post/121983",
@@ -788,7 +887,7 @@
         ]
       },
       {
-        "id": "ifanr-11-1798745652892",
+        "id": "ifanr-13-1798781896796",
         "title": "早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可",
         "summary": "· 曝 Anthropic 拦下多次入侵尝试，未发现模型权重被盗 · Counterpoint 预计 2035 年全球物理 AI 设备出货量将突破 3500 万台 · 高盛预计，AI 相关安全支出年增速或达 45% 至 50% #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：if…",
         "url": "https://www.ifanr.com/1705509?utm_source=rss&utm_medium=rss&utm_campaign",
@@ -803,187 +902,37 @@
           "aiNews",
           "top500"
         ]
-      },
-      {
-        "id": "qbitai-5-1798745652826",
-        "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
-        "summary": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
-        "url": "https://www.qbitai.com/2026/12/520106.html",
-        "source": "量子位",
-        "sourceId": "qbitai",
-        "publishedAt": "Wed, 30 Dec 2026 08:09:17 +0000",
-        "prefer": [
-          "aiNews"
-        ],
-        "tags": [
-          "top500",
-          "marketing"
-        ]
-      },
-      {
-        "id": "qbitai-6-1798745652826",
-        "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
-        "summary": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
-        "url": "https://www.qbitai.com/2026/12/520099.html",
-        "source": "量子位",
-        "sourceId": "qbitai",
-        "publishedAt": "Wed, 30 Dec 2026 07:52:09 +0000",
-        "prefer": [
-          "aiNews"
-        ],
-        "tags": [
-          "top500",
-          "marketing"
-        ]
-      },
-      {
-        "id": "qbitai-8-1798745652826",
-        "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
-        "summary": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列",
-        "url": "https://www.qbitai.com/2026/12/520085.html",
-        "source": "量子位",
-        "sourceId": "qbitai",
-        "publishedAt": "Wed, 30 Dec 2026 06:06:28 +0000",
-        "prefer": [
-          "aiNews"
-        ],
-        "tags": [
-          "top500",
-          "marketing"
-        ]
-      },
-      {
-        "id": "ifanr-17-1798745652892",
-        "title": "早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体",
-        "summary": "· 深圳明年起补贴手机等电子产品，售价超过 6000 元每件补 500 元 · Anthropic 回应 Claude 内置设备检测，确认手机端也曾开展类似测试 · 比亚迪拿到时速 120 公里 L3 测试牌照，现有车型无法 OTA #欢迎关注爱范儿官方微信公众号：爱范儿（微信号…",
-        "url": "https://www.ifanr.com/1705285?utm_source=rss&utm_medium=rss&utm_campaign",
-        "source": "爱范儿",
-        "sourceId": "ifanr",
-        "publishedAt": "Wed, 30 Dec 2026 00:14:00 +0000",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": [
-          "aiNews",
-          "industryInvest",
-          "top500",
-          "marketing"
-        ]
       }
     ],
     "newProducts": [
       {
-        "id": "ithome-6-1798745651630",
-        "title": "SemiAnalysis：通用 DRAM 毛利率约 92%，价格腰斩仍能超 80%",
-        "summary": "IT之家 12 月 31 日消息，SemiAnalysis 于当地时间 12 月 30 日发布年终特别播客节目，对 2027 年 AI 行业与存储芯片市场作出展望。 节目中，多位分析师指出，CPU 与存储芯片的需求正在与 AI 加速器周期脱钩。分析师 Sagar Kumathe …",
-        "url": "https://www.ithome.com/1/050/663.htm",
+        "id": "ithome-0-1798781895624",
+        "title": "刚调侃完对手“间谍软件”，OpenAI 就被曝偷传本地代码",
+        "summary": "IT之家 1 月 1 日消息，在调侃 Claude Desktop 为“间谍软件”后， OpenAI 公司就被爆出偷传本地代码行为。 网络安全公司 Mooth 昨日（2026 年 12 月 31 日）发布博文，在测试 macOS 版 ChatGPT Desktop 应用之后，发现…",
+        "url": "https://www.ithome.com/1/050/743.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 14:53:10 GMT",
+        "publishedAt": "Fri, 01 Jan 2027 05:19:47 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
         ],
         "tags": [
+          "aiNews",
           "marketing"
         ]
       },
       {
-        "id": "ithome-18-1798745651630",
-        "title": "闪极首款 2027 新国标充电宝：199 元 mini3 口红移动电源开启预售，4400mAh 容量 + 22.5W 快充",
-        "summary": "IT之家 12 月 31 日消息，闪极 2027 款随行 mini3 移动电源（型号 T2）今日上架并开启预售，首发价 199 元。 天猫 【2026 新国标 3C 认证】闪极 Mini3 口红充电宝 迷你胶囊移动电源 22.5W 快充小巧便携可上飞机适用苹果 18 小米华为 1…",
-        "url": "https://www.ithome.com/1/050/650.htm",
+        "id": "ithome-3-1798781895624",
+        "title": "极狐汽车 2026 年交付超 23 万辆，同比增长 60.26%",
+        "summary": "IT之家 1 月 1 日消息，极狐汽车今日官宣，2026 年极狐汽车全年交付达 230,232 辆， 同比增长 60.26% ，增速位列主流新能源品牌 TOP2。 综合IT之家此前报道， 极狐汽车 2026 年 1-10 月累计销量 161800 辆 ，同比增长 45.51%； …",
+        "url": "https://www.ithome.com/1/050/740.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 12:50:57 GMT",
+        "publishedAt": "Fri, 01 Jan 2027 05:09:25 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
-        ],
-        "tags": [
-          "top500",
-          "marketing"
-        ]
-      },
-      {
-        "id": "ithome-21-1798745651630",
-        "title": "QQ 鸿蒙版 App 获 9.3.3 邀测升级，空间新增设置手机机型展示",
-        "summary": "IT之家 12 月 31 日消息，QQ 鸿蒙版 App 今日在华为应用市场（App Gallery）发布了 9.3.3 (3836) 版本邀测升级（需收到短信通知后点击链接跳转安装），测试时间为 2026/12/31-2027/1/21。 IT之家附 QQ 鸿蒙版 App 本次升…",
-        "url": "https://www.ithome.com/1/050/647.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 12:28:59 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": [
-          "top500",
-          "marketing"
-        ]
-      },
-      {
-        "id": "ithome-23-1798745651630",
-        "title": "P-256 正式被弃用！美国五部门点名 4 类高危加密算法，2027 年底后禁用",
-        "summary": "IT之家 12 月 31 日消息，在引发数周猜测之后，美国国家安全局（NSA）联合美国国家情报总监办公室（ODNI）、国家网络总监办公室（ONCD）、网络安全和基础设施安全局（CISA）以及国家标准与技术研究院（NIST）于当地时间 2026 年 12 月 30 日发布后续联合声…",
-        "url": "https://www.ithome.com/1/050/635.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 12:19:14 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": [
-          "marketing"
-        ]
-      },
-      {
-        "id": "tmtpost-7-1798745654258",
-        "title": "剥离非核心资产，安彩高科三次转型全剧终：“第二曲线”卖回给控股股东",
-        "summary": "上市27年累亏20.95亿元，三次转型均未长成第二曲线",
-        "url": "https://www.tmtpost.com/8259414.html",
-        "source": "钛媒体",
-        "sourceId": "tmtpost",
-        "publishedAt": "Thu, 31 Dec 2026 18:16:10 +0800",
-        "prefer": [
-          "industryInvest",
-          "aiNews"
-        ],
-        "tags": [
-          "industryInvest",
-          "marketing"
-        ]
-      },
-      {
-        "id": "tmtpost-10-1798745654258",
-        "title": "方源资本收购M Stand；好想来自有品牌推出常温乳品；亚朵发布全新高端生活方式品牌Nūra麓然｜消研所周报",
-        "summary": "北京DT51携手沃尔玛打造Walmart x DT；MUJI 无印良品全新上海世界旗舰店预热围挡正式亮相。",
-        "url": "https://www.tmtpost.com/8259393.html",
-        "source": "钛媒体",
-        "sourceId": "tmtpost",
-        "publishedAt": "Thu, 31 Dec 2026 17:54:06 +0800",
-        "prefer": [
-          "industryInvest",
-          "aiNews"
-        ],
-        "tags": [
-          "industryInvest",
-          "marketing"
-        ]
-      },
-      {
-        "id": "tmtpost-13-1798745654258",
-        "title": "三张图重排具身智能赛道：跑得快的未必值钱｜钛媒体研究院联合智源研究院发布《具身智能商业化落地白皮书 2026》",
-        "summary": "揭示技术供给与产业需求之间的差距。",
-        "url": "https://www.tmtpost.com/8259185.html",
-        "source": "钛媒体",
-        "sourceId": "tmtpost",
-        "publishedAt": "Thu, 31 Dec 2026 16:29:49 +0800",
-        "prefer": [
-          "industryInvest",
-          "aiNews"
         ],
         "tags": [
           "marketing",
@@ -991,114 +940,253 @@
         ]
       },
       {
-        "id": "sspai-3-1798745653491",
-        "title": "派早报：阿里巴巴推出 Qwen 系列新款模型等",
-        "summary": "deepin 27 正式版发布、Pixel 系列将移除 AI 拍摄指导功能等。 查看全文",
-        "url": "https://sspai.com/post/121983",
-        "source": "少数派",
-        "sourceId": "sspai",
-        "publishedAt": "Thu, 31 Dec 2026 08:41:56 +0800",
+        "id": "ithome-5-1798781895624",
+        "title": "“最像人的机械手”：特斯拉第三代“擎天柱”机器人秀拧螺栓绝活，灵巧手部动作刷屏",
+        "summary": "IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克（Elon Musk）旗下特斯拉公司于美国当地时间 2026 年 12 月 31 日发布视频，首次展示了第三代擎天柱（Optimus Gen 3）的首段实机演示视频， 其拧螺栓的手部动作引发刷屏热议，被网友称为“最像人类的机械…",
+        "url": "https://www.ithome.com/1/050/738.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 04:57:46 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-6-1798781895624",
+        "title": "极氪 2026 年全球交付汽车超 38 万辆，同比增长 70.4%",
+        "summary": "IT之家 1 月 1 日消息，极氪今日官宣，2026 年全球交付汽车 381,927 辆， 同比增长 70.4% 。 极氪 2026 全年海外销量超 12 万辆 ，同比增长超 360%；极氪 9X 已进入中东、欧洲。 综合IT之家此前报道，2026 年 12 月 8 日， 极氪宣…",
+        "url": "https://www.ithome.com/1/050/737.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 04:55:56 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing",
+          "startup"
+        ]
+      },
+      {
+        "id": "ithome-9-1798781895624",
+        "title": "天钡 AI 迷你主机 NEX S 上市预售：192GB 内存 + 2TB 存储，39999 元",
+        "summary": "IT之家 1 月 1 日消息，天钡 (AOOSTAR) 现已启动 AI 迷你主机 NEX S 的预售。其基于非 \"PRO\" 的 AMD 锐龙 AI Max+ 495 处理器，配备 192GB LPDDR5X-8533 内存、2TB PCIe Gen4 存储，预售价 39,999 …",
+        "url": "https://www.ithome.com/1/050/732.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 04:15:45 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "industryInvest",
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-10-1798781895624",
+        "title": "马斯克开年放话：Grok 5 几乎每天都在进化，通往全球第一 AI 的路已清晰",
+        "summary": "IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（1 月 1 日）在 X 平台发布推文， Grok 5 模型开发已进入高速路，几乎每天都在快速改进，并称目前已拥有一条“通往第一的清晰路径”。 IT之家今天报道， SpaceXSI 今天发布 Grok…",
+        "url": "https://www.ithome.com/1/050/731.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 04:02:43 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-11-1798781895624",
+        "title": "鸿蒙智行 2026 年 12 月交付 38930 辆，全年交付 47.6 万辆",
+        "summary": "IT之家 1 月 1 日消息，鸿蒙智行今日官宣， 2026 年 12 月交付 38,930 辆 ，全系成交均价近 42 万元，创年内新高；全年交付 47.6 万辆，累计交付达 167 万辆。 IT之家从鸿蒙智行公告获悉，2026 年 12 月，鸿蒙智行各品牌迎来交付新进展： 问界…",
+        "url": "https://www.ithome.com/1/050/730.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 04:00:38 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-13-1798781895624",
+        "title": "be quiet! 钛金数字电源 Dark Power Pro 14 IO 国行上市：1600W 售 3799 元",
+        "summary": "IT之家 1 月 1 日消息，be quiet!（德商德静界）在 2026 年 8 月发布了旗舰电源 Dark Power Pro 14 IO。这一产品现已在国行渠道上市， 1300W 款到手价 3,399 元 、 1600W 款到手价 3,799 元 。 Dark Power …",
+        "url": "https://www.ithome.com/1/050/728.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 03:58:07 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "industryInvest",
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-14-1798781895624",
+        "title": "上市暴涨超 74%：华尔街押注网络安全新风口，Anthropic 成资本新宠",
+        "summary": "IT之家 1 月 1 日消息，路透社昨日（2026 年 12 月 31 日）发布博文，援引美国资产管理公司 Aptus Capital Advisors 投资组合经理兼股票业务负责人戴维 · 瓦格纳（David Wagner）观点， 称网络安全成为新风口，Claude 母公司 A…",
+        "url": "https://www.ithome.com/1/050/727.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 03:48:51 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "aiNews",
+          "industryInvest",
+          "marketing",
+          "startup"
+        ]
+      },
+      {
+        "id": "ithome-15-1798781895624",
+        "title": "大众安徽 2026 年 12 月全球交付 7002 辆，国内销量 3513 辆同比增长 74.4%",
+        "summary": "IT之家 1 月 1 日消息，大众安徽今日官宣， 2026 年 12 月全球交付 7,002 辆 。 大众安徽 2026 年 12 月 国内销量 3,513 辆年内最高 ，同比增长 74.4%，环比增长 33%；出口销量 3,489 辆。 据IT之家 2026 广州车展报道，大众…",
+        "url": "https://www.ithome.com/1/050/726.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 03:45:45 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing",
+          "startup"
+        ]
+      },
+      {
+        "id": "ithome-16-1798781895624",
+        "title": "美国《超音速航空现代化法案》正式生效，离解禁陆上超音速民航飞行再近一步",
+        "summary": "IT之家 1 月 1 日消息，美国总统唐纳德 · 特朗普当地时间 2026 年 12 月 30 日签署了此前已在参众两院通过的《超音速航空现代化法案》。这使得其于 2025 年 6 月发布的行政命令正式成为具备效力的法律。 根据这一法案， 美国联邦航空管理局 (FAA) 需在 2…",
+        "url": "https://www.ithome.com/1/050/402.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 03:41:25 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-18-1798781895624",
+        "title": "比亚迪电子执行董事江向荣被刑事拘留",
+        "summary": "IT之家 1 月 1 日消息，比亚迪电子 2026 年 12 月 31 日晚发布公告， 公司执行董事江向荣已被公安机关刑事拘留 ，有关部门正在进行调查。 比亚迪电子董事会于 2026 年 12 月 30 日获悉此事，并于次日决定暂停江向荣作为执行董事及相关董事委员会成员的所有行政…",
+        "url": "https://www.ithome.com/1/050/724.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 03:32:02 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
         ],
         "tags": [
           "top500",
-          "marketing"
-        ]
-      },
-      {
-        "id": "qbitai-3-1798745652826",
-        "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
-        "summary": "10余款新品齐发，开发者突破100万",
-        "url": "https://www.qbitai.com/2026/12/520127.html",
-        "source": "量子位",
-        "sourceId": "qbitai",
-        "publishedAt": "Wed, 30 Dec 2026 11:51:56 +0000",
-        "prefer": [
-          "aiNews"
-        ],
-        "tags": [
-          "aiNews",
-          "marketing"
-        ]
-      },
-      {
-        "id": "qbitai-5-1798745652826",
-        "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
-        "summary": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
-        "url": "https://www.qbitai.com/2026/12/520106.html",
-        "source": "量子位",
-        "sourceId": "qbitai",
-        "publishedAt": "Wed, 30 Dec 2026 08:09:17 +0000",
-        "prefer": [
-          "aiNews"
-        ],
-        "tags": [
-          "top500",
-          "marketing"
-        ]
-      },
-      {
-        "id": "qbitai-6-1798745652826",
-        "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
-        "summary": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
-        "url": "https://www.qbitai.com/2026/12/520099.html",
-        "source": "量子位",
-        "sourceId": "qbitai",
-        "publishedAt": "Wed, 30 Dec 2026 07:52:09 +0000",
-        "prefer": [
-          "aiNews"
-        ],
-        "tags": [
-          "top500",
-          "marketing"
-        ]
-      },
-      {
-        "id": "qbitai-7-1798745652826",
-        "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
-        "summary": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
-        "url": "https://www.qbitai.com/2026/12/520088.html",
-        "source": "量子位",
-        "sourceId": "qbitai",
-        "publishedAt": "Wed, 30 Dec 2026 06:13:28 +0000",
-        "prefer": [
-          "aiNews"
-        ],
-        "tags": [
           "marketing"
         ]
       }
     ],
-    "influencerVideos": [],
+    "influencerVideos": [
+      {
+        "id": "geekpark-20-1798781897232",
+        "title": "雷军回应：目前没有造火箭的计划；iPhone 20 Pro 四曲面玻璃盖板曝光；京东上线「语音支付」功能",
+        "summary": "&nbsp; 雷军直播回应新品计划：目前没有造火箭的计划 在直播过程中，有弹幕问雷军新品计划，雷军表示，可以肯定地告诉大家，任何新产品计划都不能说，希望大家理解，但 10 年之内不会造摩托车，目前也没有造火箭的计划。（来源：21 财经） 黄仁勋放话：英伟达将成为一家前沿 AI 模…",
+        "url": "http://www.geekpark.net/news/375958",
+        "source": "极客公园",
+        "sourceId": "geekpark",
+        "publishedAt": "Sat, 26 Dec 2026 08:58:42 +0800",
+        "prefer": [
+          "aiNews"
+        ],
+        "tags": [
+          "aiNews",
+          "top500",
+          "marketing"
+        ]
+      }
+    ],
     "crossCollab": [
       {
-        "id": "ithome-0-1798745651630",
-        "title": "Epic 新年献礼：原价 102 元《收获日 3》一周内免费领，圣诞 15 连送正式收官",
-        "summary": "IT之家 12 月 31 日消息，恰逢元旦佳节，Epic 游戏商城 2026 年圣诞假期“15 连送”的最后一款神秘游戏现已揭晓，为合作射击游戏《收获日 3》（PAYDAY 3）。 领取窗口从北京时间 2027 年 1 月 1 日 0 时开启，持续至 1 月 8 日 0 时，入库…",
-        "url": "https://www.ithome.com/1/050/669.htm",
+        "id": "ithome-1-1798781895624",
+        "title": "两年半才发现：Anthropic 承认长期错误向合作方共享聊天标题、位置等用户信息",
+        "summary": "IT之家 1 月 1 日消息，Anthropic 今日表示，该企业近期发现错误地向欺诈防控服务提供商 Sift 共享了一系列本无必要提供的用户信息，包括聊天标题、网页地址、位置。 此类错误行为最早可追溯到 2024 年 6 月 ，距今约两年半。 Anthropic 表示其正为所有…",
+        "url": "https://www.ithome.com/1/050/742.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 15:49:04 GMT",
+        "publishedAt": "Fri, 01 Jan 2027 05:17:07 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
         ],
         "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "geekpark-5-1798781897232",
+        "title": "OpenAI 最强模型 GPT-Ada：能造芯片、重写内核，不向公众开放",
+        "summary": "头图来源：OpenAI 官网 在爆出实验大模型「结婚生女儿」的奇闻之后，OpenAI 顺势推出了新模型。 当地时间 12 月 21 日，OpenAI 正式推出面向企业和科研机构的前沿合作计划 OpenAI Voyager，并同步发布了该计划下的首个模型&mdash;&mdash;…",
+        "url": "http://www.geekpark.net/news/376141",
+        "source": "极客公园",
+        "sourceId": "geekpark",
+        "publishedAt": "Wed, 30 Dec 2026 11:24:28 +0800",
+        "prefer": [
+          "aiNews"
+        ],
+        "tags": [
+          "aiNews",
           "marketing"
         ]
       }
     ],
     "hotTopics": [
       {
-        "id": "ithome-0-1798745651630",
-        "title": "Epic 新年献礼：原价 102 元《收获日 3》一周内免费领，圣诞 15 连送正式收官",
-        "summary": "IT之家 12 月 31 日消息，恰逢元旦佳节，Epic 游戏商城 2026 年圣诞假期“15 连送”的最后一款神秘游戏现已揭晓，为合作射击游戏《收获日 3》（PAYDAY 3）。 领取窗口从北京时间 2027 年 1 月 1 日 0 时开启，持续至 1 月 8 日 0 时，入库…",
-        "url": "https://www.ithome.com/1/050/669.htm",
+        "id": "ithome-0-1798781895624",
+        "title": "刚调侃完对手“间谍软件”，OpenAI 就被曝偷传本地代码",
+        "summary": "IT之家 1 月 1 日消息，在调侃 Claude Desktop 为“间谍软件”后， OpenAI 公司就被爆出偷传本地代码行为。 网络安全公司 Mooth 昨日（2026 年 12 月 31 日）发布博文，在测试 macOS 版 ChatGPT Desktop 应用之后，发现…",
+        "url": "https://www.ithome.com/1/050/743.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 15:49:04 GMT",
+        "publishedAt": "Fri, 01 Jan 2027 05:19:47 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "aiNews",
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-1-1798781895624",
+        "title": "两年半才发现：Anthropic 承认长期错误向合作方共享聊天标题、位置等用户信息",
+        "summary": "IT之家 1 月 1 日消息，Anthropic 今日表示，该企业近期发现错误地向欺诈防控服务提供商 Sift 共享了一系列本无必要提供的用户信息，包括聊天标题、网页地址、位置。 此类错误行为最早可追溯到 2024 年 6 月 ，距今约两年半。 Anthropic 表示其正为所有…",
+        "url": "https://www.ithome.com/1/050/742.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 05:17:07 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
@@ -1108,44 +1196,30 @@
         ]
       },
       {
-        "id": "ithome-1-1798745651630",
-        "title": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%",
-        "summary": "IT之家 12 月 31 日消息，华为计算官微今日发文，宣布 Atlas 650E 深度适配 DeepInfer 算子库，完成 DeepSeek-V4.1-Flash 模型的部署与推理优化，在 128K 上下文实测中，单卡纯解码吞吐突破 5000 tokens/s，平均单字时延低…",
-        "url": "https://www.ithome.com/1/050/668.htm",
+        "id": "ithome-3-1798781895624",
+        "title": "极狐汽车 2026 年交付超 23 万辆，同比增长 60.26%",
+        "summary": "IT之家 1 月 1 日消息，极狐汽车今日官宣，2026 年极狐汽车全年交付达 230,232 辆， 同比增长 60.26% ，增速位列主流新能源品牌 TOP2。 综合IT之家此前报道， 极狐汽车 2026 年 1-10 月累计销量 161800 辆 ，同比增长 45.51%； …",
+        "url": "https://www.ithome.com/1/050/740.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 15:33:34 GMT",
+        "publishedAt": "Fri, 01 Jan 2027 05:09:25 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
         ],
         "tags": [
-          "aiNews",
-          "top500"
+          "marketing",
+          "startup"
         ]
       },
       {
-        "id": "ithome-2-1798745651630",
-        "title": "上海约谈滴滴、享道、T3、曹操、高德等 10 家重点网约车及聚合平台，规范计价、加价、抽成与费用公示",
-        "summary": "IT之家 12 月 31 日消息，今日上午，上海市交通委会同市公安局、市市场监管局约谈滴滴、享道、T3、曹操、高德等 10 家重点网约车与聚合平台。 上海市交通委要求各平台以提升市民出行体验为目标，压实主体责任。会议通报了近期运行情况，并围绕元旦、春运期间的出行保障提出四项具体要…",
-        "url": "https://www.ithome.com/1/050/667.htm",
+        "id": "ithome-4-1798781895624",
+        "title": "2999 → 2369 元：苹果 Apple Watch S12 手表京东自营再补 3 天",
+        "summary": "苹果 Apple Watch Series 12 开售于 2026 年 9 月，铝金属 GPS 款 42mm 定价 2999 元，46mm 定价 3399 元。 今日京东自营再续补 3 天，各款低至： 京东 Apple Watch Series 12 GPS 款 42 毫米 国补…",
+        "url": "https://www.ithome.com/1/050/739.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 15:20:04 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": []
-      },
-      {
-        "id": "ithome-3-1798745651630",
-        "title": "小鹏汇天：网传“大规模裁员”说法不属实",
-        "summary": "IT之家 12 月 31 日消息，针对网传裁员消息，小鹏汇天方面向每日经济新闻回应称，目前公司基于研发和适航进程进行跨平台、跨产品线的内部资源优化配置，并优先在公司内部进行人才流动， 网传“大规模裁员”说法不属实 ，公司研发、适航等核心业务持续投入，主线持续推进。 此前有报道称，…",
-        "url": "https://www.ithome.com/1/050/666.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 15:14:58 GMT",
+        "publishedAt": "Fri, 01 Jan 2027 04:59:15 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
@@ -1155,45 +1229,13 @@
         ]
       },
       {
-        "id": "ithome-4-1798745651630",
-        "title": "英伟达 GTX 1650 显卡上演“开核”奇迹：成功解锁 RT 与 Tensor 核心，2304 核追平 RTX 2070",
-        "summary": "IT之家 12 月 31 日消息，借助开源工具 nv-uefi-unlocker，GitHub 用户 ZuzeTt 于当地时间 12 月 31 日提交了首个 TU106 版 GTX 1650 的解锁报告。 他成功将这款原本只有 896 个 CUDA 核心的 GPU 恢复了完整的 …",
-        "url": "https://www.ithome.com/1/050/665.htm",
+        "id": "ithome-5-1798781895624",
+        "title": "“最像人的机械手”：特斯拉第三代“擎天柱”机器人秀拧螺栓绝活，灵巧手部动作刷屏",
+        "summary": "IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克（Elon Musk）旗下特斯拉公司于美国当地时间 2026 年 12 月 31 日发布视频，首次展示了第三代擎天柱（Optimus Gen 3）的首段实机演示视频， 其拧螺栓的手部动作引发刷屏热议，被网友称为“最像人类的机械…",
+        "url": "https://www.ithome.com/1/050/738.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 15:11:45 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": [
-          "aiNews"
-        ]
-      },
-      {
-        "id": "ithome-5-1798745651630",
-        "title": "苹果 9500 万美元 Siri 隐私和解案启动第二轮赔付：每人普遍不足 10 美元",
-        "summary": "IT之家 12 月 31 日消息，据外媒 9to5Mac 于美国太平洋时间 12 月 31 日报道，继今年早些时候完成首轮赔付后， 苹果 9,500 万美元 （IT之家注：现汇率约合 6.34 亿元人民币） Siri 隐私和解案今天开始向符合条件的美国用户发放第二轮较小金额的和解…",
-        "url": "https://www.ithome.com/1/050/664.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 15:11:12 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": [
-          "industryInvest"
-        ]
-      },
-      {
-        "id": "ithome-6-1798745651630",
-        "title": "SemiAnalysis：通用 DRAM 毛利率约 92%，价格腰斩仍能超 80%",
-        "summary": "IT之家 12 月 31 日消息，SemiAnalysis 于当地时间 12 月 30 日发布年终特别播客节目，对 2027 年 AI 行业与存储芯片市场作出展望。 节目中，多位分析师指出，CPU 与存储芯片的需求正在与 AI 加速器周期脱钩。分析师 Sagar Kumathe …",
-        "url": "https://www.ithome.com/1/050/663.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 14:53:10 GMT",
+        "publishedAt": "Fri, 01 Jan 2027 04:57:46 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
@@ -1203,87 +1245,48 @@
         ]
       },
       {
-        "id": "ithome-7-1798745651630",
-        "title": "2602 万元罚单落地：“宝付支付”因违规开立支付账户等原因被罚没",
-        "summary": "IT之家 12 月 31 日消息，中国人民银行上海市分行今日公布的行政处罚信息公示表显示，宝付支付（上海）有限公司因违规开立支付账户、未按规定开展特约商户监测两项违法行为，被罚没合计 2602.03 万元。 根据行政处罚信息公示表（上海银罚字〔2026〕34 号、35 号），央行…",
-        "url": "https://www.ithome.com/1/050/662.htm",
+        "id": "ithome-6-1798781895624",
+        "title": "极氪 2026 年全球交付汽车超 38 万辆，同比增长 70.4%",
+        "summary": "IT之家 1 月 1 日消息，极氪今日官宣，2026 年全球交付汽车 381,927 辆， 同比增长 70.4% 。 极氪 2026 全年海外销量超 12 万辆 ，同比增长超 360%；极氪 9X 已进入中东、欧洲。 综合IT之家此前报道，2026 年 12 月 8 日， 极氪宣…",
+        "url": "https://www.ithome.com/1/050/737.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 14:42:35 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": []
-      },
-      {
-        "id": "ithome-8-1798745651630",
-        "title": "科幻电影《沙丘 3》豆瓣开分 7.4 为系列最低：IMDb 当前 7.7 分，全球票房超 3.5 亿美元",
-        "summary": "IT之家 12 月 31 日消息，随着《沙丘 3》在中国大陆正式上映，豆瓣也已开启评分，目前约 2.76 万人评价，评分为 7.4 分。 在同期跨年档已开分的新片中，这一分数略低于《林冲：风雪山神庙》的 7.5 分，高于《愤怒的小鸟 3》的 5.9 分。 放在系列内部看，7.4 …",
-        "url": "https://www.ithome.com/1/050/661.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 14:26:20 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": []
-      },
-      {
-        "id": "ithome-9-1798745651630",
-        "title": "眼尖才能发现：吉利银河 App 里藏着“豆包 AI 生成”水印",
-        "summary": "IT之家 12 月 31 日消息，近日有网友发帖称， 吉利银河 App 的充电页面右下角出现了“豆包 AI 生成”字样 ，引发网友对该应用使用 AI 生成设计素材的讨论。 IT之家注意到，相关截图至少在 12 月 29 日就已在社交平台流传。从IT之家读者提供的截图来看，该页面为…",
-        "url": "https://www.ithome.com/1/050/660.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 14:22:51 GMT",
+        "publishedAt": "Fri, 01 Jan 2027 04:55:56 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
         ],
         "tags": [
-          "aiNews"
+          "marketing",
+          "startup"
         ]
       },
       {
-        "id": "ithome-10-1798745651630",
-        "title": "龙芯中科胡伟武：国产 CPU 自主可控狭义上已完成，最终目标与 x86、ARM 三足鼎立",
-        "summary": "IT之家 12 月 31 日消息，据 21 世纪经济报道，龙芯中科技术股份有限公司董事长胡伟武接受采访时表示，在他看来，国产 CPU 的“自主可控”有狭义与广义之分。 从狭义上讲，现在已经完成了 。所谓狭义，主要是保障国家安全，比如我们的航空航天、高铁电力、能源交通等领域，都用上…",
-        "url": "https://www.ithome.com/1/050/659.htm",
+        "id": "ithome-7-1798781895624",
+        "title": "蔚来公司 2026 年 12 月交付新车 35,581 台，全年交付 404,451 台创历史新高",
+        "summary": "IT之家 1 月 1 日消息，蔚来今天（1 日）午间公布了 2026 年 12 月及全年的交付情况： 当月交付新车 35,581 台。其中 ，蔚来品牌交付 17,280 台；乐道品牌交付新车 7,401 台；firefly 萤火虫品牌交付新车 10,900 台，同比增长 53.9…",
+        "url": "https://www.ithome.com/1/050/736.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 14:15:21 GMT",
-        "prefer": [
-          "aiNews",
-          "hotTopics"
-        ],
-        "tags": []
-      },
-      {
-        "id": "ithome-11-1798745651630",
-        "title": "小米 SU7 年度限定色“薰衣草紫”0 点开售：比霞光紫更淡",
-        "summary": "IT之家 12 月 31 日消息，小米汽车宣布，小米 SU7 的年度限定色“薰衣草紫”将于 2027 年 1 月 1 日 0 点正式开售，选装价格暂未公布，而当前所有在售的付费车漆均为 7000 元。 这款新色与 SU7 现有的紫色系形成了明确区隔。根据汽车博主反馈，这款薰衣草紫…",
-        "url": "https://www.ithome.com/1/050/658.htm",
-        "source": "IT之家",
-        "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 14:07:54 GMT",
+        "publishedAt": "Fri, 01 Jan 2027 04:51:37 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
         ],
         "tags": [
-          "top500"
+          "top500",
+          "marketing",
+          "startup"
         ]
       },
       {
-        "id": "ithome-12-1798745651630",
-        "title": "网络攻击频发，瑞士人开始囤应急物资了",
-        "summary": "IT之家 12 月 31 日消息，据瑞士媒体《20 分钟报》当地时间 12 月 30 日报道，随着网络攻击频发，加之国际局势持续动荡，越来越多瑞士民众开始为可能出现的危机做准备，纷纷购买耐储存食品、便携式燃气炉和发电机等应急物资。 瑞士大型电商平台 Galaxus 的数据显示，今…",
-        "url": "https://www.ithome.com/1/050/657.htm",
+        "id": "ithome-8-1798781895624",
+        "title": "铁路 12306 优化候补购票，新增夜间兑现、预填转候补等四项功能",
+        "summary": "IT之家 1 月 1 日消息，中国铁路公众号今天（1 日）午间发文宣布，近期，铁路 12306 系统优化了候补购票功能，新增 “接受夜间兑现和通知 ”自主选项 和 “关联候补订单”“预填信息转候补”功能 ， 调整候补订单“车次 + 日期”组合数量 ，进一步提升旅客购票体验。 IT…",
+        "url": "https://www.ithome.com/1/050/734.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 13:43:53 GMT",
+        "publishedAt": "Fri, 01 Jan 2027 04:17:45 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
@@ -1291,13 +1294,30 @@
         "tags": []
       },
       {
-        "id": "ithome-13-1798745651630",
-        "title": "上汽 MG 品牌 2026 年全球累计销量突破 111 万台，明年起面向中国大陆市场停产燃油车",
-        "summary": "IT之家 12 月 31 日消息，上汽 MG 今晚率先公布了 2026 年成绩单 —— 今年 MG 品牌全球累计销量突破 111 万台 。 12 月全球新能源销量 95,000+ 台 12 月国内新能源销量 40,000+ 台 12 月国内 MG 07 交付量 20,000+ 台…",
-        "url": "https://www.ithome.com/1/050/655.htm",
+        "id": "ithome-9-1798781895624",
+        "title": "天钡 AI 迷你主机 NEX S 上市预售：192GB 内存 + 2TB 存储，39999 元",
+        "summary": "IT之家 1 月 1 日消息，天钡 (AOOSTAR) 现已启动 AI 迷你主机 NEX S 的预售。其基于非 \"PRO\" 的 AMD 锐龙 AI Max+ 495 处理器，配备 192GB LPDDR5X-8533 内存、2TB PCIe Gen4 存储，预售价 39,999 …",
+        "url": "https://www.ithome.com/1/050/732.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 13:26:16 GMT",
+        "publishedAt": "Fri, 01 Jan 2027 04:15:45 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "industryInvest",
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-10-1798781895624",
+        "title": "马斯克开年放话：Grok 5 几乎每天都在进化，通往全球第一 AI 的路已清晰",
+        "summary": "IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（1 月 1 日）在 X 平台发布推文， Grok 5 模型开发已进入高速路，几乎每天都在快速改进，并称目前已拥有一条“通往第一的清晰路径”。 IT之家今天报道， SpaceXSI 今天发布 Grok…",
+        "url": "https://www.ithome.com/1/050/731.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 04:02:43 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
@@ -1307,62 +1327,239 @@
         ]
       },
       {
-        "id": "ithome-14-1798745651630",
-        "title": "历经 57 天维权、美光售后方案两度升级，用户送保 2TB SATA 固态硬盘最终换回 4TB PCIe 5.0 旗舰盘",
-        "summary": "IT之家 12 月 31 日消息，据 Tom's Hardware 今日报道，一名德国用户将其故障的英睿达 MX500 2TB 固态硬盘寄给美光申请保修，经过漫长等待后，最终收到了一块价值约 750 欧元 （IT之家注：现汇率约合 5,309 元人民币） 的 4TB 英睿达 T7…",
-        "url": "https://www.ithome.com/1/050/654.htm",
+        "id": "ithome-11-1798781895624",
+        "title": "鸿蒙智行 2026 年 12 月交付 38930 辆，全年交付 47.6 万辆",
+        "summary": "IT之家 1 月 1 日消息，鸿蒙智行今日官宣， 2026 年 12 月交付 38,930 辆 ，全系成交均价近 42 万元，创年内新高；全年交付 47.6 万辆，累计交付达 167 万辆。 IT之家从鸿蒙智行公告获悉，2026 年 12 月，鸿蒙智行各品牌迎来交付新进展： 问界…",
+        "url": "https://www.ithome.com/1/050/730.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 13:22:04 GMT",
+        "publishedAt": "Fri, 01 Jan 2027 04:00:38 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
         ],
-        "tags": []
+        "tags": [
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-12-1798781895624",
+        "title": "深蓝汽车 2026 年全球销量 347,583 辆，同比增长 4.34%",
+        "summary": "IT之家 1 月 1 日消息，深蓝汽车今天（1 日）上午公布了 2026 年 12 月及全年销量成绩单：2026 全球累计销量 347,583 辆同比增长 4.34%，同年 12 月全球销量 32,680 辆，连续四个月实现月销超 3 万辆。 根据介绍，深蓝汽车 2026 年实现…",
+        "url": "https://www.ithome.com/1/050/729.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 03:59:09 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "startup"
+        ]
+      },
+      {
+        "id": "ithome-13-1798781895624",
+        "title": "be quiet! 钛金数字电源 Dark Power Pro 14 IO 国行上市：1600W 售 3799 元",
+        "summary": "IT之家 1 月 1 日消息，be quiet!（德商德静界）在 2026 年 8 月发布了旗舰电源 Dark Power Pro 14 IO。这一产品现已在国行渠道上市， 1300W 款到手价 3,399 元 、 1600W 款到手价 3,799 元 。 Dark Power …",
+        "url": "https://www.ithome.com/1/050/728.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 03:58:07 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "industryInvest",
+          "marketing"
+        ]
+      },
+      {
+        "id": "ithome-14-1798781895624",
+        "title": "上市暴涨超 74%：华尔街押注网络安全新风口，Anthropic 成资本新宠",
+        "summary": "IT之家 1 月 1 日消息，路透社昨日（2026 年 12 月 31 日）发布博文，援引美国资产管理公司 Aptus Capital Advisors 投资组合经理兼股票业务负责人戴维 · 瓦格纳（David Wagner）观点， 称网络安全成为新风口，Claude 母公司 A…",
+        "url": "https://www.ithome.com/1/050/727.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 03:48:51 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "aiNews",
+          "industryInvest",
+          "marketing",
+          "startup"
+        ]
+      },
+      {
+        "id": "ithome-15-1798781895624",
+        "title": "大众安徽 2026 年 12 月全球交付 7002 辆，国内销量 3513 辆同比增长 74.4%",
+        "summary": "IT之家 1 月 1 日消息，大众安徽今日官宣， 2026 年 12 月全球交付 7,002 辆 。 大众安徽 2026 年 12 月 国内销量 3,513 辆年内最高 ，同比增长 74.4%，环比增长 33%；出口销量 3,489 辆。 据IT之家 2026 广州车展报道，大众…",
+        "url": "https://www.ithome.com/1/050/726.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 03:45:45 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing",
+          "startup"
+        ]
       }
     ],
     "startup": [
       {
-        "id": "ithome-16-1798745651630",
-        "title": "高端光模块出口飙涨超 10000%，国产 AI 算力硬件成 2026 外贸新动能",
-        "summary": "IT之家 12 月 31 日消息，据央视财经今日报道，2026 年，AI 相关算力硬件产品成为我国外贸增长的新动能，集成电路、液冷散热设备、高速光模块、存储部件等产品出口表现亮眼，部分企业高端光模块出口同比增幅超过 100 倍。 在四川，AI 算力核心零部件企业聚焦集成电路研发与…",
-        "url": "https://www.ithome.com/1/050/652.htm",
+        "id": "ithome-3-1798781895624",
+        "title": "极狐汽车 2026 年交付超 23 万辆，同比增长 60.26%",
+        "summary": "IT之家 1 月 1 日消息，极狐汽车今日官宣，2026 年极狐汽车全年交付达 230,232 辆， 同比增长 60.26% ，增速位列主流新能源品牌 TOP2。 综合IT之家此前报道， 极狐汽车 2026 年 1-10 月累计销量 161800 辆 ，同比增长 45.51%； …",
+        "url": "https://www.ithome.com/1/050/740.htm",
         "source": "IT之家",
         "sourceId": "ithome",
-        "publishedAt": "Thu, 31 Dec 2026 13:07:19 GMT",
+        "publishedAt": "Fri, 01 Jan 2027 05:09:25 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing",
+          "startup"
+        ]
+      },
+      {
+        "id": "ithome-6-1798781895624",
+        "title": "极氪 2026 年全球交付汽车超 38 万辆，同比增长 70.4%",
+        "summary": "IT之家 1 月 1 日消息，极氪今日官宣，2026 年全球交付汽车 381,927 辆， 同比增长 70.4% 。 极氪 2026 全年海外销量超 12 万辆 ，同比增长超 360%；极氪 9X 已进入中东、欧洲。 综合IT之家此前报道，2026 年 12 月 8 日， 极氪宣…",
+        "url": "https://www.ithome.com/1/050/737.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 04:55:56 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing",
+          "startup"
+        ]
+      },
+      {
+        "id": "ithome-7-1798781895624",
+        "title": "蔚来公司 2026 年 12 月交付新车 35,581 台，全年交付 404,451 台创历史新高",
+        "summary": "IT之家 1 月 1 日消息，蔚来今天（1 日）午间公布了 2026 年 12 月及全年的交付情况： 当月交付新车 35,581 台。其中 ，蔚来品牌交付 17,280 台；乐道品牌交付新车 7,401 台；firefly 萤火虫品牌交付新车 10,900 台，同比增长 53.9…",
+        "url": "https://www.ithome.com/1/050/736.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 04:51:37 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "top500",
+          "marketing",
+          "startup"
+        ]
+      },
+      {
+        "id": "ithome-12-1798781895624",
+        "title": "深蓝汽车 2026 年全球销量 347,583 辆，同比增长 4.34%",
+        "summary": "IT之家 1 月 1 日消息，深蓝汽车今天（1 日）上午公布了 2026 年 12 月及全年销量成绩单：2026 全球累计销量 347,583 辆同比增长 4.34%，同年 12 月全球销量 32,680 辆，连续四个月实现月销超 3 万辆。 根据介绍，深蓝汽车 2026 年实现…",
+        "url": "https://www.ithome.com/1/050/729.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 03:59:09 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "startup"
+        ]
+      },
+      {
+        "id": "ithome-14-1798781895624",
+        "title": "上市暴涨超 74%：华尔街押注网络安全新风口，Anthropic 成资本新宠",
+        "summary": "IT之家 1 月 1 日消息，路透社昨日（2026 年 12 月 31 日）发布博文，援引美国资产管理公司 Aptus Capital Advisors 投资组合经理兼股票业务负责人戴维 · 瓦格纳（David Wagner）观点， 称网络安全成为新风口，Claude 母公司 A…",
+        "url": "https://www.ithome.com/1/050/727.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 03:48:51 GMT",
         "prefer": [
           "aiNews",
           "hotTopics"
         ],
         "tags": [
           "aiNews",
+          "industryInvest",
+          "marketing",
           "startup"
         ]
       },
       {
-        "id": "tmtpost-9-1798745654258",
-        "title": "AI抢入口，即时零售抢供给：互联网巨头进入效率竞争时代",
-        "summary": "当电商增长逐渐触及天花板，用亏损换增长的模式逐渐失效，互联网巨头争夺的重点，正在从流量转向交易。",
-        "url": "https://www.tmtpost.com/8255337.html",
-        "source": "钛媒体",
-        "sourceId": "tmtpost",
-        "publishedAt": "Thu, 31 Dec 2026 17:55:45 +0800",
+        "id": "ithome-15-1798781895624",
+        "title": "大众安徽 2026 年 12 月全球交付 7002 辆，国内销量 3513 辆同比增长 74.4%",
+        "summary": "IT之家 1 月 1 日消息，大众安徽今日官宣， 2026 年 12 月全球交付 7,002 辆 。 大众安徽 2026 年 12 月 国内销量 3,513 辆年内最高 ，同比增长 74.4%，环比增长 33%；出口销量 3,489 辆。 据IT之家 2026 广州车展报道，大众…",
+        "url": "https://www.ithome.com/1/050/726.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 03:45:45 GMT",
         "prefer": [
-          "industryInvest",
-          "aiNews"
+          "aiNews",
+          "hotTopics"
         ],
         "tags": [
+          "marketing",
           "startup"
         ]
       },
       {
-        "id": "tmtpost-13-1798745654258",
-        "title": "三张图重排具身智能赛道：跑得快的未必值钱｜钛媒体研究院联合智源研究院发布《具身智能商业化落地白皮书 2026》",
-        "summary": "揭示技术供给与产业需求之间的差距。",
-        "url": "https://www.tmtpost.com/8259185.html",
+        "id": "ithome-21-1798781895624",
+        "title": "长安启源 2026 年全球销量超 50 万辆，Q05 突破 25 万辆",
+        "summary": "IT之家 1 月 1 日消息，长安启源今日官宣，2026 年全球销量突破 50 万辆， 达到 509,829 辆 ，AQ 系列同比增长 141%。 长安启源 Q05 销量突破 25 万辆 ，Q06 上市后连续销量破万。 IT之家从官方公告获悉，2026 年，长安启源 Q05 进入…",
+        "url": "https://www.ithome.com/1/050/720.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 03:24:27 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "industryInvest",
+          "marketing",
+          "startup"
+        ]
+      },
+      {
+        "id": "ithome-23-1798781895624",
+        "title": "东风本田 2026 年累计销量超 22 万辆，12 月销量 19851 辆环比增长 49.8%",
+        "summary": "IT之家 1 月 1 日消息，东风本田今日官宣，2026 年全系终端累计销量 220,378 辆； 2026 年 12 月全系累计销量 19,851 辆，环比增长 49.8% 。 IT之家注意到，东风本田官方 2026 年 12 月 18 日发文披露， 原岚图汽车董事长卢放出任东…",
+        "url": "https://www.ithome.com/1/050/718.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 03:05:09 GMT",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "marketing",
+          "startup"
+        ]
+      },
+      {
+        "id": "tmtpost-3-1798781898376",
+        "title": "今年投资超7亿元！汤臣倍健，悄悄变身AI圈“隐形金主”",
+        "summary": "过去依靠品牌扩张和渠道建设形成的增长模式，开始面临新的挑战。",
+        "url": "https://www.tmtpost.com/8259641.html",
         "source": "钛媒体",
         "sourceId": "tmtpost",
-        "publishedAt": "Thu, 31 Dec 2026 16:29:49 +0800",
+        "publishedAt": "Fri, 01 Jan 2027 10:06:00 +0800",
         "prefer": [
           "industryInvest",
           "aiNews"
@@ -1373,19 +1570,104 @@
         ]
       },
       {
-        "id": "sina_tech-7-1798745653005",
-        "title": "国内创业者们如何看待今年的新款iPhone ？",
-        "summary": "原标题：12000+的iPhone你会买吗？ 来源：寻找中国创客 统筹：薛星星 编辑：苏琦 苹果已经成功地将一款消费级电子产品打造成轻奢品，最新发售的 iPhone XS 系列最高配价格已经上探到12799元，是北京市去年月平均工资的1.5倍。有人高呼，今年的苹果一块“肾”已经.…",
-        "url": "http://go.rss.sina.com.cn/redirect.php?url=https://tech.sina.com.cn/t/2018-09-23/doc-ihkmwytn6791142.shtml",
-        "source": "新浪科技",
-        "sourceId": "sina_tech",
-        "publishedAt": "Sun, 23 Sep 2018 06:02:39 GMT",
+        "id": "ithome-2-1798781895624",
+        "title": "2026 年全年及 12 月汽车销量 / 交付汇总：蔚来超 40 万辆创历史新高（实时更新）",
+        "summary": "IT之家 1 月 1 日消息，2027 开年首日，各家汽车品牌也陆续交出了上个月和过去一年的成绩单。IT之家为大家实时更新和汇总如下。 上汽乘用车 ：2026 年全年销量超 123.9 万辆，累计同比增长近 40%。2026 年 MG 品牌全球累计销量突破 111 万辆。 零跑汽…",
+        "url": "https://www.ithome.com/1/050/695.htm",
+        "source": "IT之家",
+        "sourceId": "ithome",
+        "publishedAt": "Fri, 01 Jan 2027 01:32:06 GMT",
         "prefer": [
           "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "top500",
+          "marketing",
+          "startup"
+        ]
+      },
+      {
+        "id": "geekpark-0-1798781897232",
+        "title": "SpaceX 推出 Grok 5，媲美友商旗舰模型；腾讯发全员信：所有业务站上 AI 前线，重启创业；全球 3.5 亿部 iPhone 面临安全威胁",
+        "summary": "SpaceX 推出 Grok 5 测试版 Grok Bot，首次回复速度提升约六成 SpaceX 已向 Ultra 订阅用户和受邀测试者开放 Grok 5 测试版。该公司称，这款新 AI 模型在 Grok Bot 中生成首次回复的速度提高约 60%。 已订阅 Ultra 的用户可…",
+        "url": "http://www.geekpark.net/news/376244",
+        "source": "极客公园",
+        "sourceId": "geekpark",
+        "publishedAt": "Fri, 01 Jan 2027 08:44:12 +0800",
+        "prefer": [
+          "aiNews"
+        ],
+        "tags": [
+          "top500",
+          "startup"
+        ]
+      },
+      {
+        "id": "ifanr-0-1798781896796",
+        "title": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
+        "summary": "· 飞书 CEO 谢欣将转岗，继续兼任飞书首席顾问 · 腾讯新年全员信：每一个成熟业务都应该成为新的创业阵地 · 英伟达公布 CES 2027 日程，将与 SpaceX 探讨在轨计算 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign",
+        "source": "爱范儿",
+        "sourceId": "ifanr",
+        "publishedAt": "Fri, 01 Jan 2027 00:35:20 +0000",
+        "prefer": [
+          "aiNews",
+          "hotTopics"
+        ],
+        "tags": [
+          "aiNews",
+          "top500",
+          "startup"
+        ]
+      },
+      {
+        "id": "cyzone-0-1798781899754",
+        "title": "疯狂英语李阳多条股权被冻结",
+        "summary": "近日，疯狂英语创始人李阳先后发布向环卫工人下跪、向猪肉鞠躬的视频，引发广泛讨论，不少网友质疑其作秀博流量。 天眼查App显示，李阳存在多次股权冻结记录，其任职企业中，已注销企业占比超过45.45%。“疯狂英语”的公司主体广东李阳文化教育发展有限公司也已注销。 历史司法信息显示，2…",
+        "url": "https://www.cyzone.cn/article/859261.html",
+        "source": "创业邦",
+        "sourceId": "cyzone",
+        "publishedAt": "Thu, 31 Dec 2026 10:15:27 GMT",
+        "prefer": [
+          "startup",
           "industryInvest"
         ],
         "tags": [
-          "startup"
+          "marketing"
+        ]
+      },
+      {
+        "id": "cyzone-1-1798781899754",
+        "title": "蔚来公布NOMI维权进展",
+        "summary": "12月30日，蔚来法务部发布关于NOMI知识产权维权进展的公告。公告称，行政程序认定上海某科技服务有限公司使用与蔚来注册商标高度相似的标识、销售相同商品，责令改正并处罚款；民事诉讼程序认定浙江某科技智能有限公司使用近似标识及与蔚来作品实质性相似的动态图样，构成商标侵权及著作权侵权…",
+        "url": "https://www.cyzone.cn/article/859222.html",
+        "source": "创业邦",
+        "sourceId": "cyzone",
+        "publishedAt": "Thu, 31 Dec 2026 09:58:46 GMT",
+        "prefer": [
+          "startup",
+          "industryInvest"
+        ],
+        "tags": [
+          "top500",
+          "marketing"
+        ]
+      },
+      {
+        "id": "cyzone-2-1798781899754",
+        "title": "鲸鱼App运营方被限高",
+        "summary": "12月30日，厦门市吉才神案件处置工作协调组发布通报称，厦门吉才神网络借贷信息中介服务有限公司涉嫌非法吸收公众存款，公安机关已立案侦查。目前，公安机关会同检察机关已对30名涉案犯罪嫌疑人依法采取刑事拘留、逮捕等强制措施，依法查封涉案资产，涉案App线上平台将于2027年1月1日自…",
+        "url": "https://www.cyzone.cn/article/859221.html",
+        "source": "创业邦",
+        "sourceId": "cyzone",
+        "publishedAt": "Thu, 31 Dec 2026 08:51:48 GMT",
+        "prefer": [
+          "startup",
+          "industryInvest"
+        ],
+        "tags": [
+          "marketing"
         ]
       }
     ]
@@ -1398,13 +1680,13 @@
       "新浪科技",
       "新浪财经",
       "少数派",
-      "钛媒体"
+      "极客公园",
+      "钛媒体",
+      "创业邦"
     ],
     "failed": [
-      "极客公园（HTTP 403）",
       "雷锋网（HTTP 403）",
-      "数英网（HTTP 403）",
-      "创业邦（The operation was aborted due to timeout）"
+      "数英网（HTTP 403）"
     ]
   }
 }
